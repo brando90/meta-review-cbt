@@ -53,7 +53,8 @@ The canonical bibliography is `deep-research/references.bib`. The revision check
 
 ## Ground rules and readiness
 
-- Commit and push directly to `main`, following the owner's standing instruction; inspect changes and preserve concurrent work.
+- Commit and push directly to main, following the owner's standing instruction; inspect changes and preserve concurrent work (git pull --rebase before pushing, never force-push).
+- Each piece of work lives in `experiments/<name>/` on main, never in long-lived branches. Use `experiments/NN_<setup_name>_start_<DDMonYYYY>/` as the canonical record. Do not create branches or pull requests for that work. Shared files (this README, `AGENTS.md`, `CLAUDE.md`, the manuscript) stay where they belong.
 - Resolve bibliographic identities and check source content before making claims. Missing support remains explicit rather than fabricated.
 - Quote numbers from inspected abstracts or full-text passages, with their denominators, uncertainty and scope.
 - Keep personal health information, clinician identities, private correspondence and raw transcripts out of the public manuscript artifacts.
