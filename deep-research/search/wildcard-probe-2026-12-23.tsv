@@ -1,0 +1,9 @@
+probe	query	hits
+quoted wildcard	TITLE_ABS:"randomi*"	14
+unquoted wildcard	TITLE_ABS:randomi*	1119872
+quoted wildcard phrase	TITLE_ABS:"adverse effect*"	45322
+same phrase, no wildcard	TITLE_ABS:"adverse effect"	45322
+quoted CBT stem (10-24 r7 style)	TITLE_ABS:"cognitive behavioral therap*"	0
+quoted mid-word stem (10-21 note)	TITLE_ABS:"cognitive behavio*"	5
+misspelled stem	TITLE_ABS:inequalt*	6
+correct stem	TITLE_ABS:inequalit*	72807
