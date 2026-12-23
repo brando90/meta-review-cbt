@@ -4,6 +4,10 @@
 
 **TLDR:** Project initialized on branch `init`; the original author material, protocol, measured search receipts and first manuscript are now versioned. This is not a completed systematic review.
 
+## 12-23-2026 — R7 PubMed run
+
+- Ran the four R7 autism/ADHD slices (A1-A4) in PubMed via NCBI E-utilities; script, raw responses and receipt in `data/search-runs/r7-autism-pubmed-2026-12-23/`, note in `data/r7-autism-pubmed-2026-12-23.md`. Counts: A1 39, A2 49, A3 111 (idlist truncated at 100 of 111), A4 39. Every 10-24 Europe PMC MED record appears in the PubMed results for all four slices (A3 confirmed 65/65 via the supplementary full-idlist fetch `q_a3_full.py` after the original retmax=100 idlist truncated 11 of 111 hits). Query-language differences mean the counts are not directly comparable across databases; no screening done, manuscript unchanged, PsycINFO still pending.
+
 ## 10-25-2026 — D2 and E1 abstract screen
 
 - Reran slices D2 (27) and E1 (9) with abstracts; counts reproduced. Receipts and raw responses in `data/search-runs/d2-e1-2026-10-25/`, triage in `data/d2-e1-screen-2026-10-25.md`. No study tests baseline executive function as a moderator of CBT; nine review candidates found, not yet added to the manuscript.
