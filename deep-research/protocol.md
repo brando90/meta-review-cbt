@@ -12,7 +12,7 @@
 3. Record the entry in `sources/<slice>.md` with a VERIFIED (abstract or full text read) or PARTIAL (secondary source only) flag.
 4. Only VERIFIED or explicitly flagged PARTIAL sources enter `references.bib`.
 
-**Search yield (reproducible).** `search/europepmc_counts.py` runs ten Europe PMC strings and logs hit counts per slice (`search/counts-*.tsv`). Screening of those hits is not done yet.
+**Search yield (reproducible).** `search/europepmc_counts.py` runs ten Europe PMC strings (`search/counts-2026-10-21.tsv`), and `search/europepmc_counts_r4_r10.py` adds twelve Europe PMC slices covering R4–R10 (`search/counts-r4-r10-2026-12-23.tsv`). Screening of D2/E1 (10-25-2026) and the supplementary PubMed R7 slices A1/A3/A4 (93 unique PubMed-only records, 12-27-2026) is complete at the single-agent title/abstract level; full PRISMA umbrella screening across R4–R10 and PsycINFO/Ovid remains pending.
 
 **Known limitations.** Search is targeted rather than a PRISMA-complete systematic search; a PRISMA-style umbrella search is listed as a future step in `review/open_questions.md`.
 

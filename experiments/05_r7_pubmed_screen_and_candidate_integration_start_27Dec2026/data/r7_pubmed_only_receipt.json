@@ -1,0 +1,28 @@
+{
+  "retrieved_utc": "2026-12-27T16:21:18.313705+00:00",
+  "counts": {
+    "A1": {
+      "epmc_med_ids": 4,
+      "pubmed_ids": 39,
+      "pubmed_only": 35
+    },
+    "A3": {
+      "epmc_med_ids": 65,
+      "pubmed_ids": 111,
+      "pubmed_only": 46
+    },
+    "A4": {
+      "epmc_med_ids": 21,
+      "pubmed_ids": 39,
+      "pubmed_only": 18
+    }
+  },
+  "unique_pubmed_only_pmids": 93,
+  "parsed_records": 89,
+  "missing_pmids": [
+    "25210724",
+    "26610320",
+    "27656750",
+    "40554639"
+  ]
+}

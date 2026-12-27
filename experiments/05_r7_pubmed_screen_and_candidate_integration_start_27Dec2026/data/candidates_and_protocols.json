@@ -1,0 +1,689 @@
+{
+  "retrieved_utc": "2026-12-27T16:21:33.926437+00:00",
+  "candidates": [
+    {
+      "key": "ngcordell2025adhd",
+      "crossref": {
+        "doi": "10.1111/jcpp.70010",
+        "title": [
+          "Implications of cooccurring\n                    <scp>ADHD</scp>\n                    for the cognitive behavioural treatment of anxiety in autistic children"
+        ],
+        "authors": [
+          {
+            "given": "Elise",
+            "family": "Ng\u2010Cordell"
+          },
+          {
+            "given": "Eric A.",
+            "family": "Storch"
+          },
+          {
+            "given": "Philip C.",
+            "family": "Kendall"
+          },
+          {
+            "given": "Jeffrey J.",
+            "family": "Wood"
+          },
+          {
+            "given": "Amori Yee",
+            "family": "Mikami"
+          },
+          {
+            "given": "Connor M.",
+            "family": "Kerns"
+          }
+        ],
+        "journal": "Journal of Child Psychology and Psychiatry",
+        "volume": "66",
+        "issue": "12",
+        "page": "1784-1794",
+        "published": [
+          [
+            2025,
+            7,
+            9
+          ]
+        ],
+        "published_print": [
+          [
+            2025,
+            12
+          ]
+        ],
+        "published_online": [
+          [
+            2025,
+            7,
+            9
+          ]
+        ],
+        "is_referenced_by_count": 3
+      },
+      "europepmc": {
+        "found": true,
+        "pmid": "40631408",
+        "pmcid": "PMC12338068",
+        "isOpenAccess": "Y",
+        "pubYear": "2025",
+        "title": "Implications of cooccurring ADHD for the cognitive behavioural treatment of anxiety in autistic children.",
+        "abstractText": "<h4>Background</h4>Childhood mental health conditions commonly cooccur, with potential treatment implications. Autistic children frequently experience anxiety and attention deficit/hyperactivity disorder (ADHD). We investigated the implications of this cooccurrence for Cognitive Behavioural Therapy (CBT), a front-line treatment for anxiety in autistic children. We tested whether (1) ADHD predicts anxiety treatment response, (2) ADHD improves in response to anxiety treatment and (3) ADHD improvement is related to reductions in anxiety.<h4>Method</h4>Autistic children with elevated anxiety (N\u2009=\u2009167) enrolled in a multisite, randomised controlled trial comparing standard CBT, autism-adapted CBT and treatment as usual. ADHD symptoms and severity were assessed via a parent-report questionnaire and clinical interview, respectively. Linear regressions (questions 1 and 2) and linear mixed models (question 3) were conducted with adjustments for multiple comparisons.<h4>Results</h4>Participants meeting diagnostic criteria for ADHD (62%) had greater pretreatment anxiety severity and anxiety-related functional impairment, particularly at school. ADHD did not moderate anxiety response following CBT. Receiving CBT (standard or adapted) predicted reduction in evaluator-rated ADHD severity, but not parent-reported symptoms. Reduction in anxiety severity predicted reduction in ADHD symptoms and severity.<h4>Conclusions</h4>Existing CBT programmes are suitable for treating anxiety in autistic children with cooccurring ADHD. Future research should identify mechanisms through which CBT for anxiety also mitigates ADHD, with the aim of improving treatment precision and effectiveness."
+      }
+    },
+    {
+      "key": "roberts2025adapted",
+      "crossref": {
+        "doi": "10.1177/13591045251314906",
+        "title": [
+          "A cognitive help or hindrance? A systematic review of cognitive behavioural therapy to treat anxiety in young people with autism spectrum disorder"
+        ],
+        "authors": [
+          {
+            "given": "K",
+            "family": "Roberts"
+          },
+          {
+            "given": "PM",
+            "family": "Rankin"
+          }
+        ],
+        "journal": "Clinical Child Psychology and Psychiatry",
+        "volume": "30",
+        "issue": "2",
+        "page": "419-435",
+        "published": [
+          [
+            2025,
+            1,
+            13
+          ]
+        ],
+        "published_print": [
+          [
+            2025,
+            4
+          ]
+        ],
+        "published_online": [
+          [
+            2025,
+            1,
+            13
+          ]
+        ],
+        "is_referenced_by_count": 5
+      },
+      "europepmc": {
+        "found": true,
+        "pmid": "39805042",
+        "pmcid": "",
+        "isOpenAccess": "N",
+        "pubYear": "2025",
+        "title": "A cognitive help or hindrance? A systematic review of cognitive behavioural therapy to treat anxiety in young people with autism spectrum disorder.",
+        "abstractText": "ObjectiveAnxiety rates amongst autistic youth range from 11% to 84%. While Cognitive Behavioural Therapy (CBT) is an effective treatment of anxiety in neurotypical youth, there are concerns autistic youth lack the cognitive resources necessary to effectively engage with CBT. It is also unclear whether standard or adapted CBT is more effective. This review aims to compare the effects of standard and adapted CBT in the treatment of anxiety in autistic youth.MethodsArticles were searched across three online databases. 24 articles were selected for final review. All articles were published between 2008 and 2024. Total sample size was 1,140 and participant age ranged from 4-18\u00a0years. Various designs, settings, and CBT formats were incorporated.ResultsWhen treating anxiety in autistic youth, standard CBT is effective although CBT adapted to accommodate the autism-related needs of the youth appears more effective, with gains maintained up to 26\u00a0months post-treatment. Statistical analysis was not significant.ConclusionsStandard and adapted CBT are effective treatments of anxiety in autistic youth. To optimise outcomes, it may be important to consider the common cognitive styles associated with autism and adapt the therapeutic intervention accordingly. However, there is not yet statistical evidence for this hypothesis."
+      }
+    },
+    {
+      "key": "roisenberg2026extinction",
+      "crossref": {
+        "doi": "10.1002/aur.70268",
+        "title": [
+          "Exposure, Extinction, and Cognitive Appraisals in Autistic Adults With Social Anxiety: Evidence From a Structured Speech Exposure Task"
+        ],
+        "authors": [
+          {
+            "given": "Bruna",
+            "family": "B. Roisenberg"
+          },
+          {
+            "given": "Kelsie A.",
+            "family": "Boulton"
+          },
+          {
+            "given": "Emma E.",
+            "family": "Thomas"
+          },
+          {
+            "given": "Dorothy",
+            "family": "Yu"
+          },
+          {
+            "given": "Adam J.",
+            "family": "Guastella"
+          }
+        ],
+        "journal": "Autism Research",
+        "volume": "19",
+        "issue": "6",
+        "page": "",
+        "published": [
+          [
+            2026,
+            5,
+            7
+          ]
+        ],
+        "published_print": [
+          [
+            2026,
+            6
+          ]
+        ],
+        "published_online": [
+          [
+            2026,
+            5,
+            7
+          ]
+        ],
+        "is_referenced_by_count": 0
+      },
+      "europepmc": {
+        "found": true,
+        "pmid": "42093663",
+        "pmcid": "PMC13276690",
+        "isOpenAccess": "Y",
+        "pubYear": "2026",
+        "title": "Exposure, Extinction, and Cognitive Appraisals in Autistic Adults With Social Anxiety: Evidence From a Structured Speech Exposure Task.",
+        "abstractText": "Social anxiety (SA) is highly prevalent among autistic adults, yet little is known about how autistic people respond to common therapeutic strategies, such as exposure tasks. This study examined responses to a structured speech exposure task embedded within an 8-week modified cognitive-behavioral therapy (M-CBT) program. Thirty-two autistic adults with co-occurring SA completed pre- and post-task assessments of anxiety and related cognitive appraisals, including self-focused attention, perceived performance, appearance concerns, and threat appraisals. Participants reported appropriate engagement with the task, characterized by elevated anticipatory anxiety followed by reductions in anxiety\u00a0during the speech. Responses were largely consistent with CBT models of social anxiety and with reports by those in a social anxiety disorder reference group. Participants overestimated anticipatory anxiety (predicted fear) relative to experienced peak fear during the task. Higher anxiety was associated with greater self-focused attention and stronger threat appraisals, although\u00a0anxiety correlated positively with self-rated performance. Importantly, the extinction of fear during the speech task was associated with post-treatment response to CBT. Among participants classified as high-extinction, 59% showed clinically significant improvement on the Liebowitz Social Anxiety Scale, Self-Report (LSAS-SR), compared with 25% of those in the low-extinction group. A parallel pattern was observed in a social anxiety disorder comparison group, indicating that the extinction-outcome relationship was similar across autistic and non-autistic adults. This study provides evidence that autistic individuals report fear and anxiety responses in a manner largely consistent with CBT models and that extinction-based processes during exposure are meaningfully associated with treatment response. Further studies employing randomized controlled trials and objective measures of fear are now needed."
+      }
+    },
+    {
+      "key": "jensen2016rater",
+      "crossref": {
+        "doi": "10.1007/s12402-016-0188-3",
+        "title": [
+          "Cognitive behavioural therapy for ADHD in adults: systematic review and meta-analyses"
+        ],
+        "authors": [
+          {
+            "given": "Christina Mohr",
+            "family": "Jensen"
+          },
+          {
+            "given": "Birgitte Lind",
+            "family": "Amdisen"
+          },
+          {
+            "given": "Karsten Juhl",
+            "family": "J\u00f8rgensen"
+          },
+          {
+            "given": "Sidse M. H.",
+            "family": "Arnfred"
+          }
+        ],
+        "journal": "ADHD Attention Deficit and Hyperactivity Disorders",
+        "volume": "8",
+        "issue": "1",
+        "page": "3-11",
+        "published": [
+          [
+            2016,
+            1,
+            22
+          ]
+        ],
+        "published_print": [
+          [
+            2016,
+            3
+          ]
+        ],
+        "published_online": [
+          [
+            2016,
+            1,
+            22
+          ]
+        ],
+        "is_referenced_by_count": 72
+      },
+      "europepmc": {
+        "found": true,
+        "pmid": "26801998",
+        "pmcid": "",
+        "isOpenAccess": "N",
+        "pubYear": "2016",
+        "title": "Cognitive behavioural therapy for ADHD in adults: systematic review and meta-analyses.",
+        "abstractText": "Systematically review and analyse the efficacy of CBT versus treatment as usual in adults with ADHD. The literature was systematically searched ending the 28 March 2014. Standardised mean differences (SMD) and 95% confidence intervals were calculated. CBT was efficacious in reducing symptoms of ADHD (SDM -1.0, 95% CI -1.5 to -0.5) when evaluated by the patients, but not when evaluated by a clinician. Symptoms of depression and anxiety were significantly reduced when self-reported (SMD -1.0, 95% CI -1.6 to -0.5 and -1.0, 95% CI -1.3 to -0.3, respectively) and evaluated by a clinician (SMD -0.9, 95% CI -1.7 to -0.2 and -0.9, 95% CI -1.6 to -0.1). The clinical global impression scores improved more in the group randomised to CBT (-1.0; 95% CI -1.6 to -0.4). CBT seems efficacious in some domains affecting adult patients with ADHD, but needs further evaluation."
+      }
+    },
+    {
+      "key": "li2024durability",
+      "crossref": {
+        "doi": "10.1177/10870547231214969",
+        "title": [
+          "Efficacy of Cognitive Behavioral Therapy Combined with Pharmacotherapy Versus Pharmacotherapy Alone in Adult ADHD: A Systematic Review and Meta-Analysis"
+        ],
+        "authors": [
+          {
+            "given": "Yanxi",
+            "family": "Li"
+          },
+          {
+            "given": "Lina",
+            "family": "Zhang"
+          }
+        ],
+        "journal": "Journal of Attention Disorders",
+        "volume": "28",
+        "issue": "3",
+        "page": "279-292",
+        "published": [
+          [
+            2023,
+            12,
+            12
+          ]
+        ],
+        "published_print": [
+          [
+            2024,
+            2
+          ]
+        ],
+        "published_online": [
+          [
+            2023,
+            12,
+            12
+          ]
+        ],
+        "is_referenced_by_count": 29
+      },
+      "europepmc": {
+        "found": true,
+        "pmid": "38084075",
+        "pmcid": "",
+        "isOpenAccess": "N",
+        "pubYear": "2024",
+        "title": "Efficacy of Cognitive Behavioral Therapy Combined with Pharmacotherapy Versus Pharmacotherapy Alone in Adult ADHD: A Systematic Review and Meta-Analysis.",
+        "abstractText": "<h4>Background</h4>ADHD diagnosis rates are rising; however, currently, no effective treatment method that has been identified. This study compared the efficacy of CBT\u2009+\u2009M with M for adult ADHD.<h4>Methods</h4>PubMed, Embase, WOS, and Cochrane Library databases were searched up to July 29, 2023. Literature screening and data analysis were conducted.<h4>Results</h4>The six randomized controlled studies included. Meta-analysis showed that CBT\u2009+\u2009M was more effective than M in improving ADHD symptoms. Subgroup analysis showed developed countries significant in ADHD symptoms improvement. At the 3-month, CBT\u2009+\u2009M was superior to M, but at the 6 and 9\u2009months, no statistically significant differences were observed.<h4>Conclusion</h4>CBT\u2009+\u2009M is more effective than M in improving adult ADHD symptoms and maintains an advantage for at least 3\u2009months. It is recommended to intensifying CBT treatment after 3\u2009months. Country and economy may influence results. Combined therapy for ADHD should be prioritized in developed countries."
+      }
+    },
+    {
+      "key": "sobolak2026acceptability",
+      "crossref": {
+        "doi": "10.1177/10870547261494991",
+        "title": [
+          "Acceptability and Experience of Cognitive Behavioural Therapy for Adult ADHD: A Systematic Review With Narrative Synthesis"
+        ],
+        "authors": [
+          {
+            "given": "Roksana",
+            "family": "Sobolak"
+          },
+          {
+            "given": "Beth",
+            "family": "Aho"
+          },
+          {
+            "given": "Myra S.",
+            "family": "Hunter"
+          },
+          {
+            "given": "Juliet L. H.",
+            "family": "Foster"
+          },
+          {
+            "given": "Eleanor J.",
+            "family": "Dommett"
+          }
+        ],
+        "journal": "Journal of Attention Disorders",
+        "volume": "",
+        "issue": "",
+        "page": "",
+        "published": [
+          [
+            2026,
+            10,
+            20
+          ]
+        ],
+        "published_print": null,
+        "published_online": [
+          [
+            2026,
+            10,
+            20
+          ]
+        ],
+        "is_referenced_by_count": 0
+      },
+      "europepmc": {
+        "found": true,
+        "pmid": "42899521",
+        "pmcid": "",
+        "isOpenAccess": "N",
+        "pubYear": "2026",
+        "title": "Acceptability and Experience of Cognitive Behavioural Therapy for Adult ADHD: A Systematic Review With Narrative Synthesis.",
+        "abstractText": "<h4>Objectives</h4>Cognitive behavioural therapy (CBT) is a first-line psychosocial treatment for adults with attention deficit hyperactivity disorder (ADHD). While its clinical efficacy has been the focus of considerable research, the acceptability of CBT for ADHD remains under-studied. This is a critical gap, as core ADHD deficits may impact on acceptability and, therefore, utility. This review evaluates CBT acceptability for adults with ADHD using the Theoretical Framework of Acceptability (TFA).<h4>Method</h4>Five databases (Scopus, PubMed, MEDLINE, Web of Science and PsycINFO) were systematically searched in February 2026. Twenty-one studies including randomised controlled trials, pilot, feasibility, qualitative and mixed-methods studies, were included. Data were integrated and mapped to the seven TFA domains.<h4>Results</h4>Across studies, CBT acceptability in adults with ADHD most strongly explored the domains of affective attitude, intervention coherence, perceived effectiveness and self-efficacy. Acceptability was driven by skills training, psychoeducation, therapeutic support, accountability strategies, individualisation and diverse materials. Burden was linked to homework, cognitive load and treatment intensity, while opportunity costs and ethicality were rarely reported. Group and digital formats were generally acceptable but dependent on facilitation quality, accessibility and therapeutic presence. CBT for adult ADHD is most acceptable when it enhances affective response, understanding, perceived effectiveness and self-efficacy while minimising burden.<h4>Conclusions</h4>Acceptability is optimised through structured, flexible interventions with therapeutic support, accountability, individualisation and engaging delivery. Rather than being determined by intervention format alone, acceptability reflects the combined influence of intervention content, delivery approach and treatment intensity. Future research should use standardised, prospective measures of acceptability and further explore ethicality, burden and opportunity costs. (<i>J. of Att. Dis. XXXX; XX(X) XX-XX</i>)."
+      }
+    },
+    {
+      "key": "liu2023internalizing",
+      "crossref": {
+        "doi": "10.1111/papt.12455",
+        "title": [
+          "Effectiveness of cognitive behavioural\u2010based interventions for adults with attention\u2010deficit/hyperactivity disorder extends beyond core symptoms: A meta\u2010analysis of randomized controlled trials"
+        ],
+        "authors": [
+          {
+            "given": "Chun\u2010I",
+            "family": "Liu"
+          },
+          {
+            "given": "Mao\u2010Hsiu",
+            "family": "Hua"
+          },
+          {
+            "given": "Mong\u2010Liang",
+            "family": "Lu"
+          },
+          {
+            "given": "Kah Kheng",
+            "family": "Goh"
+          }
+        ],
+        "journal": "Psychology and Psychotherapy: Theory, Research and Practice",
+        "volume": "96",
+        "issue": "3",
+        "page": "543-559",
+        "published": [
+          [
+            2023,
+            2,
+            16
+          ]
+        ],
+        "published_print": [
+          [
+            2023,
+            9
+          ]
+        ],
+        "published_online": [
+          [
+            2023,
+            2,
+            16
+          ]
+        ],
+        "is_referenced_by_count": 66
+      },
+      "europepmc": {
+        "found": true,
+        "pmid": "36794797",
+        "pmcid": "",
+        "isOpenAccess": "N",
+        "pubYear": "2023",
+        "title": "Effectiveness of cognitive behavioural-based interventions for adults with attention-deficit/hyperactivity disorder extends beyond core symptoms: A meta-analysis of randomized controlled trials.",
+        "abstractText": "<h4>Objectives</h4>To provide an updated systematic review of randomized controlled studies for the efficacy of cognitive behavioural therapy (CBT) in treating adults with attention-deficit/hyperactivity disorder (ADHD).<h4>Design</h4>Meta-analysis.<h4>Methods</h4>PROSPERO registration: CRD42021273633. The methods used aligned with the PRISMA guidelines. Database searches identified CBT treatment outcome studies eligible for conducted meta-analysis. Treatment response was summarized by calculating the standardized mean differences for changes in outcome measures for adults with ADHD. Measures included core and internalizing symptoms and were assessed on the basis of self-reporting and investigator evaluation.<h4>Results</h4>Twenty-eight studies met the inclusion criteria. This meta-analysis indicates that CBT for adults with ADHD was effective in reducing both core and emotional symptoms. Decreases in depression and anxiety were predicted by the reduction of core ADHD symptoms. An increase in self-esteem and quality of life were also observed for adults with ADHD who were received CBT. Adults who received either individual or group therapy significantly exhibited a greater reduction of symptoms than those who received active control intervention, received treatment as usual, or were on the treatment waitlist. Traditional CBT was equally effective in reducing core ADHD symptoms but outperformed other CBT approaches in reducing emotional symptoms among adults with ADHD.<h4>Conclusions</h4>This meta-analysis offers cautiously optimistic support for the efficacy of CBT in treating adults with ADHD. The additional reduction of emotional symptoms demonstrates the potential of CBT in adults with ADHD who are at higher risk for depression and anxiety comorbidities."
+      }
+    }
+  ],
+  "protocol_followups": {
+    "hamatani_adhd_cnma": {
+      "protocol_doi": "10.1136/bmjopen-2022-068547",
+      "protocol_crossref": {
+        "doi": "10.1136/bmjopen-2022-068547",
+        "title": [
+          "Dismantling cognitive\u2013behavioural therapy components for attention-deficit hyperactivity disorder in adolescents and adults: protocol for a network meta-analysis"
+        ],
+        "authors": [
+          {
+            "given": "Sayo",
+            "family": "Hamatani"
+          },
+          {
+            "given": "Kazuki",
+            "family": "Matsumoto"
+          },
+          {
+            "given": "Yoshihiko",
+            "family": "Kunisato"
+          },
+          {
+            "given": "Sho",
+            "family": "Okawa"
+          },
+          {
+            "given": "Masatoshi",
+            "family": "Yamashita"
+          },
+          {
+            "given": "Yoshifumi",
+            "family": "Mizuno"
+          }
+        ],
+        "journal": "BMJ Open",
+        "volume": "13",
+        "issue": "4",
+        "page": "e068547",
+        "published": [
+          [
+            2023,
+            4
+          ]
+        ],
+        "published_print": [
+          [
+            2023,
+            4
+          ]
+        ],
+        "published_online": [
+          [
+            2023,
+            4,
+            19
+          ]
+        ],
+        "is_referenced_by_count": 1
+      },
+      "epmc_author_search": [
+        {
+          "pmid": "42846244",
+          "doi": "10.3389/fpsyt.2026.1917984",
+          "year": "2026",
+          "authorString": "He J, Hamatani S, Shou Q, Mizuno Y.",
+          "journal": "",
+          "title": "Neural mechanisms of guided internet-based cognitive behavioral therapy for children with attention-deficit/hyperactivity disorder: a protocol for a prospective multimodal MRI study.",
+          "abstractText": "<h4>Introduction</h4>Attention-deficit/hyperactivity disorder (ADHD), a common neurodevelopmental disorder in childhood, is associated with academic, social, and emotional difficulties. Although pharmacotherapy is widely used for treating ADHD, functional impairments often remain. Cognitive behavioral therapy (CBT) has demonstrated benefits in children with ADHD, and internet-based CBT (ICBT) may improve treatment accessibility. However, the neurobiological mechanisms underlying ICBT remain unclear, and neural markers predicting treatment responses have not been well established, particularly in children with ADHD. Neuroimaging may aid in the exploration of changes in the brain structure and function that are associated with interventions and provide insights into predictors of treatment response.<h4>Methods and analysis</h4>This multimodal neuroimaging study aims to examine intervention-related neural changes in children with ADHD using pre- and post-intervention MRI assessments. Participants will be drawn from a cohort of participants of an ongoing randomized, sham-controlled ICBT clinical trial and will thus belong to an ICBT or sham control group. Approximately 60 children with ADHD will undergo multimodal magnetic resonance imaging (MRI), including structural MRI, resting-state functional MRI, and diffusion tensor imaging before and after an 11-week intervention. MRI data from typically developing (TD) children will be obtained from an ongoing neuroimaging database for baseline cross-sectional comparisons and as a reference for interpreting post-intervention neural changes in the ADHD group. Analyses will explore intervention-related changes in brain structure and function, as well as associations between baseline MRI markers and clinical treatment response.<h4>Ethics and dissemination</h4>This study was approved by the Research Ethics Committee of the University of Fukui Hospital in February 2026 (ethics approval number: 20250238). Participant recruitment commenced in March 2026. The study findings will be disseminated through peer-reviewed journals and scientific conferences."
+        },
+        {
+          "pmid": "42507172",
+          "doi": "10.1007/s00702-026-03206-z",
+          "year": "2026",
+          "authorString": "Yamashita M, Shou Q, Hamatani S, Matsuzaki H, Fujieda M, Hirano Y, Kagitani-Shimono K, Okazawa H, Mizuno Y.",
+          "journal": "",
+          "title": "Transdiagnostic monoamine-based subtyping for attention-deficit/hyperactivity disorder and autism spectrum disorder via unsupervised machine learning.",
+          "abstractText": "Neuroimaging and molecular studies have examined the etiology of attention-deficit/hyperactivity disorder (ADHD) and autism spectrum disorder (ASD). However, their findings remain inconsistent because of within-disorder heterogeneity and cross-disorder phenotypic overlap. We sought to identify monoamine-based subtypes across ADHD and ASD and clarify their brain structural characteristics. In 83 children with ADHD and/or ASD, we applied unsupervised machine learning (NbClust with K-means) to identify neurodevelopmental disorder (NDD) phenotypes using urinary monoamine metabolite (MM) profiles. Behavioral symptoms, cognitive performance, cortical surface area, and gray matter volume (GMV) were evaluated for each NDD phenotype and for 83 typically developing (TD) children as controls. Clustering identified two urinary MM-defined NDD phenotypes: NDD-A (n\u2009=\u200918, including 5 ADHD, 2 ASD, and 11 ADHD\u2009+\u2009ASD cases), characterized by high levels of 4-hydroxy-3-methoxyphenylglycol, 5-hydroxyindoleacetic acid, and homovanillic acid, and NDD-B (n\u2009=\u200965, including 16 ADHD, 19 ASD, and 30 ADHD\u2009+\u2009ASD cases), characterized by low levels of these metabolites. Urinary 4-hydroxy-3-methoxyphenylglycol levels correlated positively with social communication difficulties in NDD-A. NDD-B showed significantly lower cognitive control, cognitive flexibility, and inhibitory control than TD. Structurally, compared with TD, NDD-A showed significant surface area enlargement in the isthmus cingulate gyrus, whereas NDD-B exhibited significant GMV reductions primarily in fronto-opercular/orbitofrontal regions, with additional reductions in the superior parietal lobule and supramarginal gyrus. These findings suggest that urinary MM-defined NDD-A and NDD-B phenotypes are associated with distinct cognitive and brain structural characteristics. Such phenotype specificity may provide a novel framework for understanding within-disorder heterogeneity and cross-disorder phenotypic overlaps."
+        },
+        {
+          "pmid": "",
+          "doi": "10.21203/rs.3.rs-10623307/v1",
+          "year": "2026",
+          "authorString": "Hamatani S, Matsumoto K, Inoue T, Ohashi K, Iwatani Y, Kurane K, Ishida Y, Sasaki T, Umehara H, Kagitani-Shimono K, Tachibana M, Otani R, Shimada S, Sasaki N, Yamada N, Nagai Y, Sakuta R, Monden Y, Nakamura M, Numata S, Morimoto T, Tomoda A, Matsuzaki H, Kosaka H, Mizuno Y.",
+          "journal": "",
+          "title": "Associations between ADHD symptom profiles, adaptive functioning, and parental stress, and the identification of support needs: A mixed-methods analysis in a university hospital setting",
+          "abstractText": "<title>Abstract</title>  <p>Background  Although parent training has been shown to be effective for children with attention-deficit/hyperactivity disorder (ADHD), its effects remain modest. The aim of this study was to identify parental aspirations\u2014that is, the skills parents expect their children to acquire to adapt effectively and address disorder-specific challenges. Methods  Participants were 221 parents of children aged 6\u201315 years who had been diagnosed with ADHD and were attending paediatric psychiatric outpatient clinics at university hospitals. Parents completed a questionnaire assessing the adaptive skills they expected their children to acquire. Quantitative analyses examined differences and associations between ADHD characteristics (subtype and symptom severity), children\u2019s adaptation, and parental stress. In addition, semi-structured interviews were conducted with a subsample of 10 participants to explore maladjustment, strategies used to address challenges, and perceived support needs. A convergent mixed-methods design was adopted to integrate quantitative and qualitative findings. Results  Parents expressed aspirations for skills related to motivation, prioritisation, organisation, problem-solving, and time management. Statistical analyses indicated that children with the combined ADHD subtype and those with greater symptom severity showed poorer adaptation and higher parental stress. Greater inattention severity was associated with poorer child adaptation, and both inattention and hyperactivity/impulsivity severity were associated with higher levels of parental stress. Interview findings indicated that difficulties with autonomy and emotional dysregulation contributed to impairments across multiple domains. Parents expressed strong aspirations for support that safeguards current adaptation while promoting future functioning. Integration of findings identified three core axes: sustainability and specialisation of support, increased risk of secondary psychological impairment, and advocacy burden. Conclusions  Interventions that extend beyond core ADHD symptoms to address executive functioning and emotional regulation may represent a promising approach.</p>"
+        },
+        {
+          "pmid": "42550242",
+          "doi": "10.1007/s00787-026-03145-w",
+          "year": "2026",
+          "authorString": "Fujieda M, Yamashita M, Hamatani S, Kitagawa H, Matsuzaki H, Yoshida T, Sasaki T, Sudo Y, Isobe Y, Kosaka H, Tsuchiya KJ, Hirano Y, Mizuno Y.",
+          "journal": "",
+          "title": "Adjunctive utility of gaze-based indices obtained with Gazefinder for ADHD assessment in children.",
+          "abstractText": "Diagnosis of attention-deficit/hyperactivity disorder (ADHD) relies primarily on subjective clinical assessments, necessitating the establishment of objective, low-burden supplementary indicators. While eye-tracking has emerged as a noninvasive method for capturing temporal fluctuations in attentional allocation, its discriminative performance in ADHD remains under-explored. This study examined differences in gaze indices between children with ADHD and typically developing (TD) children using the Gazefinder system and evaluated the utility of these indices in distinguishing diagnostic groups. Participants included 83 children with ADHD and 85 typically developing children (aged 6-17 years). Gaze behavior was recorded during two visual stimuli tasks designed to elicit ADHD characteristics: a classroom animation and a video with increasingly competing stimuli. Six fixation-rate indices and two gaze-shift frequency indices were calculated. Analyses included between-group comparisons, partial correlations with the CANTAB Stop Signal Task and Conners-3, and machine learning-based classification. Fixation-rate indices did not differ significantly between groups; however, under conditions of increasing competing stimuli, children with ADHD exhibited a significantly higher number of gaze shifts between areas of interest (AoIs). Several gaze indices were significantly associated with inhibitory control measures and behavioral symptoms, and select associations remained significant after controlling for diagnosis. Machine learning models incorporating age, sex, and a nested RFE-selected feature subset achieved a maximum area under the curve (AUC) of 0.760. Eye-tracking represents a promising method for quantifying attentional control characteristics associated with ADHD. While gaze indices do not independently replace clinical diagnosis, they may serve as candidate objective supplementary indicators supporting a dimensional understanding of ADHD traits."
+        },
+        {
+          "pmid": "",
+          "doi": "10.21203/rs.3.rs-8477091/v1",
+          "year": "2026",
+          "authorString": "Yamashita M, Shou Q, Hamatani S, Matsuzaki H, Fujieda M, Hirano Y, Kagitani-Shimono K, Okazawa H, Mizuno Y.",
+          "journal": "",
+          "title": "Transdiagnostic monoamine-based subtyping for attention- deficit/hyperactivity disorder and autism spectrum disorder via unsupervised machine learning",
+          "abstractText": "<title>Abstract</title>  <p>Neuroimaging and molecular studies have attempted to elucidate the etiology of attention-deficit/hyperactivity disorder (ADHD) and autism spectrum disorder (ASD). However, their findings have been inconsistent because of within-disorder heterogeneity and cross-disorder phenotypic overlap. We sought to identify monoamine-based subtypes across ADHD and ASD and to clarify their distinct brain structural characteristics. In 83 children with ADHD and/or ASD, we applied unsupervised machine learning (NbClust with K-means) to identify novel neurodevelopmental disorder (NDD) phenotypes using urinary monoamine metabolite profiles. Behavioral symptoms, cognitive performance, cortical surface area, and gray matter volume (GMV) were then evaluated for each NDD phenotype and for 83 children with typical development (TD). Clustering identified two NDD phenotypes: NDD-A (n\u2009=\u200918, characterized by high levels of 4-hydroxy-3-methoxyphenylglycol, 5-hydroxyindoleacetic acid, and homovanillic acid) and NDD-B (n\u2009=\u200965, characterized by low levels of these monoamine metabolites). Moreover, urinary 4-hydroxy-3-methoxyphenylglycol levels correlated positively with social communication difficulties in NDD-A. Behaviorally, the NDD-B group showed significantly lower levels of cognitive control, cognitive flexibility, and inhibitory control than did the TD group. Structurally, compared to the TD group, the NDD-A group showed significant surface area enlargement in the isthmus cingulate gyrus, whereas the NDD-B group exhibited significant GMV reductions in the frontal lobe, precuneus, posterior cingulate cortex, and superior occipital area. These findings suggest that monoaminergic hyper- or hypofunction in individuals with NDD-A and NDD-B is associated with distinct brain structural differences. Such phenotype specificity may provide a novel framework for understanding within-disorder heterogeneity and cross-disorder phenotypic overlaps.</p>"
+        },
+        {
+          "pmid": "39732478",
+          "doi": "10.1136/bmjment-2024-301303",
+          "year": "2024",
+          "authorString": "Matsumoto K, Hamatani S, Kunisato Y, Mizuno Y.",
+          "journal": "",
+          "title": "Components of cognitive-behavioural therapy for mitigating core symptoms in attention-deficit hyperactivity disorder: a systematic review and network meta-analys.",
+          "abstractText": "<h4>Question</h4>Cognitive-behavioural therapy (CBT) is frequently implemented for individuals with attention-deficit hyperactivity disorder (ADHD). It is still unknown which specific components are effective, because CBT is a complex intervention with several components. The objective of this review was to assess the efficacy of CBT components for ADHD.<h4>Study selection and analysis</h4>Building on definitions of the components used in CBT strategies, we conducted network meta-analyses to evaluate the efficacy at both the treatment level (ie, combinations of these components) and the component level (ie, individual component). Primary outcome was treatment response of ADHD core symptoms. Secondary outcomes were total ADHD symptoms, inattention symptoms, hyperactivity-impulsivity symptoms and dropout from the treatment. We searched MEDLINE (via PubMed), Embase, PsycINFO, ClinicalTrials.gov and Cochrane Library for literature published up to 31 March 2022. This review included only randomised controlled trials.<h4>Findings</h4>43 trials with 3817 participants were included in the network meta-analyses. Third-wave therapy (OR=4.80, 95% credible interval (CrI) 2.50 to 9.10), behaviour therapy (OR=3.50, 95% CrI 1.70 to 7.30) and CBT (OR=3.10, 95% CrI 1.70 to 5.70) were treatments that demonstrated superior efficacy compared with placebo. The component-level analyses showed organisational strategies (incremental OR (iOR)=2.03, 95% CI 1.27 to 3.24) and third-wave components (iOR=1.95, 95% CI 1.30 to 2.93) were associated with increase in treatment response. Problem-solving techniques (incremental standardised mean difference=0.42, 95% CI 0.01 to 0.83) were associated with a reduction in inattention symptoms.<h4>Conclusions</h4>Our findings suggest that the optimal treatment package for ADHD may include organisational strategies, third-wave components and problem-solving techniques.<h4>Prospero registration number</h4>CRD42022323898."
+        },
+        {
+          "pmid": "40043540",
+          "doi": "10.1016/j.braindev.2025.104340",
+          "year": "2025",
+          "authorString": "Mizuno Y, Yamashita M, Shou Q, Hamatani S, Cai W.",
+          "journal": "",
+          "title": "A brief review of MRI studies in patients with attention-deficit/hyperactivity disorder and future perspectives.",
+          "abstractText": "Attention-deficit/hyperactivity disorder (ADHD) is a prevalent neurodevelopmental disorder characterized by persistent inattention, hyperactivity, and/or impulsivity that significantly affects academic, occupational, and social functioning. This review summarizes key findings of structural and functional magnetic resonance imaging (MRI) studies investigating the neural underpinnings of ADHD, focusing on T1-weighted structural MRI, diffusion tensor imaging (DTI), task-based functional MRI (task fMRI), and resting-state functional MRI (rs-fMRI). T1-weighted structural MRI studies have revealed reduced gray matter volume in regions implicated in executive function, particularly the frontal cortex, basal ganglia, and cerebellum, along with evidence of delayed cortical maturation. DTI findings highlighted abnormalities in white matter integrity, particularly in the fronto-striatal-cerebellar circuits and connections between the corpus callosum and cingulum. Task fMRI studies have demonstrated reduced activation of brain networks involved in cognitive control, timing, and reward processing, including fronto-striatal and fronto-parietal networks. Furthermore, rs-fMRI research has shown altered connectivity patterns within and between key brain networks, including the default mode, fronto-parietal, and salience networks. Despite these insights, inconsistencies across studies underscore the need for larger and more standardized research efforts. Future research should employ multimodal imaging techniques and advanced analytical methods such as machine learning to better subtype ADHD and customize interventions. Moreover, establishing harmonized imaging protocols across institutions, as exemplified by innovative strategies, such as the traveling-subject method, is crucial for mitigating intersite variability. Through collaborative efforts, neuroimaging studies in ADHD are anticipated to enhance our understanding of the disorder's heterogeneity while informing the development of precise clinical diagnoses and personalized therapeutic interventions."
+        },
+        {
+          "pmid": "37355265",
+          "doi": "10.1136/bmjopen-2022-070157",
+          "year": "2023",
+          "authorString": "Yamashita M, Kagitani-Shimono K, Hirano Y, Hamatani S, Nishitani S, Yao A, Kurata S, Kosaka H, Jung M, Yoshida T, Sasaki T, Matsumoto K, Kato Y, Nakanishi M, Tachibana M, Mohri I, Tsuchiya KJ, Tsujikawa T, Okazawa H, Shimizu E, Taniike M, Tomoda A, Mizuno Y.",
+          "journal": "",
+          "title": "Child Developmental MRI (CDM) project: protocol for a multi-centre, cross-sectional study on elucidating the pathophysiology of attention-deficit/hyperactivity disorder and autism spectrum disorder through a multi-dimensional approach.",
+          "abstractText": "<h4>Introduction</h4>Neuroimaging studies on attention-deficit/hyperactivity disorder (ADHD) and autism spectrum disorder (ASD) have demonstrated differences in extensive brain structure, activity and network. However, there remains heterogeneity and inconsistency across these findings, presumably because of the diversity of the disorders themselves, small sample sizes, and site and parameter differences in MRI scanners, and their overall pathogenesis remains unclear. To address these gaps in the literature, we will apply the travelling-subject approach to correct site differences in MRI scanners and clarify brain structure and network characteristics of children with ADHD and ASD using large samples collected in a multi-centre collaboration. In addition, we will investigate the relationship between these characteristics and genetic, epigenetic, biochemical markers, and behavioural and psychological measures.<h4>Methods and analysis</h4>We will collect resting-state functional MRI (fMRI) and T1-weighted and diffusion-weighted MRI data from 15 healthy adults as travelling subjects and 300 children (ADHD, n=100; ASD, n=100; and typical development, n=100) with multi-dimensional assessments. We will also apply data from more than 1000 samples acquired in our previous neuroimaging studies on ADHD and ASD.<h4>Ethics and dissemination</h4>The study protocol has been approved by the Research Ethics Committee of the University of Fukui Hospital (approval no: 20220601). Our study findings will be submitted to scientific peer-reviewed journals and conferences."
+        },
+        {
+          "pmid": "37076162",
+          "doi": "10.1136/bmjopen-2022-068547",
+          "year": "2023",
+          "authorString": "Hamatani S, Matsumoto K, Kunisato Y, Okawa S, Yamashita M, Mizuno Y.",
+          "journal": "",
+          "title": "Dismantling cognitive-behavioural therapy components for attention-deficit hyperactivity disorder in adolescents and adults: protocol for a network meta-analysis.",
+          "abstractText": "<h4>Introduction</h4>Cognitive-behavioural therapy (CBT) consists of multiple treatment techniques for each treatment model and is tailored to the patient's characteristics. Randomised controlled trials (RCTs) have reported that CBT is effective for attention-deficit/hyperactivity disorder (ADHD); however, which CBT components are effective is unknown. In order to provide the best treatment technique, it is important to know which therapeutic component or combination thereof is more effective and what the specific effect size is.<h4>Methods and analysis</h4>We will perform component network meta-analysis (cNMA). The search will include studies published from database inception up to 31 March 2022, in English. The electronic databases of MEDLINE (via PubMed), EMBASE, PsycINFO, ClinicalTrials.gov and Cochrane Library will be searched. We will systematically identify all RCTs in the treatment of ADHD between the ages of 10 and 60 years, comparing interventions composed of various CBT components with controlled interventions. We will perform pairwise and network meta-analysis with random effects to estimate summary ORs and standardised mean differences. We will assess the risk of bias in selected studies using the Cochrane risk of bias tool.<h4>Ethics and dissemination</h4>Since we will review published papers, ethical approval is not required. The results from this cNMA will provide a panorama of the CBT-based ADHD studies. The results of this study will be published in a peer-reviewed journal.<h4>Prospero registration number</h4>CRD42022323898."
+        },
+        {
+          "pmid": "39162256",
+          "doi": "10.1111/pcn.13717",
+          "year": "2024",
+          "authorString": "Tanaka SC, Kasai K, Okamoto Y, Koike S, Hayashi T, Yamashita A, Yamashita O, Johnstone T, Pestilli F, Doya K, Okada G, Shinzato H, Itai E, Takahara Y, Takamiya A, Nakamura M, Itahashi T, Aoki R, Koizumi Y, Shimizu M, Miyata J, Son S, Aki M, Okada N, Morita S, Sawamoto N, Abe M, Oi Y, Sajima K, Kamagata K, Hirose M, Aoshima Y, Hamatani S, Nohara N, Funaba M, Noda T, Inoue K, Hirano J, Mimura M, Takahashi H, Hattori N, Sekiguchi A, Kawato M, Hanakawa T.",
+          "journal": "",
+          "title": "The status of MRI databases across the world focused on psychiatric and neurological disorders.",
+          "abstractText": "Neuroimaging databases for neuro-psychiatric disorders enable researchers to implement data-driven research approaches by providing access to rich data that can be used to study disease, build and validate machine learning models, and even redefine disease spectra. The importance of sharing large, multi-center, multi-disorder databases has gradually been recognized in order to truly translate brain imaging knowledge into real-world clinical practice. Here, we review MRI databases that share data globally to serve multiple psychiatric or neurological disorders. We found 42 datasets consisting of 23,293 samples from patients with psychiatry and neurological disorders and healthy controls; 1245 samples from mood disorders (major depressive disorder and bipolar disorder), 2015 samples from developmental disorders (autism spectrum disorder, attention-deficit hyperactivity disorder), 675 samples from schizophrenia, 1194 samples from Parkinson's disease, 5865 samples from dementia (including Alzheimer's disease), We recognize that large, multi-center databases should include governance processes that allow data to be shared across national boundaries. Addressing technical and regulatory issues of existing databases can lead to better design and implementation and improve data access for the research community. The current trend toward the development of shareable MRI databases will contribute to a better understanding of the pathophysiology, diagnosis and assessment, and development of early interventions for neuropsychiatric disorders."
+        }
+      ],
+      "epmc_cnma_adhd_search": [
+        {
+          "pmid": "37076162",
+          "doi": "10.1136/bmjopen-2022-068547",
+          "year": "2023",
+          "authorString": "Hamatani S, Matsumoto K, Kunisato Y, Okawa S, Yamashita M, Mizuno Y.",
+          "journal": "",
+          "title": "Dismantling cognitive-behavioural therapy components for attention-deficit hyperactivity disorder in adolescents and adults: protocol for a network meta-analysis.",
+          "abstractText": "<h4>Introduction</h4>Cognitive-behavioural therapy (CBT) consists of multiple treatment techniques for each treatment model and is tailored to the patient's characteristics. Randomised controlled trials (RCTs) have reported that CBT is effective for attention-deficit/hyperactivity disorder (ADHD); however, which CBT components are effective is unknown. In order to provide the best treatment technique, it is important to know which therapeutic component or combination thereof is more effective and what the specific effect size is.<h4>Methods and analysis</h4>We will perform component network meta-analysis (cNMA). The search will include studies published from database inception up to 31 March 2022, in English. The electronic databases of MEDLINE (via PubMed), EMBASE, PsycINFO, ClinicalTrials.gov and Cochrane Library will be searched. We will systematically identify all RCTs in the treatment of ADHD between the ages of 10 and 60 years, comparing interventions composed of various CBT components with controlled interventions. We will perform pairwise and network meta-analysis with random effects to estimate summary ORs and standardised mean differences. We will assess the risk of bias in selected studies using the Cochrane risk of bias tool.<h4>Ethics and dissemination</h4>Since we will review published papers, ethical approval is not required. The results from this cNMA will provide a panorama of the CBT-based ADHD studies. The results of this study will be published in a peer-reviewed journal.<h4>Prospero registration number</h4>CRD42022323898."
+        },
+        {
+          "pmid": "39701638",
+          "doi": "10.1016/s2215-0366(24)00360-2",
+          "year": "2025",
+          "authorString": "Ostinelli EG, Schulze M, Zangani C, Farhat LC, Tomlinson A, Del Giovane C, Chamberlain SR, Philipsen A, Young S, Cowen PJ, Bilbow A, Cipriani A, Cortese S.",
+          "journal": "",
+          "title": "Comparative efficacy and acceptability of pharmacological, psychological, and neurostimulatory interventions for ADHD in adults: a systematic review and component network meta-analysis.",
+          "abstractText": "<h4>Background</h4>The comparative benefits and harms of available interventions for ADHD in adults remain unclear. We aimed to address these important knowledge gaps.<h4>Methods</h4>In this systematic review and component network meta-analysis (NMA), we searched multiple databases for published and unpublished randomised controlled trials (RCTs) investigating pharmacological and non-pharmacological interventions for ADHD in adults from database inception to Sept 6, 2023. We included aggregate data from RCTs comparing interventions against controls or any other eligible active intervention for the treatment of symptoms in adults (ages \u226518 years) with a formal diagnosis of ADHD. Pharmacological therapies were included only if their maximum planned doses were considered eligible according to international guidelines. We included RCTs of at least 1-week duration for medications, of at least four sessions for psychological therapies, and of any length deemed appropriate for neurostimulation. For RCTs of medications, cognitive training, or neurostimulation alone, we included only double-blind RCTs. At least two authors independently screened the identified records and extracted data from eligible RCTs. Our primary outcomes were efficacy (change in ADHD core symptom severity on self-rated and clinician-rated scales at timepoints closest to 12 weeks) and acceptability (all-cause discontinuation). We estimated standardised mean differences (SMDs) and odds ratios (ORs) using random effects pairwise and component NMA, dismantling interventions into specific therapeutic components. This study was registered with PROSPERO (CRD42021265576). People with relevant lived experience were involved in the conduct of the research and writing process.<h4>Findings</h4>Of 32\u2008416 records, 113 unique RCTs encompassing 14\u2008887 participants were eligible for analysis (6787 [45\u00b76%] females, 7638 [51\u00b73%] males, 462 [3\u00b71%] sex not reported). The RCTs encompassed pharmacological therapies (63 [55\u00b78%] of 113 RCTs; 6875 participants), psychological therapies (28 [24\u00b78%] of 113 RCTs; 1116 participants), neurostimulatory therapy and neurofeedback (ten [8\u00b78%] of 113 RCTs; 194 participants), and control conditions (97 [85\u00b78%] of 113 RCTs; 5770 participants). For reduction of ADHD core symptoms at 12 weeks on both self-reported and clinician-reported rating scales, atomoxetine (self-reported scale SMD -0\u00b738, 95% CI -0\u00b756 to -0\u00b721; clinician-reported scale -0\u00b751, -0\u00b764 to -0\u00b737) and stimulants (0\u00b739, -0\u00b752 to -0\u00b726; -0\u00b761, -0\u00b771 to -0\u00b751) had higher efficacy than placebo (Confidence in Network Meta-Analysis [CINeMA] ranging between very low and moderate). Cognitive behavioural therapy (-0\u00b776, -1\u00b726 to -0\u00b726), cognitive remediation (-1\u00b735, -2\u00b742 to -0\u00b727), mindfulness (-0\u00b779, -1\u00b729 to -0\u00b729), psychoeducation (-0\u00b777, -1\u00b735 to -0\u00b718), and transcranial direct current stimulation (-0\u00b778; -1\u00b713 to -0\u00b743) were better than placebo only on clinician-reported measures. Regarding acceptability, all therapeutic components were similar to placebo other than atomoxetine (OR 1\u00b743, 95% CI 1\u00b714 to 1\u00b780; CINeMA moderate) and guanfacine (3\u00b770, 1\u00b722 to 11\u00b719; high), which had lower acceptability compared with placebo. Baseline severity of self-reported ADHD core symptoms, year of publication, percentage of male individuals, and percentage of individuals with ADHD and another mental health condition did not explain the heterogeneity observed in unadjusted non-component models of self-reported ADHD core symptoms. Treatment length had little effect on heterogeneity.<h4>Interpretation</h4>Stimulants and atomoxetine were the only interventions with evidence of beneficial effects in terms of reducing ADHD core symptoms in the short term, supported by both self-reported and clinician-reported ratings. However, atomoxetine was less acceptable than placebo. Medications for ADHD were not efficacious on additional relevant outcomes, such as quality of life, and evidence in the longer term is underinvestigated. The effects of non-pharmacological strategies were inconsistent across different raters. Our network meta-analysis represents the most comprehensive synthesis of available evidence to inform future guidelines in the field.<h4>Funding</h4>UK National Institute for Health and Care Research."
+        }
+      ]
+    },
+    "kuroda_autism_group_cbt": {
+      "protocol_doi": "10.1186/1745-6215-14-231",
+      "protocol_crossref": {
+        "doi": "10.1186/1745-6215-14-231",
+        "title": [
+          "A cognitive-behavioral intervention for emotion regulation in adults with high-functioning autism spectrum disorders: study protocol for a randomized controlled trial"
+        ],
+        "authors": [
+          {
+            "given": "Miho",
+            "family": "Kuroda"
+          },
+          {
+            "given": "Yuki",
+            "family": "Kawakubo"
+          },
+          {
+            "given": "Hitoshi",
+            "family": "Kuwabara"
+          },
+          {
+            "given": "Kazuhito",
+            "family": "Yokoyama"
+          },
+          {
+            "given": "Yukiko",
+            "family": "Kano"
+          },
+          {
+            "given": "Yoko",
+            "family": "Kamio"
+          }
+        ],
+        "journal": "Trials",
+        "volume": "14",
+        "issue": "1",
+        "page": "231",
+        "published": [
+          [
+            2013
+          ]
+        ],
+        "published_print": [
+          [
+            2013
+          ]
+        ],
+        "published_online": null,
+        "is_referenced_by_count": 13
+      },
+      "epmc_author_search": [
+        {
+          "pmid": "36417403",
+          "doi": "10.1371/journal.pone.0277398",
+          "year": "2022",
+          "authorString": "Kuroda M, Kawakubo Y, Kamio Y, Yamasue H, Kono T, Nonaka M, Matsuda N, Kataoka M, Wakabayashi A, Yokoyama K, Kano Y, Kuwabara H.",
+          "journal": "",
+          "title": "Preliminary efficacy of cognitive-behavioral therapy on emotion regulation in adults with autism spectrum disorder: A pilot randomized waitlist-controlled study.",
+          "abstractText": "Previous studies have demonstrated the clinical utility of cognitive-behavioral therapy in improving emotion regulation in children on the autism spectrum. However, no studies have elucidated the clinical utility of cognitive-behavioral therapy in improving emotion regulation in autistic adults. The aim of the present pilot study was to explore the preliminary clinical utility of a group-based cognitive-behavioral therapy program designed to address emotion regulation skills in autistic adults. We conducted a clinical trial based on a previously reported protocol; 31 participants were randomly allocated to the intervention group and 29 to the waitlist control group. The intervention group underwent an 8-week program of cognitive-behavioral therapy sessions. Two participants from the intervention group withdrew from the study, leaving 29 participants (93.5%) in the group. Compared with the waitlist group, the cognitive-behavioral therapy group exhibited significantly greater pre-to-post (Week 0-8) intervention score improvements on the attitude scale of the autism spectrum disorder knowledge and attitude quiz (t = 2.21, p = 0.03, d = 0.59) and the difficulty describing feelings scale of the 20-item Toronto Alexithymia Scale (t = -2.07, p = 0.04, d = -0.57) in addition to pre-to-follow-up (Week 0-16) score improvements on the emotion-oriented scale of the Coping Inventory for Stressful Situations (t = -2.14, p = 0.04, d = -0.59). Our study thus provides preliminary evidence of the efficacy of the group-based cognitive-behavioral therapy program on emotion regulation in autistic adults, thereby supporting further evaluation of the effectiveness of the cognitive-behavioral therapy program in the context of a larger randomized clinical trial. However, the modest and inconsistent effects underscore the importance of continued efforts to improve the cognitive-behavioral therapy program beyond current standards."
+        },
+        {
+          "pmid": "32993775",
+          "doi": "10.1186/s13063-020-04750-z",
+          "year": "2020",
+          "authorString": "Oshima F, Oshima F, William M, Takahashi N, Tsuchiyagaito A, Kuwabara H, Shiina A, Seto M, Hongo M, Iwama Y, Hirano Y, Sutoh C, Taguchi K, Yoshida T, Kawasaki Y, Ozawa Y, Masuya J, Sato N, Nakamura S, Kuno M, Takahashi J, Ohtani T, Matsuzawa D, Inada N, Kuroda M, Ando M, Hori A, Nakagawa A, Shimizu E.",
+          "journal": "",
+          "title": "Cognitive-behavioral family therapy as psychoeducation for adolescents with high-functioning autism spectrum disorders: Aware and Care for my Autistic Traits (ACAT) program study protocol for a pragmatic multisite randomized controlled trial.",
+          "abstractText": "<h4>Background</h4>One aim of an autism spectrum disorder (ASD) diagnosis is to obtain special support for the disorder, though this does not guarantee practical support. We developed a psychoeducational program using cognitive-behavioral therapy (CBT) and Aware and Care for my Autistic Traits (ACAT) for Japanese adolescents with high-functioning ASD and their parents.<h4>Methods</h4>This multisite study is a randomized controlled trial. In total, 24 participants will be assigned to the ACAT group and 24 to the treatment-as-usual (TAU) group. The ACAT group will receive a weekly 100-min session for 6\u2009weeks, regular medical care, and one follow-up session. In this ongoing clinical trial, we will compare the scores of the measures recorded in the pre- and post-intervention stages between the ACAT and TAU groups. A total of 41 patients out of a target of 48 have participated in the trial to date. The primary outcome measure is the Autism Knowledge Questionnaire. Secondary outcome measures include Barriers to Access to Care Evaluation 3rd Edition, the Strengths and Difficulties Questionnaire, the Vineland Adaptive Behavior Scales second edition, the Parenting Resilience Elements Questionnaire, the General Health Questionnaire 12, and the Depression Self-Rating Scale for Children assessments, as well as an electroencephalographic recording.<h4>Discussion</h4>It is expected that participants in the ACAT group will significantly increase their self-understanding and awareness of ASD symptoms compared to those in the TAU group. Additionally, the ACAT group is expected to exhibit improved social adaptation and mental health if children and parents are able to better understand the ASD characteristics through sessions. This intervention will contribute to the establishment of an effective evidence-based treatment strategy for adolescents with ASD.<h4>Trial registration</h4>UMIN Register 000029851 . Registered on January 06, 2018."
+        },
+        {
+          "pmid": "23880333",
+          "doi": "10.1186/1745-6215-14-231",
+          "year": "2013",
+          "authorString": "Kuroda M, Kawakubo Y, Kuwabara H, Yokoyama K, Kano Y, Kamio Y.",
+          "journal": "",
+          "title": "A cognitive-behavioral intervention for emotion regulation in adults with high-functioning autism spectrum disorders: study protocol for a randomized controlled trial.",
+          "abstractText": "<h4>Background</h4>Adults with high-functioning autism spectrum disorders (ASD) have difficulties in social communication; thus, these individuals have trouble understanding the mental states of others. Recent research also suggests that adults with ASD are unable to understand their own mental states, which could lead to difficulties in emotion-regulation. Some studies have reported the efficacy of cognitive-behavioral therapy (CBT) in improving emotion-regulation among children with ASD. The current study will investigate the efficacy of group-based CBT for adults with ASD.<h4>Methods/design</h4>The study is a randomized, waitlist controlled, single-blinded trial. The participants will be 60 adults with ASD; 30 will be assigned to a CBT group and 30 to a waitlist control group. Primary outcome measures are the 20-item Toronto Alexithymia Scale, the Coping Inventory for Stressful Situations, the Motion Picture Mind-Reading task, and an ASD questionnaire. The secondary outcome measures are the Center for Epidemiological Studies Depression Scale, the World Health Organization Quality of Life Scale 26-item version, the Global Assessment of Functioning, State-trait Anxiety Inventory, Social Phobia and Anxiety Inventory, and Liebowitz Social Anxiety Scale. All will be administered during the pre- and post-intervention, and 12 week follow-up periods. The CBT group will receive group therapy over an 8 week period (one session per week) with each session lasting approximately 100 minutes. Group therapy will consist of four or five adults with ASD and two psychologists. We will be using visual materials for this program, mainly the Cognitive Affective Training kit.<h4>Discussion</h4>This trial will hopefully indicate the efficacy of group-based CBT for adults with high- functioning ASD.<h4>Trial registration</h4>This trial was registered in The University Hospital Medical Information Network Clinical Trials Registry No. UMIN000006236."
+        },
+        {
+          "pmid": "23944120",
+          "doi": "",
+          "year": "2013",
+          "authorString": "Kuroda M, Kawakubo Y, Kuwabara H, Kano Y, Kamio Y.",
+          "journal": "",
+          "title": "[Characteristics and adaptive problems of adults with subthreshold ASD in cognitive-behavioral intervention research for emotion regulation].",
+          "abstractText": "Autism spectrum disorders (ASD) are developmental disorders that have social communication deficits as a core symptom. Even adults with high-functioning ASD have difficulties in social communication and, therefore, have deficits in understanding others' minds. Recent research has found that they are unable to understand not only others' minds, but also their own minds. This could lead to difficulties in self-regulation. Some studies have reported the effectiveness of cognitive-behavioral therapy (CBT) in improving self-regulation, especially in reducing anxiety in children and teenagers with ASD. However, few studies have examined adults with ASD. Therefore, this study investigated the efficacy of group-based CBT for adults with ASD. Our hypothesis is that adults with ASD can understand their own emotions. exercise self-regulation, and thus alleviate their own secondary symptoms, such as anxiety and depression. The study is a randomized open-blind study with centralization using minimization and blind assessors. In this paper, we introduce the protocol for this study and examine the characteristics and adaptive problems of people with subthreshold ASD interested in joining this study."
+        }
+      ]
+    }
+  }
+}

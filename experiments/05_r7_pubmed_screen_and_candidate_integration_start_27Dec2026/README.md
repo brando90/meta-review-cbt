@@ -1,0 +1,25 @@
+# Experiment 05: R7 PubMed-Only Abstract Screen, Protocol Follow-Ups, and Candidate Integration (12-27-2026)
+
+**Doc link:** <https://github.com/brando90/meta-review-cbt/blob/main/experiments/05_r7_pubmed_screen_and_candidate_integration_start_27Dec2026/README.md>
+
+**TLDR:** Screened all 93 unique PubMed-only records from the 12-23-2026 R7 PubMed run (slices A1=35, A3=46, A4=18), resolved the two open protocol follow-ups (Matsumoto/Hamatani 2024 ADHD component NMA and Kuroda 2022 autistic-adult CBT pilot RCT are both published), and verified 13 new Crossref-checked candidates for integration into Draft 4.3. No randomized adult trial testing baseline executive function or ADHD diagnosis as a treatment-arm moderator of CBT for anxiety was found.
+
+## What ran
+
+1. `scripts/fetch_r7_pubmed_abstracts.py`: Computed exact PubMed-only PMIDs by subtracting the 10-24-2026 Europe PMC MED IDs (`evidence-screen/data/search-runs/r7-autism-2026-10-24/`) from the 12-23-2026 PubMed IDs (`evidence-screen/data/search-runs/r7-autism-pubmed-2026-12-23/`, using `A3_full_idlist.json`). Fetched XML records via NCBI E-utilities `efetch.fcgi` (`data/r7_pubmed_only_records.json`, `data/r7_pubmed_only_summary.tsv`, `data/r7_pubmed_only_receipt.json`).
+2. `scripts/check_candidates_and_protocols.py`: Checked Crossref and Europe PMC for the seven already-triaged high-value candidates from `d2-e1-screen-2026-10-25.md` and `r7-autism-search-2026-10-24.md`, plus publication follow-ups for Hamatani et al. (2023) (`10.1136/bmjopen-2022-068547`) and Kuroda et al. (2013) (`10.1186/1745-6215-14-231`) (`data/candidates_and_protocols.json`).
+3. `scripts/resolve_new_bibtex.py`: Verified Crossref metadata (title, authors, year, journal, DOI) for all 13 selected entries (`data/verified_new_bibtex.json`, `data/verified_new_entries.bib`).
+
+## Key scientific findings
+
+- **Hamatani et al. (2023) ADHD component NMA protocol is now published:** Matsumoto, Hamatani, Kunisato & Mizuno (2024, *BMJ Mental Health*, `10.1136/bmjment-2024-301303`; 43 RCTs, $N=3{,}817$). Organisational strategies (incremental OR $= 2.03$, 95% CI $[1.27, 3.24]$), third-wave components (iOR $= 1.95$, 95% CI $[1.30, 2.93]$), and problem-solving (iSMD $= 0.42$, 95% CI $[0.01, 0.83]$ for inattention) were associated with core ADHD benefit; cognitive restructuring was not singled out as an incremental active component. Direct head-to-head dismantling trials of cognitive restructuring in adult ADHD remain absent.
+- **Kuroda et al. (2013) autistic-adult CBT protocol is now published:** Kuroda et al. (2022, *PLOS ONE*, `10.1371/journal.pone.0277398`), a pilot waitlist-controlled RCT of CBT for emotion regulation in autistic adults reporting modest and inconsistent effects.
+- **PubMed-only R7 screen (93 unique PMIDs: 89 journal articles + 4 book/GeneReviews entries; single-agent abstract screen):**
+  - **A1 (35 PubMed-only adult autism CBT trials/reviews):** Adds recent adult RCTs/pilots including Spaargaren et al. (2026, *SLEEP*, $N=163$ i-Sleep Autism RCT vs waitlist: insomnia $d=1.02\ [0.65, 1.40]$, maintained at 6 months, 50% completed all 5 modules, no significant effects on anxiety, depression, or daily functioning), Taguchi et al. (2026, pilot feasibility RCT $N=44$ chronic pain + NDD traits), Kuroda et al. (2022), Hesselmark et al. (2014), Russell et al. (2019/2020 ADEPT feasibility RCT), Gaigg et al. (2020), Rodgers et al. (2024 PAT-A pilot RCT), Westerberg et al. (2023), plus Roisenberg et al. (2025, $n=71$ uncontrolled modified group CBT did not increase camouflaging) and meta-analyses/NMAs (Linden et al., 2023; Wichers et al., 2023; Ding et al., 2025). None tests a baseline executive-function moderator in autistic adults.
+  - **A3 (46 PubMed-only autism CBT moderator/predictor records):** Youth/family/alliance/measurement/genetic predictors (e.g., White et al. 2015; van Steensel et al. 2017; Chen et al. 2025 anxiety-scale accuracy in autistic children; Andersson et al. 2019 & Bäckman et al. 2025 adult iCBT polygenic scores). In Bäckman et al. (2025, $N=2{,}668$ Swedish MULTI-PSYCH adults in iCBT for depression/panic/SAD), polygenic scores for ADHD and autism were **not** significantly associated with symptom change (only educational attainment PGS was: $B=-0.69$, $p=0.034$).
+  - **A4 (18 PubMed-only adult ADHD + anxiety moderator/predictor records):** El Alaoui et al. (2015, *PLOS ONE*, $N=764$ routine-care adults in therapist-guided iCBT for social anxiety disorder) found that **ADHD-like symptoms predicted lower adherence** (observational cohort, self-rated symptoms, not a randomized treatment-arm moderation test). No randomized adult trial testing baseline EF or clinical ADHD diagnosis as a moderator of CBT for anxiety was identified.
+
+## Caveats
+
+- Single-agent abstract-level screening; no independent second screener; PsycINFO/Ovid run still pending.
+- All 13 newly added entries are abstract-verified (with Crossref DOI/title/author/year checks); full-text verification of the paywalled entries remains future work.

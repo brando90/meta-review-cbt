@@ -1,0 +1,24 @@
+panel,category,label,bib_key,doi,metric,value,ci_low,ci_high,scope_note,source_section
+attenuation,Waitlist / inactive,Anxiety vs waitlist (floor),cuijpers2025unified,10.1001/jamapsychiatry.2025.0482,g,0.94,,,375 trials; waitlist > 0.94,07-evidence.tex
+attenuation,Waitlist / inactive,Social anxiety vs inactive,cuijpers2016update,10.1002/wps.20346,g,0.88,,,144 trials (SAD),07-evidence.tex
+attenuation,Waitlist / inactive,Depression vs inactive,cuijpers2016update,10.1002/wps.20346,g,0.75,,,144 trials (MDD),07-evidence.tex
+attenuation,Waitlist / inactive,Adult ADHD vs waitlist,young2020cbt,10.1177/1087054716664413,SMD,0.76,,,Adult ADHD meta-analysis,10-adhd-cbt.tex
+attenuation,Placebo / multiverse,Anxiety vs placebo,carpenter2018cbt,10.1002/da.22728,g,0.56,,,41 RCTs (N=2843),07-evidence.tex
+attenuation,Placebo / multiverse,Psychotherapy multiverse,plessen2023multiverse,10.1136/bmjment-2022-300626,g,0.56,,,4281 meta-analyses (all therapies),15-mechanism.tex
+attenuation,Active / bias-adjusted,Depression published NIH,driessen2015publicationbias,10.1371/journal.pone.0137864,g,0.52,0.37,0.68,20 published comparisons,07-evidence.tex
+attenuation,Active / bias-adjusted,Adult ADHD vs active control,young2020cbt,10.1177/1087054716664413,SMD,0.43,,,Adult ADHD meta-analysis,10-adhd-cbt.tex
+attenuation,Active / bias-adjusted,Depression + unpublished NIH,driessen2015publicationbias,10.1371/journal.pone.0137864,g,0.39,0.08,0.70,26 comparisons (+6 unpub; p=.07),07-evidence.tex
+attenuation,Active / bias-adjusted,Umbrella vs placebo/TAU,leichsenring2022umbrella,10.1002/wps.20941,g,0.34,,,102 meta-analyses (3782 RCTs),07-evidence.tex
+attenuation,Active / bias-adjusted,Depression bias-adjusted,cuijpers2019eysenck,10.1017/s2045796018000057,g,0.31,,,Adjusted from g=0.70 (23% low RoB),07-evidence.tex
+attenuation,Active / bias-adjusted,Depression high-quality only,cuijpers2009quality,10.1017/s0033291709006114,d,0.22,,,11/115 trials (vs d=0.74 rest),15-mechanism.tex
+attenuation,Component increment,Full vs reduced depression CBT,cuijpers2017components,10.1080/10503307.2017.1395922,g,0.21,0.03,0.39,16 studies (22 comparisons),08-ingredients.tex
+failure,Dropout,Pre-treatment CBT dropout,Fernandez2015Dropout,10.1037/ccp0000044,pct,15.9,,,115 CBT studies (N=20995),12-nonresponse.tex
+failure,Dropout,During-treatment CBT dropout,Fernandez2015Dropout,10.1037/ccp0000044,pct,26.2,,,115 CBT studies (N=20995),12-nonresponse.tex
+failure,Dropout,All-psychotherapy dropout,Swift2012Premature,10.1037/a0028226,pct,19.7,,,669 studies (not CBT-specific),12-nonresponse.tex
+failure,Non-remission / routine,Anxiety non-remission (trials),springer2018remission,10.1016/j.cpr.2018.03.002,pct,49.0,,,100 articles (51.0% remitted),01-introduction.tex
+failure,Non-remission / routine,Routine IAPT non-recovery,Gyani2013IAPT,10.1016/j.brat.2013.06.004,pct,59.7,,,N=19395 (40.3% reliably recovered),12-nonresponse.tex
+failure,Relapse,1-year depression relapse,Vittengl2007Relapse,10.1037/0022-006x.75.3.475,pct,29.0,,,After acute cognitive therapy,12-nonresponse.tex
+failure,Relapse,2-year depression relapse,Vittengl2007Relapse,10.1037/0022-006x.75.3.475,pct,54.0,,,After acute cognitive therapy,12-nonresponse.tex
+failure,Harms & monitoring,Guided iCBT deterioration,Rozental2017Deterioration,10.1037/ccp0000158,pct,5.8,,,Treated arm (vs 17.4% control),12-nonresponse.tex
+failure,Harms & monitoring,Control-arm deterioration,Rozental2017Deterioration,10.1037/ccp0000158,pct,17.4,,,Control arm in guided iCBT trials,12-nonresponse.tex
+failure,Harms & monitoring,Trials NOT monitoring harms,Jonsson2014Harms,10.1016/j.cct.2014.02.005,pct,79.0,,,132 trials (only 21% monitored),12-nonresponse.tex

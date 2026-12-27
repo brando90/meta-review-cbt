@@ -21,9 +21,9 @@ Status key: **S** supported, **P** partly supported, **N** not supported / contr
 | 11 | Restructuring is not the active ingredient | Many null component results, often underpowered; positive findings in some disorders and comparisons | **Contested** | 8 |
 | 12 | Exposure/behavioural elements carry the benefit | Supported in some component comparisons; exposure may act via expectancy change | P | 8 |
 | 13 | Executive function moderates CBT outcome | Overall outcome mostly null; skill-level signal in older adults; opposite direction in two samples | **P (skill-level only)** | 11 |
-| 14 | ADHD moderates CBT for anxiety in adults | No adult study identified in the earlier targeted search. Child data: no moderation | **G** | 10, 11 |
+| 14 | ADHD moderates CBT for anxiety in adults | No randomized adult moderation trial identified (including 12-27 PubMed A4 screen). Observational: ADHD-like symptoms predicted lower iCBT adherence in adult SAD (N=764, El Alaoui 2015); ADHD PGS null in adult iCBT (N=2,668, Bäckman 2025). Child data: no moderation (Gould 2018; Ng-Cordell 2025, N=167) | **G (randomized adult test)** | 10, 11 |
 | 15 | Mindfulness/acceptance approaches are not established as superior to CBT | Non-significant pooled contrasts do not establish universal equivalence; mindfulness-based stress reduction non-inferior to escitalopram is a different comparison | P | 9 |
-| 16 | Adult ADHD CBT works, mostly as an adjunct, with behavioural active ingredient | Modest effects, reduced versus active controls and blinded raters; guidelines adjunct; mechanism inferred, not established | P | 10 |
+| 16 | Adult ADHD CBT works, mostly as an adjunct, with behavioural active ingredient | Modest effects, reduced vs active controls and rater-dependent (Jensen 2016; Ostinelli 2025); 3-mo but not 6/9-mo add-on edge (Li & Zhang 2024); CNMA of 43 RCTs highlights organisational/third-wave/problem-solving components (Matsumoto/Hamatani 2024); burden linked to homework and cognitive load (Sobolak 2026) | P | 10 |
 
 ## Draft 3 additions: reasons beyond executive function (R4-R10)
 
@@ -35,7 +35,7 @@ Status key: **S** supported, **P** partly supported, **N** not supported / contr
 | 20 | Gains erode after CBT ends | 29% relapse at 1 year, 54% at 2 after cognitive therapy; better than stopping medication (OR 2.61) | P | 12 |
 | 21 | CBT does harm | Deterioration lower than in controls (5.8% vs 17.4%); 5-20% unwanted events across psychotherapy; harms rarely monitored (21%) | **P (reporting S, harm excess N)** | 12 |
 | 22 | Comorbidity, chronicity and adversity limit CBT | Personality disorder OR 2.16, maltreatment OR 1.43, chronic depression d = 0.23; all treatments | P (not CBT-specific) | 13 |
-| 23 | CBT fails neurodivergent patients | Autistic adults: 10 RCTs, very uncertain; rater-dependent effects | **G** | 13 |
+| 23 | CBT fails neurodivergent patients | Autistic adults: 10 RCTs very uncertain (Pérez-Castilla 2026); rater-dependent (Weston 2016); recent i-Sleep Autism RCT (N=163, Spaargaren 2026) improved insomnia (d=1.02) with 50% full completion and null anxiety/depression spillover; Kuroda 2022 pilot modest/inconsistent; youth adapted vs standard non-significant (Roberts & Rankin 2025) | **G / thin** | 13 |
 | 24 | CBT is culturally biased | Adapted CBT g = 0.67 and 0.52 over unadapted; trials exclude linguistic minorities | P | 13 |
 | 25 | Access and context drive failure | Waits and missed appointments predict worse IAPT outcomes; service factors 33% of variance; LMIC lay delivery works | S | 13 |
 | 26 | Poor delivery explains non-response | Therapist effects about 5%; adherence/competence r = .02/.07 pooled; no causal tests of drift | **P/G** | 14 |
