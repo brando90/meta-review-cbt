@@ -1,8 +1,8 @@
-# Claim-by-claim evidence map (Draft 4.1)
+# Claim-by-claim evidence map (Draft 4.4)
 
 **Doc link:** <https://github.com/brando90/meta-review-cbt/blob/main/review/claim_evidence_map.md>
 
-**TLDR:** The review retains all ten proposed reasons cognitive behavioral therapy (CBT) may fail, with executive function and attention-deficit/hyperactivity disorder (ADHD) as the deepest case study. The evolutionary, evidence-selection, clinical-formulation and clinical-feedback claims have separate evidence grades and explicit limits below.
+**TLDR:** The review retains all ten proposed reasons cognitive behavioral therapy (CBT) may fail, with executive function and attention-deficit/hyperactivity disorder (ADHD) as the deepest case study. Updated through Draft 4.4 (`12-28-2026`) with Experiment 07 observational IPD moderation checks, Experiment 08 preliminary AMSTAR-2/ROBIS domain appraisal, and David H. Barlow's Unified Protocol in Section 15.
 
 Status key: **S** supported, **P** partly supported, **N** not supported / contradicted, **G** gap in the sources searched, **Contested** credible evidence on both sides. A gap is not proof of absence. Section numbers refer to the current `latex/main.tex` input order. The first two tables retain earlier source checks; the Draft 4 and Draft 4.1 tables record targeted extensions, not a fresh verification of the entire bibliography.
 
@@ -79,3 +79,11 @@ See the [clinical-feedback change record](../experiments/03_clinical_goals_engag
 - [`deep-research/sources/evidence-selection.md`](../deep-research/sources/evidence-selection.md): publication selection, researcher allegiance and the narrower unestablished reviewer hypothesis.
 - [`deep-research/sources/clinical-engagement.md`](../deep-research/sources/clinical-engagement.md): acceptance, readiness, reactance, alliance, rupture repair and feedback.
 - Candidate manifests, metadata receipts and explicit reading receipts live in the three named `experiments/` folders linked from those notes; retrieval status alone is never content verification.
+
+## Draft 4.4 additions (12-28-2026): observational IPD checks, preliminary AMSTAR-2/ROBIS appraisal, and Barlow's Unified Protocol
+
+| # | Claim | Key evidence (see paper) | Status | Section |
+|---|---|---|---|---|
+| 46 | Baseline executive planning or ADHD Life Productivity moderates full-package adult CBT outcomes in open observational cohorts | Reanalysis of Donegan et al. (2025, PIPS $N=781$) and Wettstein et al. (2026, adult ADHD $N=620$; $n=1{,}252$ distinct in 4 primary HC3-OLS models: 3 treatment-by-proxy interactions + 1 within-iCBT slope): all 4 nonsignificant after Holm correction ($p_{\text{Holm}}=0.744$–$1.000$, residualized $|\text{partial } r|\le 0.052$; zero-CGT sensitivity $n=542, p=.580/.848$). Observational only; does not establish equivalence or directly test randomized component-specific P1/P4 | **N (in observational full-package proxies); G (randomized P1/P4)** | 11, 17 |
+| 47 | Core cited CBT meta-analyses uniformly meet AMSTAR-2 critical-domain standards | Single-rater preliminary appraisal of 10/24 retrieved full-text core reviews (8/10 covering R3; 13 paywalled + 1 PMC stub pending; 0 assigned R7/R8): 6/10 registered protocol (I2), 2/10 cited excluded-study list (I7), 2/10 High/Mod (1/10 strict), 4/10 Low (5/10 strict), 4/10 Critically Low; preliminary ROBIS D1–D4: 5 Low, 5 Unclear | **P (preliminary single-rater; 14/24 pending full text)** | 2 |
+| 48 | Barlow's Unified Protocol (UP) addresses single-disorder fragmentation while leaving module-specific mediation open | Barlow et al. (2017, $N=223$): statistically equivalent to single-disorder CBT protocols with higher odds of completion (OR $=3.11$ $[1.44, 6.74]$); meta-analyses (Sakiris & Berle 2019, $N=1{,}244$; Carlucci et al. 2021, youth+adult $N=2{,}183$, RCT $g=0.452$) show moderate-to-large effects; yet module-sequence RCT (Southward et al. 2023, $N=70$) found no significant module-specific mechanism differentiation | **S (equivalence & completion); Contested (module specificity)** | 15 |
