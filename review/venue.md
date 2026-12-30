@@ -1,21 +1,24 @@
 # Venue recommendation & 50-page budget analysis
 
-Details below come from the journals' public author pages and third-party summaries (retrieved 2026-10-21; length and formatting audit updated 12-28-2026). **Confirm limits on the official page before submission.**
+**Doc link:** <https://github.com/brando90/meta-review-cbt/blob/main/review/venue.md>
+
+**TLDR:** *Clinical Psychology Review* (Elsevier) remains the primary target and *Perspectives on Psychological Science* (APS/SAGE) the strongest conceptual test-case venue. Draft 4.5 (`12-29-2026`) fixes the `1–7` keyword limit in `latex/main.tex` (`7` keywords) and delivers two deterministic, non-destructive execution blueprints in [`experiments/11_cpr_50page_pruning_and_split_blueprint_start_29Dec2026/BLUEPRINT_50PAGE_CPR_AND_POPS_SPLIT_12-29-2026.md`](../experiments/11_cpr_50page_pruning_and_split_blueprint_start_29Dec2026/BLUEPRINT_50PAGE_CPR_AND_POPS_SPLIT_12-29-2026.md): **Option A** (`49 <= 50` pages single *CPR* manuscript) and **Option B** (`175`-word *PoPS* EF/ADHD paper + `39`-page/`186`-word *CPR* umbrella review).
 
 | Journal | Fit | Format | Length | Notes |
 |---|---|---|---|---|
-| **Clinical Psychology Review** (Elsevier) **(pick)** | Best fit: publishes substantive reviews of topics germane to clinical psychology, including theoretical reviews | Elsevier `elsarticle`; APA style; **unnumbered headings**; **1–7 keywords** (currently 10 in `main.tex`); separate **Highlights**; consistent American English (standardized in Draft 4.4) | **Ordinarily up to 50 pages including references and tables** (exceptions require editorial permission); abstract up to 250 words | Expects systematic-review standards (PRISMA/PRIOR + formal RoB recommended). Draft 4.4 adds a draft PRISMA-P/PRIOR protocol and preliminary single-rater AMSTAR-2/ROBIS domain audit (`10/24` retrieved full texts). |
-| Perspectives on Psychological Science (APS / SAGE) | Strong conceptual, integrative fallback; broader audience | APA 7; SAGE template | No hard word limit found; **abstract up to 200 words** | Reviews of controversies and scientific debates are a listed article type. Requires trimming abstract from `213` rendered words to `<= 200` words and focusing prose for broader psychologists. |
-| Psychological Medicine (Cambridge UP) | Fits a clinically oriented review | CUP format; APA references | Review article usually up to 4,500 words, 250-word abstract, up to 5 tables/figures | Tight word budget; would require a major condensed version (~37% of current body length). |
+| **Clinical Psychology Review** (Elsevier) **(pick)** | Best fit: publishes substantive critical and systematic reviews germane to clinical psychology | Elsevier `elsarticle`; APA style; **unnumbered headings**; **1–7 keywords** (`7` in Draft 4.5 — **PASS**); separate **Highlights** (`5` bullets `<= 78/85` chars drafted in Exp 11); American English (standardized) | **Ordinarily up to 50 pages including references and tables**; abstract up to 250 words (`212` words in Draft 4.5 — **PASS**) | Draft 4.5 expands full-text AMSTAR-2/ROBIS Phase 3 appraisal to `35/48` (`72.9%`) across `10/10` reasons `R1–R10`, adds CCA primary-study overlap matrices (`19.33%` / `12.00%`), and adds pre-registered Metapsy open-RCT sensitivity checks (`Exp 10B`). |
+| **Perspectives on Psychological Science** (APS / SAGE) | Strong conceptual & empirical-debate venue, ideal for **Option B1** (`R1` EF/stress/adult-ADHD test case + `Exp 07/10A` IPD/TOST) | APA 7; SAGE template | No hard page limit; **abstract up to 200 words** (`175`-word ready-to-paste abstract verified in Exp 11) | Reviews of controversies and scientific debates with falsifiable predictions (`P1–P5`) fit directly. |
+| Psychological Medicine (Cambridge UP) | Clinically oriented condensed fallback | CUP format; APA references | Usually up to 4,500 words, 250-word abstract, up to 5 tables/figures | Tight word budget (~36% of current body prose). |
 
-## Draft 4.4 Length & Formatting Audit (`12-28-2026`)
+## Draft 4.5 Length, Formatting & Blueprint Audit (`12-29-2026`, Experiment 11)
 
-| Component | Current Draft 4.4 (`elsarticle` `[preprint,12pt]`) | CPR Guideline | Gap & Action Required |
-|---|---:|---:|---|
-| Abstract | `213` rendered words (`210` stripped source tokens) | `<= 250` words (`<= 200` PoPS) | **PASS** for CPR (`-13` words needed if pivoting to PoPS). |
-| Keywords | `10` keywords | `1–7` keywords | Prune `3` keywords in `latex/main.tex` before CPR submission. |
-| Body prose + 2 tables + 3 figures + Declarations | `41` pages (pp. 1–41; `~12,100` words across 17 sections) | Unnumbered headings + Highlights required | Tighten prose `~15–20%` (`~30–31` pages) and convert headings to unnumbered before CPR submission. |
-| Bibliography (`294` unique cited keys) | `37` pages (pp. 42–78) | — | **Primary driver of overrun:** `elsarticle-harv` at 12pt `preprint` uses `~7.9` references/page. |
-| **Total PDF length** | **`78` pages** | **Ordinarily `<= 50` pages** | **`+28` pages over CPR ordinary limit.** Either prune redundant citations from `294` to `~135–150` primary anchors (`~18–19` ref pages) + tighten prose to `~30–31` pages, request an editorial exception, or pivot/split to *Perspectives on Psychological Science* (Open Question 6). |
+| Component | Current Draft 4.5 (`elsarticle` `[preprint,12pt]`) | Option A (Single-Paper *CPR* Trim) | Option B (Two-Paper *PoPS* + *CPR* Split) | CPR / PoPS Guideline Status |
+|---|---:|---:|---:|---|
+| Abstract | `212` stripped words | `212` words (`<= 250`) | **B1 (*PoPS*):** `175` words (`<= 200`) / **B2 (*CPR*):** `186` words (`<= 250`) | **PASS** |
+| Keywords | **`7` keywords** (fixed in Draft 4.5) | `7` keywords | `6–7` keywords per paper | **PASS (`1–7` CPR rule)** |
+| Highlights | Drafted in Exp 11 (`5` bullets, max `78/85` chars) | Ready to upload (`<= 85` chars incl. spaces) | Ready for B2 (`<= 85` chars incl. spaces) | **PASS** |
+| Body prose + floats + Declarations | `44` pages (pp. 1–44; `12,641` stripped words, `2` tables, `4` figs) | `35` pages (`9,255` words, `-26.8%` prose tightening) | **B1:** `~5,846` words / **B2:** `27` pages (`7,214` words) | Unnumbered headings applied at final submission |
+| Bibliography | `37` pages (pp. 45–81; `297` cited keys, `8.03` refs/page) | `14` pages (`110` retained primary/narrative/multi-sec anchors, `0` orphaned multi-key brackets) | **B1:** `169` keys / **B2:** `12` pages (`89` retained anchors) | **Primary lever for 50-page compliance** |
+| **Total PDF length** | **`81` pages** (full archival feedback draft) | **`49` pages (`<= 50`)** | **B1:** no page cap / **B2:** **`39` pages (`<= 50`)** | **Both Option A & Option B2 PASS `<= 50`p** |
 
-See dual-family QA editorial calibration in `review/HONEST_VENUE_READINESS_ASSESSMENT_12-28-2026.md`.
+See [`review/HONEST_VENUE_READINESS_ASSESSMENT_12-29-2026.md`](HONEST_VENUE_READINESS_ASSESSMENT_12-29-2026.md) for editorial readiness calibration.

@@ -1,0 +1,19 @@
+cluster,source_a,k_a,source_b,k_b,shared_studies,jaccard_pct,containment_of_smaller_pct
+Depression_CBT_Syntheses,Metapsy_Depression_CBT_Efficacy (Cuijpers 2023/2025 corpus),259,Metapsy_Depression_CBT_Response (8-disorder response corpus),96,92,34.98,95.83
+Depression_CBT_Syntheses,Metapsy_Depression_CBT_Efficacy (Cuijpers 2023/2025 corpus),259,Ebert_2016_iCBT_Deterioration_IPDMA (Table 1),18,12,4.53,66.67
+Depression_CBT_Syntheses,Metapsy_Depression_CBT_Response (8-disorder response corpus),96,Ebert_2016_iCBT_Deterioration_IPDMA (Table 1),18,5,4.59,27.78
+Anxiety_Transdiagnostic_CBT_Syntheses,Metapsy_GAD_CBT,40,Metapsy_Panic_CBT,55,4,4.4,10.0
+Anxiety_Transdiagnostic_CBT_Syntheses,Metapsy_GAD_CBT,40,Metapsy_SAD_CBT,46,1,1.18,2.5
+Anxiety_Transdiagnostic_CBT_Syntheses,Metapsy_GAD_CBT,40,Metapsy_Transdiagnostic_CBT,30,0,0.0,0.0
+Anxiety_Transdiagnostic_CBT_Syntheses,Metapsy_GAD_CBT,40,Metapsy_Anxiety_CBT_Response (GAD+Panic+SAD),121,38,30.89,95.0
+Anxiety_Transdiagnostic_CBT_Syntheses,Metapsy_GAD_CBT,40,Ougrin_2011_CT_vs_Exposure (Tables 1-4),20,0,0.0,0.0
+Anxiety_Transdiagnostic_CBT_Syntheses,Metapsy_Panic_CBT,55,Metapsy_SAD_CBT,46,0,0.0,0.0
+Anxiety_Transdiagnostic_CBT_Syntheses,Metapsy_Panic_CBT,55,Metapsy_Transdiagnostic_CBT,30,0,0.0,0.0
+Anxiety_Transdiagnostic_CBT_Syntheses,Metapsy_Panic_CBT,55,Metapsy_Anxiety_CBT_Response (GAD+Panic+SAD),121,37,26.62,67.27
+Anxiety_Transdiagnostic_CBT_Syntheses,Metapsy_Panic_CBT,55,Ougrin_2011_CT_vs_Exposure (Tables 1-4),20,1,1.35,5.0
+Anxiety_Transdiagnostic_CBT_Syntheses,Metapsy_SAD_CBT,46,Metapsy_Transdiagnostic_CBT,30,0,0.0,0.0
+Anxiety_Transdiagnostic_CBT_Syntheses,Metapsy_SAD_CBT,46,Metapsy_Anxiety_CBT_Response (GAD+Panic+SAD),121,38,29.46,82.61
+Anxiety_Transdiagnostic_CBT_Syntheses,Metapsy_SAD_CBT,46,Ougrin_2011_CT_vs_Exposure (Tables 1-4),20,1,1.54,5.0
+Anxiety_Transdiagnostic_CBT_Syntheses,Metapsy_Transdiagnostic_CBT,30,Metapsy_Anxiety_CBT_Response (GAD+Panic+SAD),121,0,0.0,0.0
+Anxiety_Transdiagnostic_CBT_Syntheses,Metapsy_Transdiagnostic_CBT,30,Ougrin_2011_CT_vs_Exposure (Tables 1-4),20,0,0.0,0.0
+Anxiety_Transdiagnostic_CBT_Syntheses,Metapsy_Anxiety_CBT_Response (GAD+Panic+SAD),121,Ougrin_2011_CT_vs_Exposure (Tables 1-4),20,2,1.44,10.0

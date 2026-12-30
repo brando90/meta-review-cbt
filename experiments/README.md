@@ -1,27 +1,24 @@
-# Evidence extensions and proposed analyses
+# Evidence extensions and reproducible quantitative analyses (`experiments/`)
 
 **Doc link:** <https://github.com/brando90/meta-review-cbt/blob/main/experiments/README.md>
 
-**TLDR:** These folders contain the Draft 4 revision plans and Draft 4.1 clinical-feedback follow-up, with source-reading records and reproducible checks. They do not contain new participant experiments or newly pooled treatment effects; the proposed analyses below have not been run.
+**TLDR:** Houses all numbered evidence extensions, screening audits, secondary open-data reanalyses, methodological appraisals, and venue blueprints (`00`–`11`) on `main` (never in long-lived branches). For impact ranking and paper placement, see the root [`README.md`](../README.md) Ranked Experiment-Impact Guide and [`LOG.md`](LOG.md).
 
-## Completed evidence extensions — 11-08-2026
+## Active & Completed Experiment Folders (`00`–`11`)
 
-| Folder | Deliverable |
-|---|---|
-| [`01_1st_principles_evolutionary_argument_against_cbt/`](01_1st_principles_evolutionary_argument_against_cbt/) | Evolutionary-learning plan, 23 candidate records, shared retrieval/export/check scripts and the main revision checkpoint. |
-| [`02_cbt_are_the_reviewers_so_of_course_it_has_the_most_evidence_most_accepted/`](02_cbt_are_the_reviewers_so_of_course_it_has_the_most_evidence_most_accepted/) | Evidence-selection plan and eight candidate records, separating allegiance/publication selection from unestablished reviewer suppression. |
-| [`03_clinical_goals_engagement_and_timing/`](03_clinical_goals_engagement_and_timing/) | Clinical-perspective plan, source-linked blog paragraph, [clinical-feedback refinements](03_clinical_goals_engagement_and_timing/clinical_feedback_revision.md) and fourteen candidate records: eight initial sources, four baseline citations revisited during fixes, and two checked for the follow-up. |
+| Folder | Date | Summary |
+|---|---|---|
+| [`11_cpr_50page_pruning_and_split_blueprint_start_29Dec2026/`](11_cpr_50page_pruning_and_split_blueprint_start_29Dec2026/README.md) | `12-29-2026` | Deterministic Option A (`49 <= 50`p single *CPR* trim, `110` retained anchors, `0` orphaned multi-citation brackets, `5` Highlights `<= 78/85` chars) and Option B (*PoPS* `175`w + *CPR* `39`p/`186`w split) blueprints (`3/3` tests). |
+| [`10_public_rct_and_ipd_sensitivity_checks_start_29Dec2026/`](10_public_rct_and_ipd_sensitivity_checks_start_29Dec2026/README.md) | `12-29-2026` | Pre-registered (`2f77c53`) IPD TOST equivalence / overlap-weighted / bottom-quartile checks (`N=1,401` / `n=1,252`, Two-Step QC `705/781`) + study-unique REML+HKSJ sensitivity suite across `6` ODC-By-1.0 Metapsy open RCT databases (`k=394` anxiety/depression CBT RCTs; `k=271` unique CBT response RCTs across `7` disorders; `5/5` tests). |
+| [`09_oa_amstar2_robis_r1_r10_and_cca_overlap_start_29Dec2026/`](09_oa_amstar2_robis_r1_r10_and_cca_overlap_start_29Dec2026/README.md) | `12-29-2026` | Expanded `35/48` (`72.9%`) open-access/PMC full-text AMSTAR-2 and ROBIS Phase 3 appraisal covering `10/10` reasons `R1–R10` + exact Depression (`19.33%`) and Anxiety (`12.00%`) CCA primary-study overlap matrices (`3/3` tests). |
+| [`08_prisma_prior_protocol_and_amstar2_robis_audit_start_28Dec2026/`](08_prisma_prior_protocol_and_amstar2_robis_audit_start_28Dec2026/README.md) | `12-28-2026` | Draft PRISMA-P/PRIOR umbrella protocol (`NOT YET REGISTERED`) + frozen Wave-1 baseline `10/24` AMSTAR-2/ROBIS domain audit (`3/3` tests). |
+| [`07_open_ipd_ef_adhd_moderation_test_start_28Dec2026/`](07_open_ipd_ef_adhd_moderation_test_start_28Dec2026/README.md) | `12-28-2026` | Secondary observational adult IPD moderation checks (`Donegan 2025` PIPS `N=781`; `Wettstein 2026` adult ADHD `N=620`; `4/4` nonsignificant, `p_Holm=0.744–1.000`, aggregate-only Fig. 2; `5/5` tests). |
+| [`06_quantitative_attenuation_and_failure_audit_start_27Dec2026/`](06_quantitative_attenuation_and_failure_audit_start_27Dec2026/README.md) | `12-27-2026` | `23` DOI-verified meta-analytic benchmarks rendered as Figs. 1 & 4 (`3/3` tests). |
+| [`05_r7_pubmed_screen_and_candidate_integration_start_27Dec2026/`](05_r7_pubmed_screen_and_candidate_integration_start_27Dec2026/README.md) | `12-27-2026` | Screened `93` unique PubMed-only R7 records, settled `Matsumoto 2024` & `Kuroda 2022`, integrated `13` Crossref-verified citations. |
+| [`04_cbt_limits_outline_personal_communication_start_25Oct2026/`](04_cbt_limits_outline_personal_communication_start_25Oct2026/README.md) | `12-08-2026` | Historical Oct 2026 planning notes archived cleanly on `main` (personal details stripped). |
+| [`03_clinical_goals_engagement_and_timing/`](03_clinical_goals_engagement_and_timing/changes_clinical_perspective.md) | `11-08-2026` | Clinical goals, acceptance, alliance, reactance, feedback, timing, and top-down vs. strategic restructuring (`14` candidate receipts). |
+| [`02_cbt_are_the_reviewers_so_of_course_it_has_the_most_evidence_most_accepted/`](02_cbt_are_the_reviewers_so_of_course_it_has_the_most_evidence_most_accepted/changes_cbt_reviewer_bias.md) | `11-08-2026` | Researcher allegiance & publication selection vs. unestablished CBT-specific reviewer suppression (`8` candidate receipts). |
+| [`01_1st_principles_evolutionary_argument_against_cbt/`](01_1st_principles_evolutionary_argument_against_cbt/changes_to_paper_based_on_my_evolutionary_argument.md) | `11-08-2026` | Evolutionary-learning boundary analysis (`23` candidate receipts) + shared verification harness (`check_revision.py`, `test_verification_receipts.py`, `7/7` tests). |
+| [`00_including_andreas_emails/`](00_including_andreas_emails/change_to_paper_based_on_her_view.md) | `11-08-2026` | Initial collaborator-outline integration notes (no private correspondence). |
 
-The original 39-candidate revision had one independent Claude Fable/max review. The coordinator applied its fixes and performed the four additional abstract checks without a second model-review round. See the [review and resolution record](../review/LIGHT_QA_DRAFT4.md), [verification log](../deep-research/VERIFICATION.md) and [activity log](LOG.md).
-
-Draft 4.1 adds two abstract checks and relevant Craske author-manuscript passages: the current total is 45 identities, 44 read abstracts, eleven full-text passage sets and one metadata-only exclusion. Public receipts record bibliographic identities and declared reading levels; reading copies and private artifacts stay outside Git. Rerunning retrieval or a consistency checker does not establish that a source was read or that a scientific inference is true.
-
-## Proposed analyses — not run
-
-1. **Effect-size drift:** extract published effect sizes and publication years, then fit a meta-regression with control type as a covariate.
-2. **Moderator scan:** tabulate published executive-function or attention-deficit/hyperactivity-disorder moderator results and assess their consistency.
-3. **Power check:** calculate sample sizes for a justified executive-function interaction in a component trial, with a prespecified target effect and assumptions.
-
-Any future analysis needs a script, source identifiers, explicit assumptions, uncertainty and a dated entry in `LOG.md`. The current revision uses existing published findings only.
-
-**TLDR-end:** [meta-review-cbt: evidence extensions] The three revision plans and source records are implemented. Proposed statistical analyses remain proposals, not reported results.
+**TLDR-end:** [meta-review-cbt: experiments index] Indexes all `12` numbered workstreams (`00`–`11`) on `main`, with `35/35` deterministic unit tests and `verify_numbers.py --self-test` wired into `make test`.

@@ -1,0 +1,31 @@
+%% title: Quantitative Attenuation \& Patient-Level Failure Cascade Audit (12-27-2026)
+%% result-date: 12-27-2026
+%% result-time: 10:25
+%% experiment: 06_quantitative_attenuation_and_failure_audit_start_27Dec2026
+%% headline: Compiled 23 DOI-verified meta-analytic benchmarks showing waitlist-to-quality attenuation (g=0.94 to 0.22) alongside 15.9\%/26.2\% dropout, 49.0\% non-remission, 29-54\% relapse, and 21\% trial harm monitoring.
+
+\subsection*{Bottom line}
+Across $23$ DOI-verified published meta-analytic and routine-care benchmarks (\texttt{data/verified\_benchmarks.csv}), published CBT effect sizes attenuate sharply from waitlist-controlled comparisons ($g > 0.94$ in anxiety/depression networks; $g = 0.75$--$0.88$ against inactive controls) to pill/psychological placebo ($g = 0.56$), bias-adjusted depression estimates ($g = 0.31$), umbrella-overview active/placebo synthesis ($g = 0.34$), strict high-quality depression trials ($d = 0.22$), and single-component removal ($g = 0.21$, $95\%$ CI $[0.03, 0.39]$), while patient-level non-remission ($49.0\%$ anxiety RCTs; $59.7\%$ English IAPT non-recovery), dropout ($15.9\%$ pre-treatment, $26.2\%$ during CBT), depression relapse ($29\%$ at 1 year, $54\%$ at 2 years), and sparse trial harm monitoring ($21\%$) remain substantial across psychotherapies.
+
+\subsection*{Results}
+\FitWidth{\begin{tabular}{@{}l l r l@{}}
+\toprule
+Benchmark Domain & Primary Source (DOI-Verified) & Published Estimate & Scope \& Interpretation \\ \midrule
+Waitlist vs.\ Placebo/Quality gradient & Cuijpers 2025 / Carpenter 2018 / Cuijpers 2009 & $g = 0.94 \to 0.56 \to d = 0.22$ & Comparator and trial quality drive large headline shifts \\
+Depression component removal & Cuijpers et al.\ (2019), $16$ studies ($22$ comps) & $g = 0.21$ $[0.03, 0.39]$ & Heterogeneous removed modules; $1/16$ low risk of bias \\
+Premature dropout \& non-remission & Fernandez 2015 ($115$ studies) / Springer 2018 ($100$ articles) & $15.9\%$ pre / $26.2\%$ during; $49.0\%$ non-remit & Shared across psychotherapy ($19.7\%$ Swift \& Greenberg 2012) \\
+Relapse \& harm monitoring & Vittengl 2007 / Rozental 2017 / Jonsson 2014 & $29\%$ (1y), $54\%$ (2y); $5.8\%$ det.; $21\%$ harms & CBT lowers deterioration vs.\ controls ($17.4\%$), harms under-monitored \\
+\bottomrule
+\end{tabular}}
+
+\subsection*{Caveats}
+\begin{itemize}
+  \item Visualizes published summary estimates from overlapping meta-analyses without cross-review pooling (justified empirically by Experiment 09's CCA overlap audit).
+\end{itemize}
+
+\subsection*{Appendix: methods, harness and provenance}
+\begin{itemize}
+  \item \textbf{Harness \& spend:} Deterministic Python \texttt{matplotlib} vector generator (\path{fig1_attenuation_and_components.pdf}, \path{fig2_failure_cascade.pdf}); $3/3$ unit tests PASS; $\$0.00$ spend.
+  \item \textbf{Canonical records:} \url{https://github.com/brando90/meta-review-cbt/blob/main/experiments/06_quantitative_attenuation_and_failure_audit_start_27Dec2026/README.md} and commit \texttt{d395212}.
+  \item \textbf{Companion Google Doc:} \url{https://docs.google.com/document/d/1hAh87FjF-ZFVRwlvQUYx4bcy2Qj8Sc4Zn0KptOFiS6c/edit}
+\end{itemize}

@@ -1,0 +1,31 @@
+%% title: Deterministic 50-Page Clinical Psychology Review Pruning \& PoPS Split Blueprint (12-29-2026)
+%% result-date: 12-29-2026
+%% result-time: 19:41
+%% experiment: 11_cpr_50page_pruning_and_split_blueprint_start_29Dec2026
+%% headline: Built non-destructive execution specs resolving Draft 4.5's 81-page footprint via Option A (49$\le$50-page single CPR paper, 110 retained primary anchors, 0 orphaned multi-key brackets, 5 Highlights $\le$78/85 chars, 7 keywords) or Option B (PoPS 175w abstract + CPR 39p/186w abstract split).
+
+\subsection*{Bottom line}
+Auditing the compiled $81$-page Draft 4.5 manuscript ($44$ body/float/declaration pages + $37$ bibliography pages across $297$ cited keys; keywords already trimmed to $7 \le 7$ in \texttt{latex/main.tex}) yields two turnkey, non-destructive venue execution blueprints: \textbf{Option A} tightens prose by $26.8\%$ ($12{,}641 \to 9{,}255$ stripped words, $35$ body pages) and consolidates $187$ single-section illustrative citations ($170$ single-key parenthetical occurrences folded simultaneously during sentence tightening) while retaining $110$ empirical, narrative, and multi-section primary anchors ($14$ bibliography pages, $0$ orphaned multi-citation brackets) to land at \textbf{$49 \le 50$ total pages} with five character-verified Elsevier Highlights ($\le 78/85$ characters including spaces); \textbf{Option B} (Open Question 6) splits the manuscript into a focal $\sim 5{,}846$-word \emph{Perspectives on Psychological Science} executive-function/ADHD test-case article ($175$-word abstract $\le 200$) and a $39$-page \emph{Clinical Psychology Review} umbrella review ($186$-word abstract $\le 250$).
+
+\subsection*{Results}
+\FitWidth{\begin{tabular}{@{}l r r r r l@{}}
+\toprule
+Submission Architecture & Body Words & Cited Keys & Projected Pages & Abstract / Highlights Check & Venue Limit Compliance \\ \midrule
+Current Draft 4.5 (full archive) & $12{,}641$ & $297$ & $81$ ($44 + 37$) & $212$w abs.; $7$ keywords & Keywords PASS ($7/7$); $+31$p over CPR $50$p \\
+\textbf{Option A:} Single-Paper \emph{CPR} Trim & $9{,}255$ & $110$ anchors & \textbf{$49$ ($35 + 14$)} & $212$w ($\le 250$); $5$ bullets $\le 78$c & \textbf{PASS} ($\le 50$p, $0$ orphaned multi-key \texttt{\textbackslash citep}) \\
+\textbf{Option B1:} \emph{PoPS} EF/ADHD Split & $5{,}846$ & $169$ & No hard page cap & \textbf{$175$w} ($\le 200$w limit) & \textbf{PASS} (focused theoretical + IPD/TOST test) \\
+\textbf{Option B2:} \emph{CPR} Umbrella Split & $7{,}214$ & $89$ anchors & \textbf{$39$ ($27 + 12$)} & \textbf{$186$w} ($\le 250$w); $5$ bullets $\le 78$c & \textbf{PASS} ($\le 50$p, $11$-page buffer) \\
+\bottomrule
+\end{tabular}}
+
+\subsection*{Caveats}
+\begin{itemize}
+  \item Preserves the full $297$-citation evidence archive in \texttt{latex/} today so Brando and clinical collaborators can choose Option A versus Option B before executing destructive citation pruning.
+\end{itemize}
+
+\subsection*{Appendix: methods, harness and provenance}
+\begin{itemize}
+  \item \textbf{Harness \& spend:} Deterministic Python LaTeX/\texttt{pypdf} layout analyzer (\path{build_pruning_and_split_blueprint.py}); $3/3$ unit tests PASS; $\$0.00$ spend.
+  \item \textbf{Canonical records:} \url{https://github.com/brando90/meta-review-cbt/blob/main/experiments/11_cpr_50page_pruning_and_split_blueprint_start_29Dec2026/results.md}.
+  \item \textbf{Companion Google Doc:} \url{https://docs.google.com/document/d/1hAh87FjF-ZFVRwlvQUYx4bcy2Qj8Sc4Zn0KptOFiS6c/edit}
+\end{itemize}

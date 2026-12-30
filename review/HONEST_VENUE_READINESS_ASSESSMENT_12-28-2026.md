@@ -37,7 +37,7 @@
    - CPR favors preregistered (PROSPERO/OSF) systematic or umbrella reviews with **dual independent screening**, **APA PsycINFO/Ovid** coverage, **Corrected Covered Area (CCA)** primary-study overlap quantification, full **ROBIS Phase 3** judgments, and **100% full-text AMSTAR-2/ROBIS** appraisal across all ten reasons (`R1–R10`).
    - Today Experiment 08 is a single-rater preliminary audit of `10/24` retrieved full-text reviews heavily concentrated in R3 (`8/10` cover R3; `0/24` assigned R7/R8; `14/24` pending full text).
 3. **Clinical Psychology Co-Author / Domain Verification Pending (HIGH):**
-   - The author note candidly discloses that this is a theoretical critical review by a non-clinician. For a top clinical journal (`CPR` or `PoPS`), independent clinical-psychologist review/co-authorship (currently awaiting replies from Andrea Morales and Andy Torres, emailed `12-27-2026` — do not re-email) is essential.
+   - The author note candidly discloses that this is a theoretical critical review by a non-clinician. For a top clinical journal (`CPR` or `PoPS`), independent clinical-psychologist review/co-authorship (currently awaiting replies from invited clinical-psychology collaborators contacted `12-27-2026` — do not re-email) is essential.
 4. **Empirical IPD Checks Are Observational & Narrower Than P1/P4 (HIGH — flagged by opposite-family QA):**
    - Experiment 07 uses two **observational** cohorts evaluating full CBT packages (`Donegan et al., 2025`, whose own script already checked baseline planning × treatment, and `Wettstein et al., 2026`), not randomized dismantling trials of cognitive restructuring vs. behavioral practice. Nonsignificance cannot establish statistical equivalence or directly test component-specific predictions P1 and P4.
 
@@ -45,7 +45,7 @@
 
 ## Concrete Next Steps (Ranked)
 
-1. **`[p 10/10]` Collaborator clinical review (awaiting Andrea Morales & Andy Torres):** Incorporate clinical feedback and finalize co-authorship/acknowledgment roles.
+1. **`[p 10/10]` Collaborator clinical review (awaiting invited clinical-psychology collaborators contacted `12-27-2026`):** Incorporate clinical feedback and finalize co-authorship/acknowledgment roles.
 2. **`[p 9/10]` Venue & length decision:** Choose between (a) trimming Draft 4.4 to `<= 50` pages (plus `<= 7` keywords, unnumbered headings, Highlights) for *Clinical Psychology Review*, or (b) compressing to a sharper ~8,500-word conceptual debate (`<= 200`-word abstract vs. current `213` rendered words) for *Perspectives on Psychological Science* (or splitting R1 out per Open Question 6).
 3. **`[p 8/10]` Complete full-text retrieval & dual AMSTAR-2/ROBIS + PsycINFO + CCA overlap matrix:** Retrieve the `13` paywalled PDFs + `Vittengl2007Relapse` (`PMC2630051`) via Stanford library access, add R7/R8 systematic reviews, complete PRISMA-P registration on PROSPERO/OSF, and execute dual-rater appraisal including ROBIS Phase 3.
 4. **`[p 7/10]` Restricted-access randomized IPD request (e.g., NIMH Data Archive / Metapsy IPD):** To move toward flagship empirical-review impact, request participant-level data from an existing randomized adult CBT dismantling trial with baseline executive-function measures to test P1/P3 causally.

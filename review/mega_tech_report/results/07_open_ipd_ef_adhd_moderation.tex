@@ -1,0 +1,32 @@
+%% title: Open-Data Observational Adult IPD Moderation Reanalysis (12-28-2026)
+%% result-date: 12-28-2026
+%% result-time: 13:18
+%% experiment: 07_open_ipd_ef_adhd_moderation_test_start_28Dec2026
+%% headline: Across N=1,401 open OSF adult cohort records (n=1,252 in 4 primary HC3-OLS models), 4/4 EF-planning and ADHD-productivity moderation/prognostic tests are nonsignificant ($p_{\text{Holm}}$=0.744-1.000, $|$partial $r|$$\le$0.052).
+
+\subsection*{Bottom line}
+Reanalyzing two SHA-256-verified open-access observational adult clinical cohorts---Donegan et al.\ (2025, Precision in Psychiatry Study [PIPS], $N=781$: $611$ guided internet CBT [iCBT], $83$ antidepressant, $87$ control) and Wettstein et al.\ (2026, adult ADHD clinical cohort, $N=620$: $297$ pharmacotherapy + psychoeducation + add-on CBT vs.\ $323$ without CBT)---across $n=1{,}252$ distinct participant records in four primary Heteroskedasticity-Consistent Version 3 (HC3) ordinary-least-squares (OLS) ANCOVA models (three treatment-by-proxy interactions plus one within-iCBT prognostic slope), all four primary tests were nonsignificant after Holm--Bonferroni correction ($p_{\text{Holm}}=0.744$--$1.000$, residualized $|\text{partial } r|\le 0.052$).
+
+\subsection*{Results}
+\FitWidth{\begin{tabular}{@{}l l r r r r r@{}}
+\toprule
+Test ID & Observational Cohort \& Outcome & $n$ & HC3 Estimate [$95\%$ CI] & Bootstrap $95\%$ CI & Partial $r$ & Raw $p$ / Holm $p$ \\ \midrule
+\textbf{T1} (interaction) & PIPS: iCBT vs.\ Antidepressant (\texttt{AD\_fu}) & $694$ & $+0.031$ $[-0.149, +0.211]$ & $[-0.144, +0.221]$ & $+0.014$ & $0.736$ / $1.000$ \\
+\textbf{T2} (prognostic) & PIPS: Within-iCBT baseline \texttt{z(MBI\_prob)} (\texttt{AD\_fu}) & $611$ & $+0.032$ $[-0.015, +0.079]$ & $[-0.017, +0.076]$ & $+0.052$ & $0.186$ / $0.744$ \\
+\textbf{T5} (interaction) & Wettstein Adult ADHD: CBT $\times$ \texttt{z(LP)} (Total AAQoL) & $558$ & $+0.469$ $[-2.165, +3.104]$ & $[-2.092, +3.060]$ & $+0.019$ & $0.727$ / $1.000$ \\
+\textbf{T6} (interaction) & Wettstein Adult ADHD: CBT $\times$ \texttt{z(LP)} (Psych Health) & $558$ & $-0.388$ $[-3.288, +2.512]$ & $[-3.157, +2.372]$ & $-0.013$ & $0.793$ / $1.000$ \\
+\textbf{T5z/T6z} (sens.) & Wettstein strict zero-session comparator (\texttt{CGT == 0}) & $542$ & $+0.756$ / $-0.290$ & --- & $+0.030$ / $-0.009$ & $0.580$ / $0.848$ \\
+\bottomrule
+\end{tabular}}
+
+\subsection*{Caveats}
+\begin{itemize}
+  \item Both open cohorts are observational full-package designs rather than randomized dismantling trials of cognitive restructuring versus behavioral practice; formal equivalence bounds are quantified in Experiment 10A.
+\end{itemize}
+
+\subsection*{Appendix: methods, harness and provenance}
+\begin{itemize}
+  \item \textbf{Harness, privacy \& spend:} Python \texttt{numpy}/\texttt{scipy} QR-residualized HC3 OLS with $5{,}000$-draw participant bootstrap; zero individual participant rows or scatter coordinates committed (\texttt{fig3\_ipd\_moderation.pdf} plots quantile-binned means $\pm 1$ SE, $n\ge 8$/bin); $5/5$ unit tests PASS; $\$0.00$ spend.
+  \item \textbf{Canonical records:} \url{https://github.com/brando90/meta-review-cbt/blob/main/experiments/07_open_ipd_ef_adhd_moderation_test_start_28Dec2026/README.md} and commit \texttt{8e739c2}.
+  \item \textbf{Companion Google Doc:} \url{https://docs.google.com/document/d/1hAh87FjF-ZFVRwlvQUYx4bcy2Qj8Sc4Zn0KptOFiS6c/edit}
+\end{itemize}

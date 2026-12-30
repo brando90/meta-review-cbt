@@ -51,7 +51,7 @@
   - Test $A_i \times D_i$ in `T1, T5, T6` and $D_i$ in within-iCBT `T2` via HC3 OLS adjusting for baseline outcome and demographics (Holm–Bonferroni `m = 4`). Report exploratory quadratic `z_EF^2` interaction $p$-values alongside.
 
 - **A4. Task-Engagement & Continuous Session-Dose Sensitivity (descriptive robustness checks):**
-  - PIPS quality-filtered subset: exclude participants with `< 150` valid baseline Two-Step trials or degenerate stay rates (`stay_rate <= 0.05` or `stay_rate >= 0.95`), re-estimating `T1` and `T2`.
+  - PIPS quality-filtered subset: exclude participants with `< 150` valid baseline Two-Step trials or degenerate stay rates (`stay_rate <= 0.05` or `stay_rate >= 0.95`), re-estimating `T1` and `T2`. *(Amendment 01 technical note, 12-29-2026: Donegan et al.'s 150-trial Two-Step Task yields at most `149` `stay` transitions [`max(n_valid) = 149`, median `148`], so `< 150` transitions excluded `781/781` rows; the descriptive filter therefore evaluates `n_valid >= 135` [`>= 90%` valid transitions] with `0.05 < stay_rate < 0.95`, plus `0.05 < stay_rate < 0.95` alone.)*
   - Wettstein continuous session-dose moderation: test `z(CGT_sessions) x z(LP_base)` on post-treatment `Total AAQoL` and `Psychological Health` across complete pre–post cases (`n = 558`).
 
 ---
@@ -72,7 +72,7 @@
 - **Confirmatory Holm–Bonferroni Family (`m = 4` primary RCT sensitivity hypotheses at $\alpha = 0.05$):**
   1. **`H10B-1` (Adult Anxiety CBT Waitlist Inflation):** Across study-unique adult Anxiety (`GAD + Panic + SAD`) CBT vs. control RCTs, Waitlist comparisons (`wlc`) yield significantly larger Hedges' $g$ than Non-Waitlist (`cau` / `pill or psych placebo` / `other control`) comparisons ($\beta_{\text{WL}} > 0$).
   2. **`H10B-2` (Adult Depression CBT Waitlist Inflation):** In `data-depression-psyctr` CBT vs. control RCTs, Waitlist comparisons (`wlc`) yield significantly larger Hedges' $g$ than Non-Waitlist (`cau` / `other ctr`) comparisons ($\beta_{\text{WL}} > 0$).
-  3. **`H10B-3` (Risk-of-Bias Attenuation in CBT RCTs):** Across combined unique adult Anxiety + Depression CBT vs. control RCTs, Low-Risk-of-Bias trials (strict low risk across all 4 Cochrane RoB criteria) yield significantly smaller Hedges' $g$ than Non-Low-Risk-of-Bias trials ($\beta_{\text{LowRoB}} < 0$).
+  3. **`H10B-3` (Risk-of-Bias Attenuation in CBT RCTs):** Across combined unique adult Anxiety + Depression CBT vs. control RCTs, Low-Risk-of-Bias trials (strict low risk across all 4 Cochrane RoB 1 criteria [`rob == 4`] in depression/transdiagnostic databases and 5-domain Cochrane RoB 2 overall `Low` risk in anxiety databases; cross-disorder studies required to be `Low` across all included disorder evaluations) yield significantly smaller Hedges' $g$ than Non-Low-Risk-of-Bias trials ($\beta_{\text{LowRoB}} < 0$).
   4. **`H10B-4` (CBT vs. Behavioral Activation Parity in Low-RoB Depression RCTs):** In `data-depression-psyctr` Low-RoB trials against control conditions (adjusting for waitlist indicator), CBT (`cbt`) does not significantly outperform Behavioral Activation (`bat`) ($|\beta_{\text{CBT}-\text{BAT}}|$ nonsignificant, with 95% HKSJ CI reported).
 - **Pre-declared secondary descriptive summaries:**
   - Small-study Egger regression intercept & PET slope-adjusted estimate within Anxiety and Depression CBT RCTs.

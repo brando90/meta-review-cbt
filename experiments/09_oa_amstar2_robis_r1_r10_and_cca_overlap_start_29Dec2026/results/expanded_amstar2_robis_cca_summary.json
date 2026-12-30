@@ -1,0 +1,2127 @@
+{
+  "experiment": "09_oa_amstar2_robis_r1_r10_and_cca_overlap_start_29Dec2026",
+  "total_tracked_reviews": 48,
+  "full_text_total": 35,
+  "full_text_pct": 72.9,
+  "reasons_covered_full_text_count": 10,
+  "access_counts": {
+    "ABSTRACT_ONLY_PAYWALLED": 12,
+    "FULL_TEXT_VERIFIED": 35,
+    "RETRIEVAL_STUB_PMC": 1
+  },
+  "reason_coverage_all_48": {
+    "R1": 7,
+    "R2": 6,
+    "R3": 8,
+    "R4": 6,
+    "R5": 4,
+    "R6": 3,
+    "R7": 4,
+    "R8": 3,
+    "R9": 8,
+    "R10": 6
+  },
+  "reason_coverage_full_text_35": {
+    "R1": 5,
+    "R2": 4,
+    "R3": 8,
+    "R4": 3,
+    "R5": 3,
+    "R6": 1,
+    "R7": 4,
+    "R8": 3,
+    "R9": 7,
+    "R10": 3
+  },
+  "full_text_protocol_registered_count": 20,
+  "full_text_excluded_list_main_count": 8,
+  "full_text_excluded_list_strict_in_pdf_count": 4,
+  "amstar2_main_counts": {
+    "Critically Low (2 critical flaws)": 13,
+    "Critically Low (3 critical flaws)": 1,
+    "Critically Low (4 critical flaws)": 1,
+    "High/Moderate (0 critical flaws)": 6,
+    "High/Moderate (0 critical flaws) [Umbrella]": 1,
+    "Low (1 critical flaw)": 12,
+    "Low (1 critical flaw) [Umbrella]": 1,
+    "Pending Full Text": 13
+  },
+  "amstar2_strict_counts": {
+    "Critically Low (2 critical flaws)": 14,
+    "Critically Low (3 critical flaws)": 1,
+    "Critically Low (4 critical flaws)": 1,
+    "High/Moderate (0 critical flaws)": 4,
+    "Low (1 critical flaw)": 13,
+    "Low (1 critical flaw) [Umbrella]": 2,
+    "Pending Full Text": 13
+  },
+  "robis_domain_summary_counts": {
+    "High": 5,
+    "Low": 17,
+    "Pending Full Text": 13,
+    "Unclear": 13
+  },
+  "robis_phase3_counts": {
+    "High": 5,
+    "Low": 17,
+    "Pending Full Text": 13,
+    "Unclear": 13
+  },
+  "cca_primary_study_overlap": {
+    "depression_cbt_3source_cluster": {
+      "c_sources": 3,
+      "N_occurrences": 373,
+      "r_unique_primary_studies": 269,
+      "cca": 0.19330855018587362,
+      "cca_pct": 19.33,
+      "pieper_band": "Very High (>15%)",
+      "per_source_k": {
+        "Metapsy_Depression_CBT_Efficacy (Cuijpers 2023/2025 corpus)": 259,
+        "Metapsy_Depression_CBT_Response (8-disorder response corpus)": 96,
+        "Ebert_2016_iCBT_Deterioration_IPDMA (Table 1)": 18
+      },
+      "pairwise_overlap": [
+        {
+          "source_a": "Metapsy_Depression_CBT_Efficacy (Cuijpers 2023/2025 corpus)",
+          "k_a": 259,
+          "source_b": "Metapsy_Depression_CBT_Response (8-disorder response corpus)",
+          "k_b": 96,
+          "shared_studies": 92,
+          "jaccard_pct": 34.98,
+          "containment_of_smaller_pct": 95.83
+        },
+        {
+          "source_a": "Metapsy_Depression_CBT_Efficacy (Cuijpers 2023/2025 corpus)",
+          "k_a": 259,
+          "source_b": "Ebert_2016_iCBT_Deterioration_IPDMA (Table 1)",
+          "k_b": 18,
+          "shared_studies": 12,
+          "jaccard_pct": 4.53,
+          "containment_of_smaller_pct": 66.67
+        },
+        {
+          "source_a": "Metapsy_Depression_CBT_Response (8-disorder response corpus)",
+          "k_a": 96,
+          "source_b": "Ebert_2016_iCBT_Deterioration_IPDMA (Table 1)",
+          "k_b": 18,
+          "shared_studies": 5,
+          "jaccard_pct": 4.59,
+          "containment_of_smaller_pct": 27.78
+        }
+      ]
+    },
+    "depression_efficacy_vs_response_2way": {
+      "c_sources": 2,
+      "N_occurrences": 355,
+      "r_unique_primary_studies": 263,
+      "cca": 0.34980988593155893,
+      "cca_pct": 34.98,
+      "pieper_band": "Very High (>15%)",
+      "per_source_k": {
+        "Metapsy_Depression_CBT_Efficacy": 259,
+        "Metapsy_Depression_CBT_Response": 96
+      },
+      "pairwise_overlap": [
+        {
+          "source_a": "Metapsy_Depression_CBT_Efficacy",
+          "k_a": 259,
+          "source_b": "Metapsy_Depression_CBT_Response",
+          "k_b": 96,
+          "shared_studies": 92,
+          "jaccard_pct": 34.98,
+          "containment_of_smaller_pct": 95.83
+        }
+      ]
+    },
+    "anxiety_transdiagnostic_6source_cluster": {
+      "c_sources": 6,
+      "N_occurrences": 312,
+      "r_unique_primary_studies": 195,
+      "cca": 0.12,
+      "cca_pct": 12.0,
+      "pieper_band": "High (11-15%)",
+      "per_source_k": {
+        "Metapsy_GAD_CBT": 40,
+        "Metapsy_Panic_CBT": 55,
+        "Metapsy_SAD_CBT": 46,
+        "Metapsy_Transdiagnostic_CBT": 30,
+        "Metapsy_Anxiety_CBT_Response (GAD+Panic+SAD)": 121,
+        "Ougrin_2011_CT_vs_Exposure (Tables 1-4)": 20
+      },
+      "pairwise_overlap": [
+        {
+          "source_a": "Metapsy_GAD_CBT",
+          "k_a": 40,
+          "source_b": "Metapsy_Panic_CBT",
+          "k_b": 55,
+          "shared_studies": 4,
+          "jaccard_pct": 4.4,
+          "containment_of_smaller_pct": 10.0
+        },
+        {
+          "source_a": "Metapsy_GAD_CBT",
+          "k_a": 40,
+          "source_b": "Metapsy_SAD_CBT",
+          "k_b": 46,
+          "shared_studies": 1,
+          "jaccard_pct": 1.18,
+          "containment_of_smaller_pct": 2.5
+        },
+        {
+          "source_a": "Metapsy_GAD_CBT",
+          "k_a": 40,
+          "source_b": "Metapsy_Transdiagnostic_CBT",
+          "k_b": 30,
+          "shared_studies": 0,
+          "jaccard_pct": 0.0,
+          "containment_of_smaller_pct": 0.0
+        },
+        {
+          "source_a": "Metapsy_GAD_CBT",
+          "k_a": 40,
+          "source_b": "Metapsy_Anxiety_CBT_Response (GAD+Panic+SAD)",
+          "k_b": 121,
+          "shared_studies": 38,
+          "jaccard_pct": 30.89,
+          "containment_of_smaller_pct": 95.0
+        },
+        {
+          "source_a": "Metapsy_GAD_CBT",
+          "k_a": 40,
+          "source_b": "Ougrin_2011_CT_vs_Exposure (Tables 1-4)",
+          "k_b": 20,
+          "shared_studies": 0,
+          "jaccard_pct": 0.0,
+          "containment_of_smaller_pct": 0.0
+        },
+        {
+          "source_a": "Metapsy_Panic_CBT",
+          "k_a": 55,
+          "source_b": "Metapsy_SAD_CBT",
+          "k_b": 46,
+          "shared_studies": 0,
+          "jaccard_pct": 0.0,
+          "containment_of_smaller_pct": 0.0
+        },
+        {
+          "source_a": "Metapsy_Panic_CBT",
+          "k_a": 55,
+          "source_b": "Metapsy_Transdiagnostic_CBT",
+          "k_b": 30,
+          "shared_studies": 0,
+          "jaccard_pct": 0.0,
+          "containment_of_smaller_pct": 0.0
+        },
+        {
+          "source_a": "Metapsy_Panic_CBT",
+          "k_a": 55,
+          "source_b": "Metapsy_Anxiety_CBT_Response (GAD+Panic+SAD)",
+          "k_b": 121,
+          "shared_studies": 37,
+          "jaccard_pct": 26.62,
+          "containment_of_smaller_pct": 67.27
+        },
+        {
+          "source_a": "Metapsy_Panic_CBT",
+          "k_a": 55,
+          "source_b": "Ougrin_2011_CT_vs_Exposure (Tables 1-4)",
+          "k_b": 20,
+          "shared_studies": 1,
+          "jaccard_pct": 1.35,
+          "containment_of_smaller_pct": 5.0
+        },
+        {
+          "source_a": "Metapsy_SAD_CBT",
+          "k_a": 46,
+          "source_b": "Metapsy_Transdiagnostic_CBT",
+          "k_b": 30,
+          "shared_studies": 0,
+          "jaccard_pct": 0.0,
+          "containment_of_smaller_pct": 0.0
+        },
+        {
+          "source_a": "Metapsy_SAD_CBT",
+          "k_a": 46,
+          "source_b": "Metapsy_Anxiety_CBT_Response (GAD+Panic+SAD)",
+          "k_b": 121,
+          "shared_studies": 38,
+          "jaccard_pct": 29.46,
+          "containment_of_smaller_pct": 82.61
+        },
+        {
+          "source_a": "Metapsy_SAD_CBT",
+          "k_a": 46,
+          "source_b": "Ougrin_2011_CT_vs_Exposure (Tables 1-4)",
+          "k_b": 20,
+          "shared_studies": 1,
+          "jaccard_pct": 1.54,
+          "containment_of_smaller_pct": 5.0
+        },
+        {
+          "source_a": "Metapsy_Transdiagnostic_CBT",
+          "k_a": 30,
+          "source_b": "Metapsy_Anxiety_CBT_Response (GAD+Panic+SAD)",
+          "k_b": 121,
+          "shared_studies": 0,
+          "jaccard_pct": 0.0,
+          "containment_of_smaller_pct": 0.0
+        },
+        {
+          "source_a": "Metapsy_Transdiagnostic_CBT",
+          "k_a": 30,
+          "source_b": "Ougrin_2011_CT_vs_Exposure (Tables 1-4)",
+          "k_b": 20,
+          "shared_studies": 0,
+          "jaccard_pct": 0.0,
+          "containment_of_smaller_pct": 0.0
+        },
+        {
+          "source_a": "Metapsy_Anxiety_CBT_Response (GAD+Panic+SAD)",
+          "k_a": 121,
+          "source_b": "Ougrin_2011_CT_vs_Exposure (Tables 1-4)",
+          "k_b": 20,
+          "shared_studies": 2,
+          "jaccard_pct": 1.44,
+          "containment_of_smaller_pct": 10.0
+        }
+      ]
+    }
+  },
+  "reviews": [
+    {
+      "bib_key": "matsumoto2024components",
+      "short_cite": "Matsumoto et al. (2024)",
+      "year": "2024",
+      "reasons": "R1;R2",
+      "doi": "10.1136/bmjment-2024-301303",
+      "pmcid_or_oa": "PMC11683884",
+      "access_level": "FULL_TEXT_VERIFIED",
+      "review_type": "Primary_MA_cNMA",
+      "dual_screen_rob": "Yes",
+      "i2_protocol": "Yes",
+      "i4_search": "Partial_Yes",
+      "i7_excluded_list": "Yes",
+      "i9_rob_tool": "Yes",
+      "i11_stat_methods": "Yes",
+      "i13_rob_interp": "Yes",
+      "i15_pub_bias": "Yes",
+      "robis_d1": "Low",
+      "robis_d2": "Low",
+      "robis_d3": "Low",
+      "robis_d4": "Low",
+      "robis_phase3": "Low",
+      "evidence_note": "PROSPERO CRD42022323898; 5 databases (Partial Yes on I4 grey-lit/expert criteria); online supp. app. 5-6 explicitly list excluded studies; Cochrane RoB 2 dual; cNMA; contour-enhanced funnel + Egger.",
+      "amstar2_main": {
+        "critical_flaws": 0,
+        "flawed_domains": [],
+        "rating": "High/Moderate (0 critical flaws)"
+      },
+      "amstar2_strict": {
+        "critical_flaws": 0,
+        "flawed_domains": [],
+        "rating": "High/Moderate (0 critical flaws)"
+      },
+      "robis_domain_summary": "Low"
+    },
+    {
+      "bib_key": "ostinelli2025adultnma",
+      "short_cite": "Ostinelli et al. (2025)",
+      "year": "2025",
+      "reasons": "R1",
+      "doi": "10.1016/s2215-0366(24)00360-2",
+      "pmcid_or_oa": "OA_PDF_Opinvisindi",
+      "access_level": "FULL_TEXT_VERIFIED",
+      "review_type": "Primary_MA_cNMA",
+      "dual_screen_rob": "Yes",
+      "i2_protocol": "Yes",
+      "i4_search": "Yes",
+      "i7_excluded_list": "Yes_In_Supp",
+      "i9_rob_tool": "Yes",
+      "i11_stat_methods": "Yes",
+      "i13_rob_interp": "Yes",
+      "i15_pub_bias": "Yes",
+      "robis_d1": "Low",
+      "robis_d2": "Low",
+      "robis_d3": "Low",
+      "robis_d4": "Low",
+      "robis_phase3": "Low",
+      "evidence_note": "PROSPERO CRD42021265576; 6+ databases + trial registries/unpublished RCTs; appendix S5-6 (pp 82-787) explicitly lists excluded RCTs with reasons; Cochrane RoB 2 dual; random-effects NMA/cNMA; small-study funnel checks.",
+      "amstar2_main": {
+        "critical_flaws": 0,
+        "flawed_domains": [],
+        "rating": "High/Moderate (0 critical flaws)"
+      },
+      "amstar2_strict": {
+        "critical_flaws": 1,
+        "flawed_domains": [
+          "i7_excluded_list"
+        ],
+        "rating": "Low (1 critical flaw)"
+      },
+      "robis_domain_summary": "Low"
+    },
+    {
+      "bib_key": "gosling2025umbrella",
+      "short_cite": "Gosling et al. (2025)",
+      "year": "2025",
+      "reasons": "R1",
+      "doi": "10.1136/bmj-2025-085875",
+      "pmcid_or_oa": "PMC12651917",
+      "access_level": "FULL_TEXT_VERIFIED",
+      "review_type": "Umbrella_Overview",
+      "dual_screen_rob": "Yes",
+      "i2_protocol": "Yes",
+      "i4_search": "Yes",
+      "i7_excluded_list": "Yes_In_Supp",
+      "i9_rob_tool": "N_A_Umbrella",
+      "i11_stat_methods": "Yes",
+      "i13_rob_interp": "Yes",
+      "i15_pub_bias": "Yes",
+      "robis_d1": "Low",
+      "robis_d2": "Low",
+      "robis_d3": "Low",
+      "robis_d4": "Low",
+      "robis_phase3": "Low",
+      "evidence_note": "OSF protocol osf.io/ugqy6; 5+ databases + reference lists + expert consultation; supp. file S9 lists reasons for exclusion of 299 full-text articles; AMSTAR-2/GRADE dual appraisal; REML/Paule-Mandel re-estimation + Egger/excess-significance checks.",
+      "amstar2_main": {
+        "critical_flaws": 0,
+        "flawed_domains": [],
+        "rating": "High/Moderate (0 critical flaws) [Umbrella]"
+      },
+      "amstar2_strict": {
+        "critical_flaws": 1,
+        "flawed_domains": [
+          "i7_excluded_list"
+        ],
+        "rating": "Low (1 critical flaw) [Umbrella]"
+      },
+      "robis_domain_summary": "Low"
+    },
+    {
+      "bib_key": "hoskins2026anxiety",
+      "short_cite": "Hoskins et al. (2026)",
+      "year": "2026",
+      "reasons": "R1",
+      "doi": "10.1177/10870547261459712",
+      "pmcid_or_oa": "PMC13538915",
+      "access_level": "FULL_TEXT_VERIFIED",
+      "review_type": "Primary_MA_Obs",
+      "dual_screen_rob": "Partial",
+      "i2_protocol": "No",
+      "i4_search": "Yes",
+      "i7_excluded_list": "No_Counts_Only",
+      "i9_rob_tool": "No",
+      "i11_stat_methods": "Yes",
+      "i13_rob_interp": "No",
+      "i15_pub_bias": "Yes",
+      "robis_d1": "Unclear",
+      "robis_d2": "Low",
+      "robis_d3": "High",
+      "robis_d4": "Low",
+      "robis_phase3": "High",
+      "evidence_note": "OSF link (osf.io/rh6du) shares post-publication R code rather than an a priori protocol; 5 databases + ProQuest dissertations + listserv unpublished calls; 50% title/15% FT double-screened & single extractor; PRISMA counts only; no formal primary-study RoB tool; RVE + PET-PEESE/trim-and-fill.",
+      "amstar2_main": {
+        "critical_flaws": 4,
+        "flawed_domains": [
+          "i2_protocol",
+          "i7_excluded_list",
+          "i9_rob_tool",
+          "i13_rob_interp"
+        ],
+        "rating": "Critically Low (4 critical flaws)"
+      },
+      "amstar2_strict": {
+        "critical_flaws": 4,
+        "flawed_domains": [
+          "i2_protocol",
+          "i7_excluded_list",
+          "i9_rob_tool",
+          "i13_rob_interp"
+        ],
+        "rating": "Critically Low (4 critical flaws)"
+      },
+      "robis_domain_summary": "High"
+    },
+    {
+      "bib_key": "kyriacou2023predictors",
+      "short_cite": "Kyriacou et al. (2023)",
+      "year": "2023",
+      "reasons": "R1",
+      "doi": "10.1016/j.jad.2023.07.057",
+      "pmcid_or_oa": "OA_PDF_UCL",
+      "access_level": "FULL_TEXT_VERIFIED",
+      "review_type": "Primary_SR",
+      "dual_screen_rob": "Yes",
+      "i2_protocol": "Yes",
+      "i4_search": "Partial_Yes",
+      "i7_excluded_list": "No_Counts_Only",
+      "i9_rob_tool": "Yes",
+      "i11_stat_methods": "No_MA",
+      "i13_rob_interp": "Yes",
+      "i15_pub_bias": "No_MA",
+      "robis_d1": "Low",
+      "robis_d2": "Low",
+      "robis_d3": "Low",
+      "robis_d4": "Low",
+      "robis_phase3": "Low",
+      "evidence_note": "PROSPERO CRD42021242286; 5 databases (PubMed, Embase, PsycINFO, CINAHL, Web of Science) + dual blind screening/extraction; PRISMA flow counts only (114 FT exclusions summarized); Cochrane RoB + moderator quality criteria; narrative synthesis (No_MA on I11/I15).",
+      "amstar2_main": {
+        "critical_flaws": 1,
+        "flawed_domains": [
+          "i7_excluded_list"
+        ],
+        "rating": "Low (1 critical flaw)"
+      },
+      "amstar2_strict": {
+        "critical_flaws": 1,
+        "flawed_domains": [
+          "i7_excluded_list"
+        ],
+        "rating": "Low (1 critical flaw)"
+      },
+      "robis_domain_summary": "Low"
+    },
+    {
+      "bib_key": "pompoli2018dismantling",
+      "short_cite": "Pompoli et al. (2018)",
+      "year": "2018",
+      "reasons": "R2",
+      "doi": "10.1017/s0033291717003919",
+      "pmcid_or_oa": "PMC6137372",
+      "access_level": "FULL_TEXT_VERIFIED",
+      "review_type": "Primary_MA_cNMA",
+      "dual_screen_rob": "Yes",
+      "i2_protocol": "Yes",
+      "i4_search": "Yes",
+      "i7_excluded_list": "Yes_In_Supp",
+      "i9_rob_tool": "Yes",
+      "i11_stat_methods": "Yes",
+      "i13_rob_interp": "Yes",
+      "i15_pub_bias": "Yes",
+      "robis_d1": "Low",
+      "robis_d2": "Low",
+      "robis_d3": "Low",
+      "robis_d4": "Low",
+      "robis_phase3": "Low",
+      "evidence_note": "PROSPERO CRD42015027601; 4 databases + registries + reference chasing; explicitly states Online Supplement 4 lists included and excluded studies; full Cochrane RoB dual; cNMA; small-study adjustment.",
+      "amstar2_main": {
+        "critical_flaws": 0,
+        "flawed_domains": [],
+        "rating": "High/Moderate (0 critical flaws)"
+      },
+      "amstar2_strict": {
+        "critical_flaws": 1,
+        "flawed_domains": [
+          "i7_excluded_list"
+        ],
+        "rating": "Low (1 critical flaw)"
+      },
+      "robis_domain_summary": "Low"
+    },
+    {
+      "bib_key": "ougrin2011exposure",
+      "short_cite": "Ougrin (2011)",
+      "year": "2011",
+      "reasons": "R2",
+      "doi": "10.1186/1471-244X-11-200",
+      "pmcid_or_oa": "PMC3347982",
+      "access_level": "FULL_TEXT_VERIFIED",
+      "review_type": "Primary_MA",
+      "dual_screen_rob": "No",
+      "i2_protocol": "No",
+      "i4_search": "Yes",
+      "i7_excluded_list": "No_Counts_Only",
+      "i9_rob_tool": "Partial_Yes",
+      "i11_stat_methods": "Yes",
+      "i13_rob_interp": "Yes",
+      "i15_pub_bias": "Yes",
+      "robis_d1": "Unclear",
+      "robis_d2": "Low",
+      "robis_d3": "Unclear",
+      "robis_d4": "Low",
+      "robis_phase3": "Unclear",
+      "evidence_note": "Single-author review without registered protocol; PsycINFO/MEDLINE/EMBASE + NICE reference lists + expert contact at Oxford/IoP; PRISMA flow counts only (Add. file 1); blinded-outcome/dropout RoB criteria; RevMan random-effects + funnel plots.",
+      "amstar2_main": {
+        "critical_flaws": 2,
+        "flawed_domains": [
+          "i2_protocol",
+          "i7_excluded_list"
+        ],
+        "rating": "Critically Low (2 critical flaws)"
+      },
+      "amstar2_strict": {
+        "critical_flaws": 2,
+        "flawed_domains": [
+          "i2_protocol",
+          "i7_excluded_list"
+        ],
+        "rating": "Critically Low (2 critical flaws)"
+      },
+      "robis_domain_summary": "Unclear"
+    },
+    {
+      "bib_key": "goldberg2018mbi",
+      "short_cite": "Goldberg et al. (2018)",
+      "year": "2018",
+      "reasons": "R2;R10",
+      "doi": "10.1016/j.cpr.2017.10.011",
+      "pmcid_or_oa": "PMC5741505",
+      "access_level": "FULL_TEXT_VERIFIED",
+      "review_type": "Primary_MA",
+      "dual_screen_rob": "Yes",
+      "i2_protocol": "No",
+      "i4_search": "Partial_Yes",
+      "i7_excluded_list": "No_Counts_Only",
+      "i9_rob_tool": "Partial_Yes",
+      "i11_stat_methods": "Yes",
+      "i13_rob_interp": "Yes",
+      "i15_pub_bias": "Yes",
+      "robis_d1": "Unclear",
+      "robis_d2": "Low",
+      "robis_d3": "Low",
+      "robis_d4": "Low",
+      "robis_phase3": "Unclear",
+      "evidence_note": "No registered protocol reported in main text; 5 databases (PubMed, PsycINFO, Scopus, Web of Science, ERIC; published peer-reviewed only); dual independent coding; PRISMA counts only; modified 4-item Jadad + GRADE subset; REML random-effects + trim-and-fill.",
+      "amstar2_main": {
+        "critical_flaws": 2,
+        "flawed_domains": [
+          "i2_protocol",
+          "i7_excluded_list"
+        ],
+        "rating": "Critically Low (2 critical flaws)"
+      },
+      "amstar2_strict": {
+        "critical_flaws": 2,
+        "flawed_domains": [
+          "i2_protocol",
+          "i7_excluded_list"
+        ],
+        "rating": "Critically Low (2 critical flaws)"
+      },
+      "robis_domain_summary": "Unclear"
+    },
+    {
+      "bib_key": "cuijpers2025unified",
+      "short_cite": "Cuijpers et al. (2025)",
+      "year": "2025",
+      "reasons": "R3",
+      "doi": "10.1001/jamapsychiatry.2025.0482",
+      "pmcid_or_oa": "PMC12004241",
+      "access_level": "FULL_TEXT_VERIFIED",
+      "review_type": "Primary_MA",
+      "dual_screen_rob": "Yes",
+      "i2_protocol": "No",
+      "i4_search": "Partial_Yes",
+      "i7_excluded_list": "No_Counts_Only",
+      "i9_rob_tool": "Yes",
+      "i11_stat_methods": "Yes",
+      "i13_rob_interp": "Yes",
+      "i15_pub_bias": "Yes",
+      "robis_d1": "Unclear",
+      "robis_d2": "Low",
+      "robis_d3": "Low",
+      "robis_d4": "Low",
+      "robis_phase3": "Unclear",
+      "evidence_note": "Metapsy living database (no review-specific protocol ID in main text -> D1 Unclear); 3 databases; Supplement 1 TOC (eApp 1-19) lists included studies only (no excluded-study list); Cochrane RoB 2 dual; 3 pub-bias methods.",
+      "amstar2_main": {
+        "critical_flaws": 2,
+        "flawed_domains": [
+          "i2_protocol",
+          "i7_excluded_list"
+        ],
+        "rating": "Critically Low (2 critical flaws)"
+      },
+      "amstar2_strict": {
+        "critical_flaws": 2,
+        "flawed_domains": [
+          "i2_protocol",
+          "i7_excluded_list"
+        ],
+        "rating": "Critically Low (2 critical flaws)"
+      },
+      "robis_domain_summary": "Unclear"
+    },
+    {
+      "bib_key": "cuijpers2016update",
+      "short_cite": "Cuijpers et al. (2016)",
+      "year": "2016",
+      "reasons": "R3",
+      "doi": "10.1002/wps.20346",
+      "pmcid_or_oa": "PMC5032489",
+      "access_level": "FULL_TEXT_VERIFIED",
+      "review_type": "Primary_MA",
+      "dual_screen_rob": "Yes",
+      "i2_protocol": "No",
+      "i4_search": "Partial_Yes",
+      "i7_excluded_list": "No_Counts_Only",
+      "i9_rob_tool": "Partial_Yes",
+      "i11_stat_methods": "Yes",
+      "i13_rob_interp": "Yes",
+      "i15_pub_bias": "Yes",
+      "robis_d1": "Unclear",
+      "robis_d2": "Low",
+      "robis_d3": "Low",
+      "robis_d4": "Low",
+      "robis_phase3": "Unclear",
+      "evidence_note": "No protocol registered (-> D1 Unclear); 4 databases; PRISMA flow counts only; 4-criterion Cochrane RoB subset (omits selective reporting -> I9 Partial Yes); random-effects; trim-and-fill pub-bias adjustment.",
+      "amstar2_main": {
+        "critical_flaws": 2,
+        "flawed_domains": [
+          "i2_protocol",
+          "i7_excluded_list"
+        ],
+        "rating": "Critically Low (2 critical flaws)"
+      },
+      "amstar2_strict": {
+        "critical_flaws": 2,
+        "flawed_domains": [
+          "i2_protocol",
+          "i7_excluded_list"
+        ],
+        "rating": "Critically Low (2 critical flaws)"
+      },
+      "robis_domain_summary": "Unclear"
+    },
+    {
+      "bib_key": "cuijpers2023cbtdepression",
+      "short_cite": "Cuijpers et al. (2023)",
+      "year": "2023",
+      "reasons": "R3",
+      "doi": "10.1002/wps.21069",
+      "pmcid_or_oa": "PMC9840507",
+      "access_level": "FULL_TEXT_VERIFIED",
+      "review_type": "Primary_MA",
+      "dual_screen_rob": "Yes",
+      "i2_protocol": "Yes",
+      "i4_search": "Partial_Yes",
+      "i7_excluded_list": "No_Counts_Only",
+      "i9_rob_tool": "Partial_Yes",
+      "i11_stat_methods": "Yes",
+      "i13_rob_interp": "Yes",
+      "i15_pub_bias": "Yes",
+      "robis_d1": "Low",
+      "robis_d2": "Low",
+      "robis_d3": "Low",
+      "robis_d4": "Low",
+      "robis_phase3": "Low",
+      "evidence_note": "OSF protocol osf.io/a6p3w; 4 databases; PRISMA counts only (supplement covers included studies/strings, not excluded list); 4-criterion Cochrane RoB subset (I9 Partial Yes); metapsyTools random-effects; 3 pub-bias methods.",
+      "amstar2_main": {
+        "critical_flaws": 1,
+        "flawed_domains": [
+          "i7_excluded_list"
+        ],
+        "rating": "Low (1 critical flaw)"
+      },
+      "amstar2_strict": {
+        "critical_flaws": 1,
+        "flawed_domains": [
+          "i7_excluded_list"
+        ],
+        "rating": "Low (1 critical flaw)"
+      },
+      "robis_domain_summary": "Low"
+    },
+    {
+      "bib_key": "carpenter2018cbt",
+      "short_cite": "Carpenter et al. (2018)",
+      "year": "2018",
+      "reasons": "R3",
+      "doi": "10.1002/da.22728",
+      "pmcid_or_oa": "PMC5992015",
+      "access_level": "FULL_TEXT_VERIFIED",
+      "review_type": "Primary_MA",
+      "dual_screen_rob": "Yes",
+      "i2_protocol": "Yes",
+      "i4_search": "Partial_Yes",
+      "i7_excluded_list": "No_Counts_Only",
+      "i9_rob_tool": "Yes",
+      "i11_stat_methods": "Yes",
+      "i13_rob_interp": "Yes",
+      "i15_pub_bias": "Yes",
+      "robis_d1": "Low",
+      "robis_d2": "Low",
+      "robis_d3": "Low",
+      "robis_d4": "Low",
+      "robis_phase3": "Low",
+      "evidence_note": "PROSPERO CRD42016050841; PubMed + PsycINFO; PRISMA flow counts only; full 5-domain Cochrane RoB dual; random-effects; funnel plot + Egger.",
+      "amstar2_main": {
+        "critical_flaws": 1,
+        "flawed_domains": [
+          "i7_excluded_list"
+        ],
+        "rating": "Low (1 critical flaw)"
+      },
+      "amstar2_strict": {
+        "critical_flaws": 1,
+        "flawed_domains": [
+          "i7_excluded_list"
+        ],
+        "rating": "Low (1 critical flaw)"
+      },
+      "robis_domain_summary": "Low"
+    },
+    {
+      "bib_key": "cuijpers2019eysenck",
+      "short_cite": "Cuijpers et al. (2019)",
+      "year": "2019",
+      "reasons": "R3",
+      "doi": "10.1017/s2045796018000057",
+      "pmcid_or_oa": "PMC6999031",
+      "access_level": "FULL_TEXT_VERIFIED",
+      "review_type": "Primary_MA",
+      "dual_screen_rob": "Yes",
+      "i2_protocol": "No",
+      "i4_search": "Partial_Yes",
+      "i7_excluded_list": "No_Counts_Only",
+      "i9_rob_tool": "Partial_Yes",
+      "i11_stat_methods": "Yes",
+      "i13_rob_interp": "Yes",
+      "i15_pub_bias": "Yes",
+      "robis_d1": "Unclear",
+      "robis_d2": "Low",
+      "robis_d3": "Low",
+      "robis_d4": "Low",
+      "robis_phase3": "Unclear",
+      "evidence_note": "No review protocol registered (-> D1 Unclear); 4 databases; Appendix B provides PRISMA exclusion-reason flowchart rather than verified study-level excluded list; 4-criterion Cochrane RoB subset (I9 Partial Yes); trim-and-fill + RoB adjustment.",
+      "amstar2_main": {
+        "critical_flaws": 2,
+        "flawed_domains": [
+          "i2_protocol",
+          "i7_excluded_list"
+        ],
+        "rating": "Critically Low (2 critical flaws)"
+      },
+      "amstar2_strict": {
+        "critical_flaws": 2,
+        "flawed_domains": [
+          "i2_protocol",
+          "i7_excluded_list"
+        ],
+        "rating": "Critically Low (2 critical flaws)"
+      },
+      "robis_domain_summary": "Unclear"
+    },
+    {
+      "bib_key": "driessen2015publicationbias",
+      "short_cite": "Driessen et al. (2015)",
+      "year": "2015",
+      "reasons": "R3",
+      "doi": "10.1371/journal.pone.0137864",
+      "pmcid_or_oa": "PMC4589340",
+      "access_level": "FULL_TEXT_VERIFIED",
+      "review_type": "Primary_MA",
+      "dual_screen_rob": "Yes",
+      "i2_protocol": "No",
+      "i4_search": "Yes",
+      "i7_excluded_list": "No_Counts_Only",
+      "i9_rob_tool": "Partial_Yes",
+      "i11_stat_methods": "Yes",
+      "i13_rob_interp": "Yes",
+      "i15_pub_bias": "Yes",
+      "robis_d1": "Unclear",
+      "robis_d2": "Low",
+      "robis_d3": "Low",
+      "robis_d4": "Low",
+      "robis_phase3": "Unclear",
+      "evidence_note": "Explicitly states no separate review protocol exists (-> D1 Unclear); NIH RePORTER + 4 databases + PI contact; aggregate exclusion counts only; 4-criterion Cochrane RoB subset (I9 Partial Yes); directly quantifies unpublished trials.",
+      "amstar2_main": {
+        "critical_flaws": 2,
+        "flawed_domains": [
+          "i2_protocol",
+          "i7_excluded_list"
+        ],
+        "rating": "Critically Low (2 critical flaws)"
+      },
+      "amstar2_strict": {
+        "critical_flaws": 2,
+        "flawed_domains": [
+          "i2_protocol",
+          "i7_excluded_list"
+        ],
+        "rating": "Critically Low (2 critical flaws)"
+      },
+      "robis_domain_summary": "Unclear"
+    },
+    {
+      "bib_key": "leichsenring2022umbrella",
+      "short_cite": "Leichsenring et al. (2022)",
+      "year": "2022",
+      "reasons": "R3",
+      "doi": "10.1002/wps.20941",
+      "pmcid_or_oa": "PMC8751557",
+      "access_level": "FULL_TEXT_VERIFIED",
+      "review_type": "Umbrella_Overview",
+      "dual_screen_rob": "Yes",
+      "i2_protocol": "Yes",
+      "i4_search": "Partial_Yes",
+      "i7_excluded_list": "No_Counts_Only",
+      "i9_rob_tool": "N_A_Umbrella",
+      "i11_stat_methods": "Yes",
+      "i13_rob_interp": "Yes",
+      "i15_pub_bias": "N_A_Umbrella",
+      "robis_d1": "Low",
+      "robis_d2": "Low",
+      "robis_d3": "Low",
+      "robis_d4": "Unclear",
+      "robis_phase3": "Unclear",
+      "evidence_note": "Umbrella overview (not primary-trial MA): PROSPERO CRD42020155452; PubMed/PsycINFO/Cochrane; dual AMSTAR/RoB appraisal of 102 MAs; prioritized pub-bias-adjusted estimates without running new cross-MA Egger test (I9/I15 N/A under primary-MA AMSTAR-2; ROBIS D4/Phase 3 Unclear).",
+      "amstar2_main": {
+        "critical_flaws": 1,
+        "flawed_domains": [
+          "i7_excluded_list"
+        ],
+        "rating": "Low (1 critical flaw) [Umbrella]"
+      },
+      "amstar2_strict": {
+        "critical_flaws": 1,
+        "flawed_domains": [
+          "i7_excluded_list"
+        ],
+        "rating": "Low (1 critical flaw) [Umbrella]"
+      },
+      "robis_domain_summary": "Unclear"
+    },
+    {
+      "bib_key": "plessen2023multiverse",
+      "short_cite": "Plessen et al. (2023)",
+      "year": "2023",
+      "reasons": "R3;R10",
+      "doi": "10.1136/bmjment-2022-300626",
+      "pmcid_or_oa": "PMC10035781",
+      "access_level": "FULL_TEXT_VERIFIED",
+      "review_type": "Primary_MA_Multiverse",
+      "dual_screen_rob": "Yes",
+      "i2_protocol": "Yes",
+      "i4_search": "Partial_Yes",
+      "i7_excluded_list": "No_Counts_Only",
+      "i9_rob_tool": "Partial_Yes",
+      "i11_stat_methods": "Yes",
+      "i13_rob_interp": "Yes",
+      "i15_pub_bias": "Yes",
+      "robis_d1": "Low",
+      "robis_d2": "Low",
+      "robis_d3": "Low",
+      "robis_d4": "Low",
+      "robis_phase3": "Low",
+      "evidence_note": "Preregistered protocol 10.1136/bmjopen-2021-050197; 4 databases; eMethods/eTable 1 list included studies only (no excluded-study list); 4-criterion Cochrane RoB subset (I9 Partial Yes); 4,281-model multiverse; p-uniform + PET-PEESE.",
+      "amstar2_main": {
+        "critical_flaws": 1,
+        "flawed_domains": [
+          "i7_excluded_list"
+        ],
+        "rating": "Low (1 critical flaw)"
+      },
+      "amstar2_strict": {
+        "critical_flaws": 1,
+        "flawed_domains": [
+          "i7_excluded_list"
+        ],
+        "rating": "Low (1 critical flaw)"
+      },
+      "robis_domain_summary": "Low"
+    },
+    {
+      "bib_key": "Cuijpers2013Enduring",
+      "short_cite": "Cuijpers et al. (2013)",
+      "year": "2013",
+      "reasons": "R4;R5",
+      "doi": "10.1136/bmjopen-2012-002542",
+      "pmcid_or_oa": "PMC3641456",
+      "access_level": "FULL_TEXT_VERIFIED",
+      "review_type": "Primary_MA",
+      "dual_screen_rob": "Yes",
+      "i2_protocol": "No",
+      "i4_search": "Partial_Yes",
+      "i7_excluded_list": "No_Counts_Only",
+      "i9_rob_tool": "Partial_Yes",
+      "i11_stat_methods": "Yes",
+      "i13_rob_interp": "Yes",
+      "i15_pub_bias": "Yes",
+      "robis_d1": "Unclear",
+      "robis_d2": "Low",
+      "robis_d3": "Low",
+      "robis_d4": "Low",
+      "robis_phase3": "Unclear",
+      "evidence_note": "No review-specific protocol ID reported; 4 databases (PubMed, PsycINFO, EMBASE, Cochrane CENTRAL); PRISMA flow counts only (1,335 FT exclusions); 4-criterion Cochrane RoB subset; random-effects + trim-and-fill/Egger/Begg.",
+      "amstar2_main": {
+        "critical_flaws": 2,
+        "flawed_domains": [
+          "i2_protocol",
+          "i7_excluded_list"
+        ],
+        "rating": "Critically Low (2 critical flaws)"
+      },
+      "amstar2_strict": {
+        "critical_flaws": 2,
+        "flawed_domains": [
+          "i2_protocol",
+          "i7_excluded_list"
+        ],
+        "rating": "Critically Low (2 critical flaws)"
+      },
+      "robis_domain_summary": "Unclear"
+    },
+    {
+      "bib_key": "Ijaz2018TRD",
+      "short_cite": "Ijaz et al. (2018)",
+      "year": "2018",
+      "reasons": "R4",
+      "doi": "10.1002/14651858.cd010558.pub2",
+      "pmcid_or_oa": "OA_PDF_UCL_Cochrane",
+      "access_level": "FULL_TEXT_VERIFIED",
+      "review_type": "Primary_MA",
+      "dual_screen_rob": "Yes",
+      "i2_protocol": "Yes",
+      "i4_search": "Yes",
+      "i7_excluded_list": "Yes",
+      "i9_rob_tool": "Yes",
+      "i11_stat_methods": "Yes",
+      "i13_rob_interp": "Yes",
+      "i15_pub_bias": "Yes",
+      "robis_d1": "Low",
+      "robis_d2": "Low",
+      "robis_d3": "Low",
+      "robis_d4": "Low",
+      "robis_phase3": "Low",
+      "evidence_note": "Published Cochrane protocol CD010558; CCMD + CENTRAL/MEDLINE/Embase/PsycINFO + ClinicalTrials.gov/ICTRP + author contact; full 'Characteristics of excluded studies' table in PDF; dual Cochrane RoB + GRADE; random-effects + reporting-bias assessment.",
+      "amstar2_main": {
+        "critical_flaws": 0,
+        "flawed_domains": [],
+        "rating": "High/Moderate (0 critical flaws)"
+      },
+      "amstar2_strict": {
+        "critical_flaws": 0,
+        "flawed_domains": [],
+        "rating": "High/Moderate (0 critical flaws)"
+      },
+      "robis_domain_summary": "Low"
+    },
+    {
+      "bib_key": "karyotaki2017selfguided",
+      "short_cite": "Karyotaki et al. (2017)",
+      "year": "2017",
+      "reasons": "R4;R9",
+      "doi": "10.1001/jamapsychiatry.2017.0044",
+      "pmcid_or_oa": "OA_PDF_WhiteRose",
+      "access_level": "FULL_TEXT_VERIFIED",
+      "review_type": "Primary_IPD_MA",
+      "dual_screen_rob": "Yes",
+      "i2_protocol": "No",
+      "i4_search": "Partial_Yes",
+      "i7_excluded_list": "No_Counts_Only",
+      "i9_rob_tool": "Partial_Yes",
+      "i11_stat_methods": "Yes",
+      "i13_rob_interp": "Yes",
+      "i15_pub_bias": "Yes",
+      "robis_d1": "Unclear",
+      "robis_d2": "Low",
+      "robis_d3": "Low",
+      "robis_d4": "Low",
+      "robis_phase3": "Unclear",
+      "evidence_note": "Standardized IPD integration protocol cited without review-specific PROSPERO/OSF ID; 4 databases + dual independent screening (P.C. & E.K.); PRISMA exclusion counts only; 4-domain Cochrane RoB subset; one/two-stage random-effects IPD-MA + trim-and-fill/Egger.",
+      "amstar2_main": {
+        "critical_flaws": 2,
+        "flawed_domains": [
+          "i2_protocol",
+          "i7_excluded_list"
+        ],
+        "rating": "Critically Low (2 critical flaws)"
+      },
+      "amstar2_strict": {
+        "critical_flaws": 2,
+        "flawed_domains": [
+          "i2_protocol",
+          "i7_excluded_list"
+        ],
+        "rating": "Critically Low (2 critical flaws)"
+      },
+      "robis_domain_summary": "Unclear"
+    },
+    {
+      "bib_key": "VanDis2020LongTerm",
+      "short_cite": "van Dis et al. (2020)",
+      "year": "2020",
+      "reasons": "R5",
+      "doi": "10.1001/jamapsychiatry.2019.3986",
+      "pmcid_or_oa": "OA_PDF_AmsterdamUMC",
+      "access_level": "FULL_TEXT_VERIFIED",
+      "review_type": "Primary_MA",
+      "dual_screen_rob": "Yes",
+      "i2_protocol": "Yes",
+      "i4_search": "Partial_Yes",
+      "i7_excluded_list": "No_Counts_Only",
+      "i9_rob_tool": "Yes",
+      "i11_stat_methods": "Yes",
+      "i13_rob_interp": "Yes",
+      "i15_pub_bias": "Yes",
+      "robis_d1": "Low",
+      "robis_d2": "Low",
+      "robis_d3": "Low",
+      "robis_d4": "Low",
+      "robis_phase3": "Low",
+      "evidence_note": "PROSPERO CRD42017067363; 4 databases (PubMed, PsycINFO, Embase, Cochrane) + reference lists of 5 prior reviews; dual independent screening/extraction/quality; PRISMA counts only; 5-criterion Cochrane RoB + allegiance; random-effects + Egger/trim-and-fill.",
+      "amstar2_main": {
+        "critical_flaws": 1,
+        "flawed_domains": [
+          "i7_excluded_list"
+        ],
+        "rating": "Low (1 critical flaw)"
+      },
+      "amstar2_strict": {
+        "critical_flaws": 1,
+        "flawed_domains": [
+          "i7_excluded_list"
+        ],
+        "rating": "Low (1 critical flaw)"
+      },
+      "robis_domain_summary": "Low"
+    },
+    {
+      "bib_key": "Biesheuvel2015Recurrence",
+      "short_cite": "Biesheuvel-Leliefeld et al. (2015)",
+      "year": "2015",
+      "reasons": "R5",
+      "doi": "10.1016/j.jad.2014.12.016",
+      "pmcid_or_oa": "OA_PDF_Groningen",
+      "access_level": "FULL_TEXT_VERIFIED",
+      "review_type": "Primary_MA",
+      "dual_screen_rob": "Yes",
+      "i2_protocol": "No",
+      "i4_search": "Partial_Yes",
+      "i7_excluded_list": "Yes_In_Supp",
+      "i9_rob_tool": "Yes",
+      "i11_stat_methods": "Yes",
+      "i13_rob_interp": "Yes",
+      "i15_pub_bias": "Yes",
+      "robis_d1": "Unclear",
+      "robis_d2": "Low",
+      "robis_d3": "Low",
+      "robis_d4": "Low",
+      "robis_phase3": "Unclear",
+      "evidence_note": "No registered protocol reported; 5 databases (Cochrane, CENTRAL, MEDLINE, EMBASE, PsycINFO, CINAHL); dual selection (KBL & GK); explicitly cites Appendix S5 for the 44 excluded full-text studies; Cochrane RoB + GRADE; random-effects + Egger/fail-safe.",
+      "amstar2_main": {
+        "critical_flaws": 1,
+        "flawed_domains": [
+          "i2_protocol"
+        ],
+        "rating": "Low (1 critical flaw)"
+      },
+      "amstar2_strict": {
+        "critical_flaws": 2,
+        "flawed_domains": [
+          "i2_protocol",
+          "i7_excluded_list"
+        ],
+        "rating": "Critically Low (2 critical flaws)"
+      },
+      "robis_domain_summary": "Unclear"
+    },
+    {
+      "bib_key": "Ebert2016Deterioration",
+      "short_cite": "Ebert et al. (2016)",
+      "year": "2016",
+      "reasons": "R6",
+      "doi": "10.1017/s0033291716001562",
+      "pmcid_or_oa": "PMC5560500",
+      "access_level": "FULL_TEXT_VERIFIED",
+      "review_type": "Primary_IPD_MA",
+      "dual_screen_rob": "Yes",
+      "i2_protocol": "No",
+      "i4_search": "Partial_Yes",
+      "i7_excluded_list": "No_Counts_Only",
+      "i9_rob_tool": "Partial_Yes",
+      "i11_stat_methods": "Yes",
+      "i13_rob_interp": "Yes",
+      "i15_pub_bias": "Yes",
+      "robis_d1": "Unclear",
+      "robis_d2": "Low",
+      "robis_d3": "Low",
+      "robis_d4": "Low",
+      "robis_phase3": "Unclear",
+      "evidence_note": "No review-specific registered protocol ID; 4 Metapsy databases (PubMed, PsycINFO, Embase, Cochrane); PRISMA flow counts only; 4-criterion Cochrane RoB subset; two-step random-effects IPD-MA + funnel plot/Egger/trim-and-fill.",
+      "amstar2_main": {
+        "critical_flaws": 2,
+        "flawed_domains": [
+          "i2_protocol",
+          "i7_excluded_list"
+        ],
+        "rating": "Critically Low (2 critical flaws)"
+      },
+      "amstar2_strict": {
+        "critical_flaws": 2,
+        "flawed_domains": [
+          "i2_protocol",
+          "i7_excluded_list"
+        ],
+        "rating": "Critically Low (2 critical flaws)"
+      },
+      "robis_domain_summary": "Unclear"
+    },
+    {
+      "bib_key": "weston2016autism",
+      "short_cite": "Weston et al. (2016)",
+      "year": "2016",
+      "reasons": "R7",
+      "doi": "10.1016/j.cpr.2016.08.001",
+      "pmcid_or_oa": "OA_PDF_Kent",
+      "access_level": "FULL_TEXT_VERIFIED",
+      "review_type": "Primary_MA",
+      "dual_screen_rob": "Yes",
+      "i2_protocol": "Yes",
+      "i4_search": "Yes",
+      "i7_excluded_list": "No_Counts_Only",
+      "i9_rob_tool": "Partial_Yes",
+      "i11_stat_methods": "Yes",
+      "i13_rob_interp": "Yes",
+      "i15_pub_bias": "Yes",
+      "robis_d1": "Low",
+      "robis_d2": "Low",
+      "robis_d3": "Low",
+      "robis_d4": "Low",
+      "robis_phase3": "Low",
+      "evidence_note": "PROSPERO CRD42015017766; 5 databases + OpenGrey + dissertation indices + trial registers + protocol-author contact; dual screening/quality; PRISMA flow counts only (App. A/B cover data/quality); Cochrane RoB sensitivity removing high-RoB studies; RevMan random-effects + funnel/fail-safe.",
+      "amstar2_main": {
+        "critical_flaws": 1,
+        "flawed_domains": [
+          "i7_excluded_list"
+        ],
+        "rating": "Low (1 critical flaw)"
+      },
+      "amstar2_strict": {
+        "critical_flaws": 1,
+        "flawed_domains": [
+          "i7_excluded_list"
+        ],
+        "rating": "Low (1 critical flaw)"
+      },
+      "robis_domain_summary": "Low"
+    },
+    {
+      "bib_key": "tapp2023id",
+      "short_cite": "Tapp et al. (2023)",
+      "year": "2023",
+      "reasons": "R7",
+      "doi": "10.1016/j.comppsych.2023.152372",
+      "pmcid_or_oa": "OA_PDF_UEA",
+      "access_level": "FULL_TEXT_VERIFIED",
+      "review_type": "Primary_MA",
+      "dual_screen_rob": "Yes",
+      "i2_protocol": "Yes",
+      "i4_search": "Yes",
+      "i7_excluded_list": "No_Counts_Only",
+      "i9_rob_tool": "Partial_Yes",
+      "i11_stat_methods": "Yes",
+      "i13_rob_interp": "Yes",
+      "i15_pub_bias": "Yes",
+      "robis_d1": "Low",
+      "robis_d2": "Low",
+      "robis_d3": "Low",
+      "robis_d4": "Low",
+      "robis_phase3": "Low",
+      "evidence_note": "PROSPERO CRD42020169323; 5 databases + British EThOS dissertations + Google Scholar; dual independent extraction; PRISMA flow counts only; NICE quantitative quality appraisal checklist + RoB discussion; DerSimonian-Laird random-effects + funnel/Egger/trim-and-fill.",
+      "amstar2_main": {
+        "critical_flaws": 1,
+        "flawed_domains": [
+          "i7_excluded_list"
+        ],
+        "rating": "Low (1 critical flaw)"
+      },
+      "amstar2_strict": {
+        "critical_flaws": 1,
+        "flawed_domains": [
+          "i7_excluded_list"
+        ],
+        "rating": "Low (1 critical flaw)"
+      },
+      "robis_domain_summary": "Low"
+    },
+    {
+      "bib_key": "williams2020chronicpain",
+      "short_cite": "Williams et al. (2020)",
+      "year": "2020",
+      "reasons": "R7",
+      "doi": "10.1002/14651858.cd007407.pub4",
+      "pmcid_or_oa": "OA_PDF_UCL_Cochrane",
+      "access_level": "FULL_TEXT_VERIFIED",
+      "review_type": "Primary_MA",
+      "dual_screen_rob": "Yes",
+      "i2_protocol": "Yes",
+      "i4_search": "Yes",
+      "i7_excluded_list": "Yes",
+      "i9_rob_tool": "Yes",
+      "i11_stat_methods": "Yes",
+      "i13_rob_interp": "Yes",
+      "i15_pub_bias": "Yes",
+      "robis_d1": "Low",
+      "robis_d2": "Low",
+      "robis_d3": "Low",
+      "robis_d4": "Low",
+      "robis_phase3": "Low",
+      "evidence_note": "Published Cochrane protocol/update CD007407.pub4; CENTRAL/MEDLINE/Embase/PsycINFO + ClinicalTrials.gov/ICTRP without language limits; full 'Characteristics of excluded studies' table in PDF; dual Cochrane RoB + GRADE; random-effects + funnel-plot reporting-bias checks.",
+      "amstar2_main": {
+        "critical_flaws": 0,
+        "flawed_domains": [],
+        "rating": "High/Moderate (0 critical flaws)"
+      },
+      "amstar2_strict": {
+        "critical_flaws": 0,
+        "flawed_domains": [],
+        "rating": "High/Moderate (0 critical flaws)"
+      },
+      "robis_domain_summary": "Low"
+    },
+    {
+      "bib_key": "anik2021culturaldepression",
+      "short_cite": "Anik et al. (2021)",
+      "year": "2021",
+      "reasons": "R8",
+      "doi": "10.1016/j.jad.2020.09.051",
+      "pmcid_or_oa": "OA_PDF_WhiteRose",
+      "access_level": "FULL_TEXT_VERIFIED",
+      "review_type": "Primary_MA",
+      "dual_screen_rob": "Yes",
+      "i2_protocol": "Yes",
+      "i4_search": "Yes",
+      "i7_excluded_list": "No_Counts_Only",
+      "i9_rob_tool": "Yes",
+      "i11_stat_methods": "Yes",
+      "i13_rob_interp": "Yes",
+      "i15_pub_bias": "No",
+      "robis_d1": "Low",
+      "robis_d2": "Low",
+      "robis_d3": "Low",
+      "robis_d4": "Unclear",
+      "robis_phase3": "Unclear",
+      "evidence_note": "PROSPERO CRD42019116784; 5 databases + unpublished PhD thesis inclusion; dual screening/quality (App. 3); PRISMA flow counts only; Cochrane RevMan RoB for RCTs; random-effects meta-analysis (k=9 RCTs) without formal funnel/Egger test conducted (k<10 -> I15 No, D4 Unclear).",
+      "amstar2_main": {
+        "critical_flaws": 2,
+        "flawed_domains": [
+          "i7_excluded_list",
+          "i15_pub_bias"
+        ],
+        "rating": "Critically Low (2 critical flaws)"
+      },
+      "amstar2_strict": {
+        "critical_flaws": 2,
+        "flawed_domains": [
+          "i7_excluded_list",
+          "i15_pub_bias"
+        ],
+        "rating": "Critically Low (2 critical flaws)"
+      },
+      "robis_domain_summary": "Unclear"
+    },
+    {
+      "bib_key": "li2023chinese",
+      "short_cite": "Li et al. (2023)",
+      "year": "2023",
+      "reasons": "R8",
+      "doi": "10.1016/s2215-0366(23)00118-9",
+      "pmcid_or_oa": "OA_PDF_UCL",
+      "access_level": "FULL_TEXT_VERIFIED",
+      "review_type": "Primary_MA",
+      "dual_screen_rob": "Yes",
+      "i2_protocol": "Yes",
+      "i4_search": "Partial_Yes",
+      "i7_excluded_list": "No_Counts_Only",
+      "i9_rob_tool": "Yes",
+      "i11_stat_methods": "Yes",
+      "i13_rob_interp": "Yes",
+      "i15_pub_bias": "Yes",
+      "robis_d1": "Low",
+      "robis_d2": "Low",
+      "robis_d3": "Low",
+      "robis_d4": "Low",
+      "robis_phase3": "Low",
+      "evidence_note": "PROSPERO CRD42021239607; English and Chinese databases (MEDLINE, Embase, PsycINFO, Cochrane, CNKI/Wanfang); dual independent screening/extraction/RoB (SL & ZX); PRISMA flow counts only; full Cochrane RoB; random-effects + funnel-plot publication-bias assessment.",
+      "amstar2_main": {
+        "critical_flaws": 1,
+        "flawed_domains": [
+          "i7_excluded_list"
+        ],
+        "rating": "Low (1 critical flaw)"
+      },
+      "amstar2_strict": {
+        "critical_flaws": 1,
+        "flawed_domains": [
+          "i7_excluded_list"
+        ],
+        "rating": "Low (1 critical flaw)"
+      },
+      "robis_domain_summary": "Low"
+    },
+    {
+      "bib_key": "vanginneken2021primary",
+      "short_cite": "van Ginneken et al. (2021)",
+      "year": "2021",
+      "reasons": "R8",
+      "doi": "10.1002/14651858.cd009149.pub3",
+      "pmcid_or_oa": "OA_PDF_WhiteRose_Cochrane",
+      "access_level": "FULL_TEXT_VERIFIED",
+      "review_type": "Primary_MA",
+      "dual_screen_rob": "Yes",
+      "i2_protocol": "Yes",
+      "i4_search": "Yes",
+      "i7_excluded_list": "Yes",
+      "i9_rob_tool": "Yes",
+      "i11_stat_methods": "Yes",
+      "i13_rob_interp": "Yes",
+      "i15_pub_bias": "Yes",
+      "robis_d1": "Low",
+      "robis_d2": "Low",
+      "robis_d3": "Low",
+      "robis_d4": "Low",
+      "robis_phase3": "Low",
+      "evidence_note": "Published Cochrane protocol/update CD009149.pub3; MEDLINE/Embase/CENTRAL/CINAHL/PsycINFO + ClinicalTrials.gov/ICTRP + reference lists; full 'Characteristics of excluded studies' table in PDF; dual Cochrane RoB + GRADE across 95 LMIC trials; random-effects + funnel plots.",
+      "amstar2_main": {
+        "critical_flaws": 0,
+        "flawed_domains": [],
+        "rating": "High/Moderate (0 critical flaws)"
+      },
+      "amstar2_strict": {
+        "critical_flaws": 0,
+        "flawed_domains": [],
+        "rating": "High/Moderate (0 critical flaws)"
+      },
+      "robis_domain_summary": "Low"
+    },
+    {
+      "bib_key": "johns2019therapist",
+      "short_cite": "Johns et al. (2019)",
+      "year": "2019",
+      "reasons": "R9",
+      "doi": "10.1016/j.cpr.2018.08.004",
+      "pmcid_or_oa": "OA_PDF_WhiteRose",
+      "access_level": "FULL_TEXT_VERIFIED",
+      "review_type": "Primary_SR",
+      "dual_screen_rob": "Partial",
+      "i2_protocol": "No",
+      "i4_search": "Partial_Yes",
+      "i7_excluded_list": "No_Counts_Only",
+      "i9_rob_tool": "Partial_Yes",
+      "i11_stat_methods": "No_MA",
+      "i13_rob_interp": "Yes",
+      "i15_pub_bias": "Yes",
+      "robis_d1": "Unclear",
+      "robis_d2": "Low",
+      "robis_d3": "Unclear",
+      "robis_d4": "Low",
+      "robis_phase3": "Unclear",
+      "evidence_note": "Upgraded from Wave-1 paywalled via White Rose OA author copy: no registered protocol; 3 databases + reference lists; first author rated all studies with 2 independent raters checking reliability subset (kappa=.66-.72); PRISMA counts only; modified Downs & Black checklist; narrative synthesis (No_MA on I11) + ICC funnel plot.",
+      "amstar2_main": {
+        "critical_flaws": 2,
+        "flawed_domains": [
+          "i2_protocol",
+          "i7_excluded_list"
+        ],
+        "rating": "Critically Low (2 critical flaws)"
+      },
+      "amstar2_strict": {
+        "critical_flaws": 2,
+        "flawed_domains": [
+          "i2_protocol",
+          "i7_excluded_list"
+        ],
+        "rating": "Critically Low (2 critical flaws)"
+      },
+      "robis_domain_summary": "Unclear"
+    },
+    {
+      "bib_key": "etzelmueller2020routine",
+      "short_cite": "Etzelmueller et al. (2020)",
+      "year": "2020",
+      "reasons": "R9",
+      "doi": "10.2196/18100",
+      "pmcid_or_oa": "PMC7490682",
+      "access_level": "FULL_TEXT_VERIFIED",
+      "review_type": "Primary_MA_Obs",
+      "dual_screen_rob": "Yes",
+      "i2_protocol": "Yes",
+      "i4_search": "Partial_Yes",
+      "i7_excluded_list": "No_Counts_Only",
+      "i9_rob_tool": "Partial_Yes",
+      "i11_stat_methods": "Yes",
+      "i13_rob_interp": "Yes",
+      "i15_pub_bias": "Yes",
+      "robis_d1": "Low",
+      "robis_d2": "Low",
+      "robis_d3": "Low",
+      "robis_d4": "Low",
+      "robis_phase3": "Low",
+      "evidence_note": "PROSPERO CRD42018095704; 3 databases (PubMed, PsycINFO, Cochrane) + expert consultation; dual independent screening (AE & CV); PRISMA flow counts only; non-randomized routine-care quality/acceptability bias domains assessed; random-effects + funnel plot/Egger/trim-and-fill.",
+      "amstar2_main": {
+        "critical_flaws": 1,
+        "flawed_domains": [
+          "i7_excluded_list"
+        ],
+        "rating": "Low (1 critical flaw)"
+      },
+      "amstar2_strict": {
+        "critical_flaws": 1,
+        "flawed_domains": [
+          "i7_excluded_list"
+        ],
+        "rating": "Low (1 critical flaw)"
+      },
+      "robis_domain_summary": "Low"
+    },
+    {
+      "bib_key": "carlbring2018icbt",
+      "short_cite": "Carlbring et al. (2018)",
+      "year": "2018",
+      "reasons": "R9",
+      "doi": "10.1080/16506073.2017.1401115",
+      "pmcid_or_oa": "OA_PDF_AmsterdamUMC",
+      "access_level": "FULL_TEXT_VERIFIED",
+      "review_type": "Primary_MA",
+      "dual_screen_rob": "Unclear",
+      "i2_protocol": "No",
+      "i4_search": "No",
+      "i7_excluded_list": "No_Counts_Only",
+      "i9_rob_tool": "Yes",
+      "i11_stat_methods": "Yes",
+      "i13_rob_interp": "Yes",
+      "i15_pub_bias": "Yes",
+      "robis_d1": "Unclear",
+      "robis_d2": "High",
+      "robis_d3": "Unclear",
+      "robis_d4": "Low",
+      "robis_phase3": "High",
+      "evidence_note": "Updated review without registered protocol; searched ONLY ONE electronic database (PubMed) plus reference lists and explicitly excluded unpublished studies (-> I4 No, ROBIS D2 High); PRISMA counts only; 5-domain Cochrane RoB; random-effects + funnel plots.",
+      "amstar2_main": {
+        "critical_flaws": 3,
+        "flawed_domains": [
+          "i2_protocol",
+          "i4_search",
+          "i7_excluded_list"
+        ],
+        "rating": "Critically Low (3 critical flaws)"
+      },
+      "amstar2_strict": {
+        "critical_flaws": 3,
+        "flawed_domains": [
+          "i2_protocol",
+          "i4_search",
+          "i7_excluded_list"
+        ],
+        "rating": "Critically Low (3 critical flaws)"
+      },
+      "robis_domain_summary": "High"
+    },
+    {
+      "bib_key": "wakefield2021iapt",
+      "short_cite": "Wakefield et al. (2021)",
+      "year": "2021",
+      "reasons": "R9",
+      "doi": "10.1111/bjc.12259",
+      "pmcid_or_oa": "OA_PDF_WhiteRose",
+      "access_level": "FULL_TEXT_VERIFIED",
+      "review_type": "Primary_MA_Obs",
+      "dual_screen_rob": "No",
+      "i2_protocol": "Yes",
+      "i4_search": "Partial_Yes",
+      "i7_excluded_list": "No_Counts_Only",
+      "i9_rob_tool": "Partial_Yes",
+      "i11_stat_methods": "Yes",
+      "i13_rob_interp": "Yes",
+      "i15_pub_bias": "Yes",
+      "robis_d1": "Low",
+      "robis_d2": "Low",
+      "robis_d3": "High",
+      "robis_d4": "Low",
+      "robis_phase3": "High",
+      "evidence_note": "PROSPERO CRD42018114796; 4 databases (Scopus, PsycINFO, MEDLINE, CINAHL) + backward/forward citation chasing; single researcher (SW) completed CASP quality ratings without duplicate check (-> ROBIS D3 High); PRISMA counts only; random-effects practice-based MA + Egger/Begg/fail-safe.",
+      "amstar2_main": {
+        "critical_flaws": 1,
+        "flawed_domains": [
+          "i7_excluded_list"
+        ],
+        "rating": "Low (1 critical flaw)"
+      },
+      "amstar2_strict": {
+        "critical_flaws": 1,
+        "flawed_domains": [
+          "i7_excluded_list"
+        ],
+        "rating": "Low (1 critical flaw)"
+      },
+      "robis_domain_summary": "High"
+    },
+    {
+      "bib_key": "robinson2020dose",
+      "short_cite": "Robinson et al. (2020)",
+      "year": "2020",
+      "reasons": "R9",
+      "doi": "10.1080/10503307.2019.1566676",
+      "pmcid_or_oa": "OA_PDF_WhiteRose",
+      "access_level": "FULL_TEXT_VERIFIED",
+      "review_type": "Primary_SR",
+      "dual_screen_rob": "Partial",
+      "i2_protocol": "Yes",
+      "i4_search": "Partial_Yes",
+      "i7_excluded_list": "No_Counts_Only",
+      "i9_rob_tool": "Partial_Yes",
+      "i11_stat_methods": "No_MA",
+      "i13_rob_interp": "Yes",
+      "i15_pub_bias": "No_MA",
+      "robis_d1": "Low",
+      "robis_d2": "Low",
+      "robis_d3": "Low",
+      "robis_d4": "Low",
+      "robis_phase3": "Low",
+      "evidence_note": "PROSPERO CRD42018088886; Scopus/MEDLINE/PsycINFO + reference lists + Google Scholar forward citations; 50% random subset double-rated (kappa=.865); PRISMA counts only; 12-item CASP cohort checklist; a priori narrative synthesis (No_MA on I11/I15).",
+      "amstar2_main": {
+        "critical_flaws": 1,
+        "flawed_domains": [
+          "i7_excluded_list"
+        ],
+        "rating": "Low (1 critical flaw)"
+      },
+      "amstar2_strict": {
+        "critical_flaws": 1,
+        "flawed_domains": [
+          "i7_excluded_list"
+        ],
+        "rating": "Low (1 critical flaw)"
+      },
+      "robis_domain_summary": "Low"
+    },
+    {
+      "bib_key": "truijens2019manual",
+      "short_cite": "Truijens et al. (2019)",
+      "year": "2019",
+      "reasons": "R9",
+      "doi": "10.1002/jclp.22712",
+      "pmcid_or_oa": "OA_PDF_UGent",
+      "access_level": "FULL_TEXT_VERIFIED",
+      "review_type": "Primary_SR",
+      "dual_screen_rob": "Unclear",
+      "i2_protocol": "No",
+      "i4_search": "Partial_Yes",
+      "i7_excluded_list": "No_Counts_Only",
+      "i9_rob_tool": "Partial_Yes",
+      "i11_stat_methods": "No_MA",
+      "i13_rob_interp": "Yes",
+      "i15_pub_bias": "No_MA",
+      "robis_d1": "Unclear",
+      "robis_d2": "Low",
+      "robis_d3": "Unclear",
+      "robis_d4": "High",
+      "robis_phase3": "High",
+      "evidence_note": "No registered protocol; Web of Science/PsycINFO/PubMed + reference lists ('excluded papers available upon request' rather than published list -> No_Counts_Only); Jadad + 2 criteria; narrative hypothesis vote-count across 6 direct studies & 8 MAs without quantitative pooling/overlap control (-> ROBIS D4/Phase 3 High).",
+      "amstar2_main": {
+        "critical_flaws": 2,
+        "flawed_domains": [
+          "i2_protocol",
+          "i7_excluded_list"
+        ],
+        "rating": "Critically Low (2 critical flaws)"
+      },
+      "amstar2_strict": {
+        "critical_flaws": 2,
+        "flawed_domains": [
+          "i2_protocol",
+          "i7_excluded_list"
+        ],
+        "rating": "Critically Low (2 critical flaws)"
+      },
+      "robis_domain_summary": "High"
+    },
+    {
+      "bib_key": "stockton2019mediation",
+      "short_cite": "Stockton et al. (2019)",
+      "year": "2019",
+      "reasons": "R7;R10",
+      "doi": "10.1017/S1352465818000553",
+      "pmcid_or_oa": "OA_PDF_WhiteRose",
+      "access_level": "FULL_TEXT_VERIFIED",
+      "review_type": "Primary_SR",
+      "dual_screen_rob": "Partial",
+      "i2_protocol": "No",
+      "i4_search": "Partial_Yes",
+      "i7_excluded_list": "No_Counts_Only",
+      "i9_rob_tool": "Partial_Yes",
+      "i11_stat_methods": "No_MA",
+      "i13_rob_interp": "Yes",
+      "i15_pub_bias": "No_MA",
+      "robis_d1": "Unclear",
+      "robis_d2": "Low",
+      "robis_d3": "High",
+      "robis_d4": "Low",
+      "robis_phase3": "High",
+      "evidence_note": "No registered protocol; PsycINFO/MEDLINE/Web of Science + dissertation inclusion; 5/12 studies double-rated for quality reliability (single primary extractor -> ROBIS D3 High); PRISMA counts only; Rhodes & Pfaeffli mediation checklist + 3 statistical criteria; narrative synthesis (No_MA on I11/I15).",
+      "amstar2_main": {
+        "critical_flaws": 2,
+        "flawed_domains": [
+          "i2_protocol",
+          "i7_excluded_list"
+        ],
+        "rating": "Critically Low (2 critical flaws)"
+      },
+      "amstar2_strict": {
+        "critical_flaws": 2,
+        "flawed_domains": [
+          "i2_protocol",
+          "i7_excluded_list"
+        ],
+        "rating": "Critically Low (2 critical flaws)"
+      },
+      "robis_domain_summary": "High"
+    },
+    {
+      "bib_key": "young2020cbt",
+      "short_cite": "Young et al. (2020)",
+      "year": "2020",
+      "reasons": "R1",
+      "doi": "10.1177/1087054716664413",
+      "pmcid_or_oa": "",
+      "access_level": "ABSTRACT_ONLY_PAYWALLED",
+      "review_type": "Primary_MA",
+      "dual_screen_rob": "UA",
+      "i2_protocol": "UA",
+      "i4_search": "UA",
+      "i7_excluded_list": "UA",
+      "i9_rob_tool": "UA",
+      "i11_stat_methods": "UA",
+      "i13_rob_interp": "UA",
+      "i15_pub_bias": "UA",
+      "robis_d1": "UA",
+      "robis_d2": "UA",
+      "robis_d3": "UA",
+      "robis_d4": "UA",
+      "robis_phase3": "UA",
+      "evidence_note": "Paywalled (J Atten Disord; Lincoln ePrint returned 0-byte body); abstract read. Full text required before AMSTAR-2/ROBIS scoring.",
+      "amstar2_main": {
+        "critical_flaws": null,
+        "flawed_domains": [],
+        "rating": "Pending Full Text"
+      },
+      "amstar2_strict": {
+        "critical_flaws": null,
+        "flawed_domains": [],
+        "rating": "Pending Full Text"
+      },
+      "robis_domain_summary": "Pending Full Text"
+    },
+    {
+      "bib_key": "knouse2017meta",
+      "short_cite": "Knouse et al. (2017)",
+      "year": "2017",
+      "reasons": "R1",
+      "doi": "10.1037/ccp0000216",
+      "pmcid_or_oa": "",
+      "access_level": "ABSTRACT_ONLY_PAYWALLED",
+      "review_type": "Primary_MA",
+      "dual_screen_rob": "UA",
+      "i2_protocol": "UA",
+      "i4_search": "UA",
+      "i7_excluded_list": "UA",
+      "i9_rob_tool": "UA",
+      "i11_stat_methods": "UA",
+      "i13_rob_interp": "UA",
+      "i15_pub_bias": "UA",
+      "robis_d1": "UA",
+      "robis_d2": "UA",
+      "robis_d3": "UA",
+      "robis_d4": "UA",
+      "robis_phase3": "UA",
+      "evidence_note": "Paywalled (J Consult Clin Psychol); abstract read. Full text required before AMSTAR-2/ROBIS scoring.",
+      "amstar2_main": {
+        "critical_flaws": null,
+        "flawed_domains": [],
+        "rating": "Pending Full Text"
+      },
+      "amstar2_strict": {
+        "critical_flaws": null,
+        "flawed_domains": [],
+        "rating": "Pending Full Text"
+      },
+      "robis_domain_summary": "Pending Full Text"
+    },
+    {
+      "bib_key": "cuijpers2017components",
+      "short_cite": "Cuijpers et al. (2019)",
+      "year": "2019",
+      "reasons": "R2",
+      "doi": "10.1080/10503307.2017.1395922",
+      "pmcid_or_oa": "",
+      "access_level": "ABSTRACT_ONLY_PAYWALLED",
+      "review_type": "Primary_MA",
+      "dual_screen_rob": "UA",
+      "i2_protocol": "UA",
+      "i4_search": "UA",
+      "i7_excluded_list": "UA",
+      "i9_rob_tool": "UA",
+      "i11_stat_methods": "UA",
+      "i13_rob_interp": "UA",
+      "i15_pub_bias": "UA",
+      "robis_d1": "UA",
+      "robis_d2": "UA",
+      "robis_d3": "UA",
+      "robis_d4": "UA",
+      "robis_phase3": "UA",
+      "evidence_note": "Paywalled (Psychother Res); abstract read. Full text required before AMSTAR-2/ROBIS scoring.",
+      "amstar2_main": {
+        "critical_flaws": null,
+        "flawed_domains": [],
+        "rating": "Pending Full Text"
+      },
+      "amstar2_strict": {
+        "critical_flaws": null,
+        "flawed_domains": [],
+        "rating": "Pending Full Text"
+      },
+      "robis_domain_summary": "Pending Full Text"
+    },
+    {
+      "bib_key": "ciharova2021restructuring",
+      "short_cite": "Ciharova et al. (2021)",
+      "year": "2021",
+      "reasons": "R2;R10",
+      "doi": "10.1037/ccp0000654",
+      "pmcid_or_oa": "",
+      "access_level": "ABSTRACT_ONLY_PAYWALLED",
+      "review_type": "Primary_MA_NMA",
+      "dual_screen_rob": "UA",
+      "i2_protocol": "UA",
+      "i4_search": "UA",
+      "i7_excluded_list": "UA",
+      "i9_rob_tool": "UA",
+      "i11_stat_methods": "UA",
+      "i13_rob_interp": "UA",
+      "i15_pub_bias": "UA",
+      "robis_d1": "UA",
+      "robis_d2": "UA",
+      "robis_d3": "UA",
+      "robis_d4": "UA",
+      "robis_phase3": "UA",
+      "evidence_note": "Paywalled (J Consult Clin Psychol); abstract read. Full text required before AMSTAR-2/ROBIS scoring.",
+      "amstar2_main": {
+        "critical_flaws": null,
+        "flawed_domains": [],
+        "rating": "Pending Full Text"
+      },
+      "amstar2_strict": {
+        "critical_flaws": null,
+        "flawed_domains": [],
+        "rating": "Pending Full Text"
+      },
+      "robis_domain_summary": "Pending Full Text"
+    },
+    {
+      "bib_key": "Fernandez2015Dropout",
+      "short_cite": "Fernandez et al. (2015)",
+      "year": "2015",
+      "reasons": "R4",
+      "doi": "10.1037/ccp0000044",
+      "pmcid_or_oa": "",
+      "access_level": "ABSTRACT_ONLY_PAYWALLED",
+      "review_type": "Primary_MA",
+      "dual_screen_rob": "UA",
+      "i2_protocol": "UA",
+      "i4_search": "UA",
+      "i7_excluded_list": "UA",
+      "i9_rob_tool": "UA",
+      "i11_stat_methods": "UA",
+      "i13_rob_interp": "UA",
+      "i15_pub_bias": "UA",
+      "robis_d1": "UA",
+      "robis_d2": "UA",
+      "robis_d3": "UA",
+      "robis_d4": "UA",
+      "robis_phase3": "UA",
+      "evidence_note": "Paywalled (J Consult Clin Psychol); abstract read. Full text required before AMSTAR-2/ROBIS scoring.",
+      "amstar2_main": {
+        "critical_flaws": null,
+        "flawed_domains": [],
+        "rating": "Pending Full Text"
+      },
+      "amstar2_strict": {
+        "critical_flaws": null,
+        "flawed_domains": [],
+        "rating": "Pending Full Text"
+      },
+      "robis_domain_summary": "Pending Full Text"
+    },
+    {
+      "bib_key": "Swift2012Premature",
+      "short_cite": "Swift & Greenberg (2012)",
+      "year": "2012",
+      "reasons": "R4",
+      "doi": "10.1037/a0028226",
+      "pmcid_or_oa": "",
+      "access_level": "ABSTRACT_ONLY_PAYWALLED",
+      "review_type": "Primary_MA",
+      "dual_screen_rob": "UA",
+      "i2_protocol": "UA",
+      "i4_search": "UA",
+      "i7_excluded_list": "UA",
+      "i9_rob_tool": "UA",
+      "i11_stat_methods": "UA",
+      "i13_rob_interp": "UA",
+      "i15_pub_bias": "UA",
+      "robis_d1": "UA",
+      "robis_d2": "UA",
+      "robis_d3": "UA",
+      "robis_d4": "UA",
+      "robis_phase3": "UA",
+      "evidence_note": "Paywalled (J Consult Clin Psychol); abstract read. Full text required before AMSTAR-2/ROBIS scoring.",
+      "amstar2_main": {
+        "critical_flaws": null,
+        "flawed_domains": [],
+        "rating": "Pending Full Text"
+      },
+      "amstar2_strict": {
+        "critical_flaws": null,
+        "flawed_domains": [],
+        "rating": "Pending Full Text"
+      },
+      "robis_domain_summary": "Pending Full Text"
+    },
+    {
+      "bib_key": "springer2018remission",
+      "short_cite": "Springer et al. (2018)",
+      "year": "2018",
+      "reasons": "R4",
+      "doi": "10.1016/j.cpr.2018.03.002",
+      "pmcid_or_oa": "",
+      "access_level": "ABSTRACT_ONLY_PAYWALLED",
+      "review_type": "Primary_MA",
+      "dual_screen_rob": "UA",
+      "i2_protocol": "UA",
+      "i4_search": "UA",
+      "i7_excluded_list": "UA",
+      "i9_rob_tool": "UA",
+      "i11_stat_methods": "UA",
+      "i13_rob_interp": "UA",
+      "i15_pub_bias": "UA",
+      "robis_d1": "UA",
+      "robis_d2": "UA",
+      "robis_d3": "UA",
+      "robis_d4": "UA",
+      "robis_phase3": "UA",
+      "evidence_note": "Paywalled (Clin Psychol Rev); abstract read. Full text required before AMSTAR-2/ROBIS scoring.",
+      "amstar2_main": {
+        "critical_flaws": null,
+        "flawed_domains": [],
+        "rating": "Pending Full Text"
+      },
+      "amstar2_strict": {
+        "critical_flaws": null,
+        "flawed_domains": [],
+        "rating": "Pending Full Text"
+      },
+      "robis_domain_summary": "Pending Full Text"
+    },
+    {
+      "bib_key": "Vittengl2007Relapse",
+      "short_cite": "Vittengl et al. (2007)",
+      "year": "2007",
+      "reasons": "R5",
+      "doi": "10.1037/0022-006x.75.3.475",
+      "pmcid_or_oa": "PMC2630051",
+      "access_level": "RETRIEVAL_STUB_PMC",
+      "review_type": "Primary_MA",
+      "dual_screen_rob": "UA",
+      "i2_protocol": "UA",
+      "i4_search": "UA",
+      "i7_excluded_list": "UA",
+      "i9_rob_tool": "UA",
+      "i11_stat_methods": "UA",
+      "i13_rob_interp": "UA",
+      "i15_pub_bias": "UA",
+      "robis_d1": "UA",
+      "robis_d2": "UA",
+      "robis_d3": "UA",
+      "robis_d4": "UA",
+      "robis_phase3": "UA",
+      "evidence_note": "Deposited in PMC2630051 as PDF-only NIHMS36909 (NCBI efetch XML contains 7.3 KB frontmatter without <body>; direct PDF endpoint returns HTML interstitial); strictly kept Pending Full Text.",
+      "amstar2_main": {
+        "critical_flaws": null,
+        "flawed_domains": [],
+        "rating": "Pending Full Text"
+      },
+      "amstar2_strict": {
+        "critical_flaws": null,
+        "flawed_domains": [],
+        "rating": "Pending Full Text"
+      },
+      "robis_domain_summary": "Pending Full Text"
+    },
+    {
+      "bib_key": "Rozental2017Deterioration",
+      "short_cite": "Rozental et al. (2017)",
+      "year": "2017",
+      "reasons": "R6",
+      "doi": "10.1037/ccp0000158",
+      "pmcid_or_oa": "",
+      "access_level": "ABSTRACT_ONLY_PAYWALLED",
+      "review_type": "Primary_IPD_MA",
+      "dual_screen_rob": "UA",
+      "i2_protocol": "UA",
+      "i4_search": "UA",
+      "i7_excluded_list": "UA",
+      "i9_rob_tool": "UA",
+      "i11_stat_methods": "UA",
+      "i13_rob_interp": "UA",
+      "i15_pub_bias": "UA",
+      "robis_d1": "UA",
+      "robis_d2": "UA",
+      "robis_d3": "UA",
+      "robis_d4": "UA",
+      "robis_phase3": "UA",
+      "evidence_note": "Paywalled (J Consult Clin Psychol); abstract read. Full text required before AMSTAR-2/ROBIS scoring.",
+      "amstar2_main": {
+        "critical_flaws": null,
+        "flawed_domains": [],
+        "rating": "Pending Full Text"
+      },
+      "amstar2_strict": {
+        "critical_flaws": null,
+        "flawed_domains": [],
+        "rating": "Pending Full Text"
+      },
+      "robis_domain_summary": "Pending Full Text"
+    },
+    {
+      "bib_key": "Jonsson2014Harms",
+      "short_cite": "Jonsson et al. (2014)",
+      "year": "2014",
+      "reasons": "R6",
+      "doi": "10.1016/j.cct.2014.02.005",
+      "pmcid_or_oa": "",
+      "access_level": "ABSTRACT_ONLY_PAYWALLED",
+      "review_type": "Primary_SR",
+      "dual_screen_rob": "UA",
+      "i2_protocol": "UA",
+      "i4_search": "UA",
+      "i7_excluded_list": "UA",
+      "i9_rob_tool": "UA",
+      "i11_stat_methods": "UA",
+      "i13_rob_interp": "UA",
+      "i15_pub_bias": "UA",
+      "robis_d1": "UA",
+      "robis_d2": "UA",
+      "robis_d3": "UA",
+      "robis_d4": "UA",
+      "robis_phase3": "UA",
+      "evidence_note": "Paywalled (Contemp Clin Trials; DiVA metadata record without open PDF); abstract read. Full text required before AMSTAR-2/ROBIS scoring.",
+      "amstar2_main": {
+        "critical_flaws": null,
+        "flawed_domains": [],
+        "rating": "Pending Full Text"
+      },
+      "amstar2_strict": {
+        "critical_flaws": null,
+        "flawed_domains": [],
+        "rating": "Pending Full Text"
+      },
+      "robis_domain_summary": "Pending Full Text"
+    },
+    {
+      "bib_key": "fluckiger2018alliance",
+      "short_cite": "Fluckiger et al. (2018)",
+      "year": "2018",
+      "reasons": "R9",
+      "doi": "10.1037/pst0000172",
+      "pmcid_or_oa": "",
+      "access_level": "ABSTRACT_ONLY_PAYWALLED",
+      "review_type": "Primary_MA",
+      "dual_screen_rob": "UA",
+      "i2_protocol": "UA",
+      "i4_search": "UA",
+      "i7_excluded_list": "UA",
+      "i9_rob_tool": "UA",
+      "i11_stat_methods": "UA",
+      "i13_rob_interp": "UA",
+      "i15_pub_bias": "UA",
+      "robis_d1": "UA",
+      "robis_d2": "UA",
+      "robis_d3": "UA",
+      "robis_d4": "UA",
+      "robis_phase3": "UA",
+      "evidence_note": "Paywalled (Psychotherapy); abstract read. Full text required before AMSTAR-2/ROBIS scoring.",
+      "amstar2_main": {
+        "critical_flaws": null,
+        "flawed_domains": [],
+        "rating": "Pending Full Text"
+      },
+      "amstar2_strict": {
+        "critical_flaws": null,
+        "flawed_domains": [],
+        "rating": "Pending Full Text"
+      },
+      "robis_domain_summary": "Pending Full Text"
+    },
+    {
+      "bib_key": "sakiris2019up",
+      "short_cite": "Sakiris & Berle (2019)",
+      "year": "2019",
+      "reasons": "R10",
+      "doi": "10.1016/j.cpr.2019.101751",
+      "pmcid_or_oa": "",
+      "access_level": "ABSTRACT_ONLY_PAYWALLED",
+      "review_type": "Primary_MA",
+      "dual_screen_rob": "UA",
+      "i2_protocol": "UA",
+      "i4_search": "UA",
+      "i7_excluded_list": "UA",
+      "i9_rob_tool": "UA",
+      "i11_stat_methods": "UA",
+      "i13_rob_interp": "UA",
+      "i15_pub_bias": "UA",
+      "robis_d1": "UA",
+      "robis_d2": "UA",
+      "robis_d3": "UA",
+      "robis_d4": "UA",
+      "robis_phase3": "UA",
+      "evidence_note": "Paywalled (Clin Psychol Rev; UNSWorks HTTP 403); abstract read. Full text required before AMSTAR-2/ROBIS scoring.",
+      "amstar2_main": {
+        "critical_flaws": null,
+        "flawed_domains": [],
+        "rating": "Pending Full Text"
+      },
+      "amstar2_strict": {
+        "critical_flaws": null,
+        "flawed_domains": [],
+        "rating": "Pending Full Text"
+      },
+      "robis_domain_summary": "Pending Full Text"
+    },
+    {
+      "bib_key": "carlucci2021up",
+      "short_cite": "Carlucci et al. (2021)",
+      "year": "2021",
+      "reasons": "R10",
+      "doi": "10.1016/j.cpr.2021.101999",
+      "pmcid_or_oa": "",
+      "access_level": "ABSTRACT_ONLY_PAYWALLED",
+      "review_type": "Primary_MA",
+      "dual_screen_rob": "UA",
+      "i2_protocol": "UA",
+      "i4_search": "UA",
+      "i7_excluded_list": "UA",
+      "i9_rob_tool": "UA",
+      "i11_stat_methods": "UA",
+      "i13_rob_interp": "UA",
+      "i15_pub_bias": "UA",
+      "robis_d1": "UA",
+      "robis_d2": "UA",
+      "robis_d3": "UA",
+      "robis_d4": "UA",
+      "robis_phase3": "UA",
+      "evidence_note": "Paywalled (Clin Psychol Rev); abstract read. Full text required before AMSTAR-2/ROBIS scoring.",
+      "amstar2_main": {
+        "critical_flaws": null,
+        "flawed_domains": [],
+        "rating": "Pending Full Text"
+      },
+      "amstar2_strict": {
+        "critical_flaws": null,
+        "flawed_domains": [],
+        "rating": "Pending Full Text"
+      },
+      "robis_domain_summary": "Pending Full Text"
+    }
+  ]
+}
