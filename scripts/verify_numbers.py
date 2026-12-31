@@ -2,7 +2,7 @@
 """Deterministic repository-wide number, citation, overfull, privacy, and BibTeX verifier.
 
 Cross-checks exact empirical figures dynamically against:
-  - experiments/{07,08,09,10,11}/results/*.json and experiment 12 coverage.json
+  - experiments/{07,08,09,10,11}/results/*.json and experiments 12, 15 and 16
   - latex/main.tex, latex/sections/*.tex, latex/tables/tab_amstar2_robis.tex, latex/main.log
   - deep-research/references.bib
   - README.md, review/venue.md, review/HONEST_VENUE_READINESS_ASSESSMENT_12-{28,29}-2026.md
@@ -32,8 +32,8 @@ def check_tex_and_bib(read_rel: Callable[[str], str], e11: dict, errors: list[st
     checks = 0
     main_tex = read_rel("latex/main.tex")
     checks += 1
-    if "Draft 4.6 for feedback. Not submitted." not in main_tex:
-        errors.append("[main_footer] Missing Draft 4.6 footer in latex/main.tex")
+    if "Draft 4.7 for feedback. Not submitted." not in main_tex:
+        errors.append("[main_footer] Missing Draft 4.7 footer in latex/main.tex")
     kw_m = re.search(r"\\begin\{keyword\}(.*?)\\end\{keyword\}", main_tex, re.S)
     checks += 1
     if not kw_m:
@@ -184,7 +184,7 @@ def check_docs_and_privacy(
         f"`{e11['option_a_single_paper_cpr_50page_trim']['retained_primary_anchor_keys_count']}` retained",
         "venue_anchors_sync",
     )
-    require_in("review/claim_evidence_map.md", "# Claim-by-claim evidence map (Draft 4.6)", "claim_map_header")
+    require_in("review/claim_evidence_map.md", "# Claim-by-claim evidence map (Draft 4.7)", "claim_map_header")
 
     # AGENTS.md Hard Rule 4: ensure unconfirmed prospective collaborator names do not appear in review docs
     # (checked via SHA-256 bigram hashes so literal names never appear in this script either)
@@ -242,6 +242,37 @@ def verify_all(override_texts: dict[str, str] | None = None) -> dict[str, int]:
     for path in ("latex/sections/11-moderators.tex", "latex/cpr/review.tex"):
         require_in(path, "44 older adults", "pilot_size")
         require_in(path, "predicted neither", "pilot_outcomes")
+    paired = 'experiments/15_duplicate_source_appraisal_start_31Dec2026'
+    source = 'experiments/16_adhd_source_discrepancy_start_31Dec2026'
+    repeat = load_json(f"{paired}/summary.json")
+    n, pairs = repeat['matches'], repeat['comparisons']
+    original = len(repeat['overall']['original'])
+    survived = len(repeat['overall']['survived'])
+    for path in ['README.md', f'{paired}/results.md', 'review/claim_evidence_map.md']:
+        require_in(path, f'{n}/{pairs}', 'matched_fields')
+    for path in ['latex/sections/paired-appraisal.tex', 'latex/brief.tex',
+                 'review/mega_tech_report/results/15_duplicate_source_appraisal.tex']:
+        require_in(path, f'{n} of {pairs}', 'paired_typeset')
+    require_in('README.md', f'{survived}/{original} original reviews', 'surviving_reviews')
+    require_in('README.md', f"covering {len(repeat['coverage']['joint'])}/{reasons} explanations",
+               'surviving_reasons')
+    require_in('README.md', f"Accepting either reader covers {len(repeat['coverage']['either'])}/10",
+               'either_reader')
+    for path in ['latex/sections/02-method.tex', 'latex/cpr/review.tex']:
+        require_in(path, r'\input{sections/paired-appraisal}', 'repeat_included')
+    require_in('latex/sections/paired-appraisal.tex',
+               f"{repeat['agreement']['overall']['matches']} of {len(repeat['overall']['paired'])} overall",
+               'overall_agreement')
+    require_in('latex/sections/10-adhd-cbt.tex', r'$0.42$, 95\% CI $[0.01,0.83]$', 'adhd_figure')
+    require_in('latex/sections/10-adhd-cbt.tex', r'$0.98$ with an interval of $[0.001,0.83]$', 'adhd_text')
+    require_in('latex/cpr/review.tex', r'0.42 (95\% CI 0.01 to 0.83)', 'adhd_short')
+    require_in(f'{source}/results.md', '0.98 | 0.001 to 0.83', 'adhd_conflict')
+    rows = re.findall(r'^\| (\d+) \| \[([^]]+)\]\(experiments/([^/]+)/\)', read_rel('README.md'), re.M)
+    checks += 1
+    if (len(rows) != 16 or len({name for _, name, _ in rows}) != 16 or
+            any(int(rank) != i or name != folder or not (REPO/'experiments'/name).is_dir()
+                for i, (rank, name, folder) in enumerate(rows, 1))):
+        errors.append('README ranks, names or paths')
     checks += check_docs_and_privacy(read_rel, require_in, e09, e10, e11, errors)
 
     if errors:
@@ -251,6 +282,9 @@ def verify_all(override_texts: dict[str, str] | None = None) -> dict[str, int]:
 
 def run_negative_mutation_self_test() -> int:
     mutations = [
+        ("latex/sections/paired-appraisal.tex", "493 of 555", "494 of 555"),
+        ("latex/sections/10-adhd-cbt.tex", "$[0.001,0.83]$", "$[0.01,0.83]$"),
+        ("README.md", "3/6 original reviews", "4/6 original reviews"),
         ("latex/sections/02-method.tex", "Thirty-five of the 48 reviews (72.9\\%)", "Thirty-six of the 48 reviews (75.0\\%)"),
         ("latex/sections/07-evidence.tex", "$p_{\\text{Holm}}=.0044$", "$p_{\\text{Holm}}=.0440$"),
         ("latex/sections/11-moderators.tex", "$705/781$ passing", "$758/781$ passing"),
@@ -261,7 +295,7 @@ def run_negative_mutation_self_test() -> int:
         ("latex/sections/07-evidence.tex", "[-0.61,1.79]", "[0.61,1.79]"),
         ("latex/cpr/review.tex", "predicted neither", "predicted both"),
         ("README.md", "Best case 9/10", "Best case 10/10"),
-        ("latex/main.tex", "Draft 4.6", "Draft 4.4"),
+        ("latex/main.tex", "Draft 4.7", "Draft 4.4"),
     ]
     caught = 0
     for rel, orig, bad in mutations:

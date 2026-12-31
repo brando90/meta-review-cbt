@@ -2,7 +2,9 @@
 
 **Doc link:** <https://github.com/brando90/meta-review-cbt/blob/main/review/CHANGELOG.md>
 
-**TLDR:** As of 12-30-2026, Draft 4.6 includes a [35-page review copy](../latex/cpr.pdf) and an [83-page full paper](../latex/main.pdf).
+**TLDR:** As of 12-31-2026, Draft 4.7 adds a repeat documentation assessment and an [eight-page clinical brief](../latex/brief.pdf).
+
+- **12-31-2026, Draft 4.7.** Added [paired extractions](../experiments/15_duplicate_source_appraisal_start_31Dec2026/results.md) and the [ADHD source check](../experiments/16_adhd_source_discrepancy_start_31Dec2026/results.md). Three of six previously qualifying reviews retained credit. Updated both papers, clarified the response denominator and distinguished the problem-solving estimate in the original figure from the conflicting Results text. No new clinical outcomes were measured.
 
 - **12-30-2026, Draft 4.6.** Fixed the sensitivity criteria after seeing the original ratings and before reanalyzing them. Added a coverage analysis, retrieval receipts for all 13 missing articles and an exclusion-list check. Coverage fell to 5/10 explanations under joint documentation criteria. The restricted anxiety estimate now matches the stored three-study output, and the depression interval uses direct rounding. The 120-trial comparison is indirect and inconclusive. Restored small-study sensitivity results to the short paper and distinguished distress relief from skill quality in the older-adult pilot. Verified two cited exclusion lists. No new trial analyses were run.
 

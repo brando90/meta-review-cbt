@@ -1,0 +1,347 @@
+% Anonymous clinical brief. Six thematic pages and two pages of references.
+% The full review is main.tex. The double-spaced journal draft is cpr.tex.
+\documentclass[11pt,letterpaper]{article}
+\usepackage[T1]{fontenc}
+\usepackage[letterpaper,left=1.05in,right=1.05in,top=1.03in,bottom=.99in,
+  headheight=15pt,headsep=15pt,footskip=29pt]{geometry}
+\usepackage{newtxtext,newtxmath}
+\usepackage[scaled=.96]{sourcesanspro}
+\usepackage{microtype,booktabs,tabularx,fancyhdr,titlesec,tikz}
+\usepackage[numbers,sort&compress]{natbib}
+\usepackage[hidelinks]{hyperref}
+\hypersetup{pdfauthor={},pdftitle={Why does cognitive behavioral therapy fail?},
+  pdfsubject={A critical review of ten explanations}}
+\definecolor{ink}{HTML}{152F40}
+\definecolor{teal}{HTML}{006A66}
+\definecolor{slate}{HTML}{455F6B}
+\definecolor{rulegray}{HTML}{AEC3C5}
+\definecolor{wash}{HTML}{EFF5F5}
+\pagestyle{fancy}
+\fancyhf{}
+\renewcommand{\sectionmark}[1]{}
+\fancyhead[L]{\sffamily\small\bfseries\color{teal}CRITICAL REVIEW}
+\fancyhead[R]{\sffamily\small\color{slate}\nouppercase{\leftmark}}
+\fancyfoot[L]{\sffamily\small\color{slate}Cognitive behavioral therapy\enspace /\enspace Clinical brief}
+\fancyfoot[R]{\sffamily\small\bfseries\color{teal}\thepage}
+\renewcommand{\headrule}{\color{rulegray}\hrule width\headwidth height .5pt}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{5.5pt}
+\setcounter{secnumdepth}{0}
+\titleformat{\section}{\sffamily\bfseries\fontsize{20}{22}\selectfont\color{ink}}{}{0pt}{}
+\titleformat{\subsection}{\sffamily\bfseries\fontsize{13.5}{15}\selectfont\color{teal}}{}{0pt}{}
+\titlespacing*{\section}{0pt}{0pt}{6pt}
+\titlespacing*{\subsection}{0pt}{6pt}{2pt}
+\newcommand{\leaf}[2]{\clearpage\markboth{#1}{}\section{#2}}
+\newcommand{\labeltext}[1]{{\color{teal}\sffamily\bfseries #1}}
+\newcommand{\titled}[2]{\par\smallskip{\sffamily\bfseries\color{ink}\labeltext{#1}\enspace #2\par}\smallskip}
+\newcommand{\tabnote}[1]{\par{\small\color{slate}#1\par}}
+\newcommand{\inset}[1]{\par\begingroup\setlength{\fboxsep}{9pt}%
+  \colorbox{wash}{\begin{minipage}{\dimexpr\linewidth-2\fboxsep\relax}#1\end{minipage}}\par\endgroup}
+\raggedbottom
+\begin{document}
+\markboth{Ten proposed explanations}{}
+{\sffamily\bfseries\fontsize{26}{28}\selectfont\color{ink}Why does cognitive behavioral therapy fail?\par}
+{\sffamily\fontsize{15}{17}\selectfont\color{teal}Ten explanations and a test case in adult attention-deficit/hyperactivity disorder\par}
+\medskip
+
+% Problem. Outcomes differ even within a course of treatment.
+% Assumption. An average effect answers only one clinical question.
+% Approach. Separate treatment, evidence, and access.
+% Evidence. Experiments 10B and 12, with complete denominators on pp. 2, 4 and 5.
+% Implications. Test the skill directly.
+\inset{\labeltext{Abstract}\quad
+A person may never enter treatment, stop early, finish without improving or improve and later relapse.
+We review ten explanations for these outcomes in cognitive behavioral therapy (CBT).
+We compare selected syntheses and component trials with secondary analyses of open datasets.
+Across 66 depression trials at low risk of bias with controls other than waiting lists, the standardized mean benefit was 0.59 (95\% confidence interval 0.41 to 0.76).
+A separate analysis of 271 trials across seven disorders gave a pooled response rate of 40.0\% (36.9\% to 43.2\%).
+A benefit relative to a control can coexist with limited response among those receiving treatment.
+Our case study asks whether executive difficulties impair the use of a particular skill.
+Evidence of benefit in adults with attention-deficit/hyperactivity disorder (ADHD) leaves that possibility open.
+We propose measuring skill use under stress alongside symptoms and daily functioning.}
+
+\subsection{What did the patient struggle to do?}
+Consider two people who want to take the train to work.
+One can question a prediction of danger in the consulting room but cannot recall the exercise on a crowded platform.
+The other remembers every step and still avoids the train.
+A discharge symptom score could look the same in both cases.
+The first person had difficulty retrieving a skill.
+For the second, we would want to know whether the exercise changed the expectation of danger or the willingness to travel.
+
+Trials support an average benefit of CBT for depression and anxiety \citep{cuijpers2023cbtdepression,carpenter2018cbt}.
+That comparison alone cannot locate the difficulty in either example.
+We distinguish what patients learned, what they did outside treatment and whether they attained a valued goal.
+We also examine how delivery of care and the choice of outcome can change the apparent success of treatment.
+
+% Provenance: latex/sections/03-taxonomy.tex and latex/cpr/review.tex at a68d4d9.
+\titled{Table 1}{What the evidence supports for each proposed explanation}
+{\small\renewcommand{\arraystretch}{1.20}
+\begin{tabularx}{\linewidth}{@{}lXl@{}}
+\toprule
+\textbf{Topic} & \textbf{Claim under review} & \textbf{Judgment}\\
+\midrule
+Executive demands & Executive difficulty limits use of a learned skill. & Contested\\
+Cognitive component & Restructuring adds little to behavioral practice. & Contested\\
+Effect estimates & Comparisons with waiting lists yield larger estimates. & Supported\\
+Response and dropout & Many people leave early or miss a response threshold. & Supported\\
+Relapse & Relapse can limit the durability of improvement. & Partly supported\\
+Harms & Trials can miss adverse outcomes. & Supported\\
+Patient factors & Clinical characteristics can shape prognosis. & Partly supported\\
+Context & Barriers to access limit the reach of treatment. & Supported\\
+Delivery & Changes in delivery can improve outcomes. & Partly supported\\
+Mechanism & Cognitive change drives later improvement. & Contested\\
+\bottomrule
+\end{tabularx}\par}
+\tabnote{We use \emph{supported} for consistent direct evidence, \emph{partly supported} for evidence confined to narrower settings, and \emph{contested} when credible findings point in different directions.
+These judgments address the stated claims. Most limitations also apply to other psychotherapies.}
+
+\leaf{Methods and limitations}{How much evidence could we verify?}
+We conducted a critical review with a targeted search.
+In October 2026 we searched PubMed, Europe PMC, Crossref, journal sites and reference lists.
+In November we followed competing accounts of learning, engagement and allegiance.
+December searches included screening titles and abstracts of 93 additional PubMed records on autism and adult ADHD.
+We prioritized quantitative syntheses, direct comparisons and findings that challenged each explanation.
+This selection may have missed other contradictory findings.
+We did not prospectively register the review or independently duplicate the initial screening.
+
+\subsection{How we checked the reviews}
+% Provenance: experiments/09*/data/expanded_r1_r10_amstar2_robis.csv and 12*/coverage.json.
+We selected 48 reviews covering the ten explanations.
+At the time of the initial audit we had full text for 35, including two overviews of reviews.
+One coding pass assisted by artificial intelligence assessed seven critical items from A Measurement Tool to Assess Systematic Reviews (AMSTAR~2) and four domains of Risk of Bias in Systematic Reviews (ROBIS) \citep{shea2017amstar2,whiting2016robis}.
+The initial overall ROBIS judgment matched the most concerning domain in all 35 cases.
+A final judgment also requires considering how the review addressed limitations, whether the evidence addressed the question and which findings the authors emphasized.
+
+Before reanalyzing the initial ratings we specified two criteria.
+We looked for documentation of the protocol, search, excluded studies, bias appraisal, synthesis methods, interpretation of bias and assessment of publication bias.
+We allowed partial credit, references to exclusion lists in supplements and exemptions for inapplicable quantitative items.
+We also required low concern across the four ROBIS domains and the preliminary overall judgment.
+
+\titled{Table 2}{Coverage in the initial audit, excluding the two overviews}
+{\small\renewcommand{\arraystretch}{1.24}
+\begin{tabularx}{\linewidth}{@{}Xrr@{}}
+\toprule
+\textbf{Criteria} & \textbf{Primary syntheses} & \textbf{Explanations covered}\\
+\midrule
+Full text available & 33 & 10 of 10\\
+Both criteria with partial and supplement credit & 6 & 5 of 10\\
+Both criteria with explicit documentation only & 3 & 3 of 10\\
+\bottomrule
+\end{tabularx}\par}
+\tabnote{Each synthesis could cover more than one explanation.
+We held the initial ratings fixed for both analyses.
+The counts describe a selected register and have no sampling interval.}
+
+For all seven primary syntheses of treatment effect estimates, our initial records showed only aggregate counts of excluded studies.
+The absence of an itemized list in our records limits scrutiny of selection decisions.
+It leaves the magnitude and direction of any resulting bias uncertain.
+
+% Provenance: experiments/15*/summary.json and experiments/16*/results.md
+\subsection{Which judgments survived a second assessment?}
+We verified individual exclusions in two supplements \citep{ostinelli2025adultnma,pompoli2018dismantling}.
+After retrieving four more articles, we asked two separate sessions of the same language model family to inspect all 39 texts without seeing prior ratings.
+Nine files remained unresolved.
+Excluding two overviews left 37 primary syntheses.
+The readings agreed on 493 of 555 judgments under a shortened rubric.
+Three of the six original reviews retained joint credit, covering executive demands, response and context.
+Concerns about interpretation and study selection left cognitive components and patient factors without a qualifying review on both readings.
+These checks leave the clinical estimates unchanged.
+Shared errors remain possible, and independent human review is pending.
+
+\leaf{Executive demands}{Can someone learn a skill and still struggle to use it?}
+Cognitive restructuring asks a person to identify a prediction, hold it in mind, recall contrary evidence and formulate an alternative.
+Acute stress can impair working memory and flexibility \citep{shields2016stress}.
+Yet experimental results depend on the task.
+One study found poorer regulation of conditioned fear after stress.
+Another found that reappraisal remained effective under moderate stress \citep{raio2013stress,sandner2021withstands}.
+The demands of everyday use may depend on how often a person practiced, what cues are available and how quickly a response is needed.
+Exposure can also require planning and recall.
+
+\subsection{Adult ADHD as a test case}
+% Provenance: deep-research/sources/adhd.md and deep-research/sources/ef.md.
+Executive difficulties vary within ADHD \citep{willcutt2005ef}.
+In a randomized trial of 86 adults receiving medication, 53\% of those assigned to CBT and 23\% of those assigned to relaxation with educational support met a clinician's global response criterion (odds ratio 3.80, 95\% confidence interval [CI] $[1.50,9.59]$) \citep{safren2010cbt}.
+Organizational strategies were associated with better response in a component network analysis \citep{matsumoto2024components}.
+An intervention may compensate for difficulties with planning.
+Because components often occur together, the network comparison cannot isolate the added value of restructuring for adults with both ADHD and anxiety.
+
+A pilot study of 44 older adults illustrates why the outcome matters \citep{johnco2014flex}.
+Baseline flexibility predicted therapists' ratings of restructuring skill and the relief participants reported during restructuring.
+The investigators detected no association with measured restructuring quality after treatment or with overall CBT outcome.
+A systematic review of late-life anxiety found little replication of executive predictors \citep{kyriacou2023predictors}.
+Our search found no adequately powered randomized trial testing whether executive function or ADHD changed the relative benefit of CBT for anxiety in working-age adults.
+
+\subsection{How large an association remains plausible?}
+% Provenance: experiments/07*/results and 10*/results/public_sensitivity_summary.json (arm 10A).
+We reanalyzed 1,252 distinct records from 1,401 source records in two open cohorts.
+One study measured planning with a decision task before guided internet CBT or medication \citep{donegan2025planning}.
+We examined whether planning predicted anxious depression at four weeks within CBT ($n=611$) and tested whether the slope differed by treatment ($n=694$, including those 611).
+In the other cohort, adults with ADHD received medication and psychoeducation with or without CBT \citep{wettstein2026qol}.
+Two analyses of the same 558 adults tested whether treatment group modified the association between baseline productivity and post-treatment quality of life or psychological health.
+The productivity scale captures self-reported difficulties and partly overlaps with the quality-of-life outcome.
+
+We adjusted for baseline outcome and covariates.
+After the initial regressions we set two margins for the adjusted associations, expressed as partial correlations.
+The equivalence tests ask whether we can exclude associations as large as each margin in either direction.
+We used two one-sided tests and Holm adjustment across four models per margin \citep{lakens2017tost}.
+All four met the $\pm0.20$ margin.
+Only the planning interaction met $\pm0.10$ ($r=0.014$, 90\% CI $[-0.049,0.077]$, adjusted $p=.048$).
+Neither margin has clinical calibration.
+
+A small partial correlation can coexist with a consequential difference in benefit.
+The three interaction intervals still allowed slope differences of about 0.17 to 0.22 outcome standard deviations per standard deviation of the baseline measure.
+Treatment selection may have confounded these associations, and neither study measured the use of restructuring during anxiety.
+
+\leaf{Treatment components and comparisons}{How much does the comparison change the answer?}
+\subsection{What does restructuring add?}
+% Provenance: deep-research/sources/evolutionary-learning.md and mechanisms.md.
+In depression, behavioral activation met a prespecified noninferiority margin of 1.9 points against CBT at 12 months (difference 0.1 points, 95\% CI $[-1.3,1.5]$) \citep{richards2016cobra}.
+Both content and providers differed between groups.
+Across 16 depression studies with 22 comparisons, full treatments had a small advantage over versions with a component removed (Hedges' $g=0.21$, 95\% CI $[0.03,0.39]$) \citep{cuijpers2017components}.
+The removed component varied across studies, and only one study had low risk of bias.
+In a trauma trial, adding restructuring to exposure improved longer-term outcomes \citep{bryant2008cr}.
+Both the component and the condition matter.
+
+\subsection{What do randomized trials show?}
+% Provenance: experiments/10*/results/public_sensitivity_summary.json (arm 10B).
+We reanalyzed six open Metapsy databases \citep{cuijpers2022mard}.
+We combined outcomes within each study assuming a correlation of 0.50, so each study contributed once per analysis.
+We used random effects, restricted maximum likelihood and Hartung--Knapp--Sidik--Jonkman intervals.
+Positive standardized differences ($g$) favor CBT.
+Low risk of bias required four safeguards in depression trials and a low overall judgment across five domains in anxiety trials.
+
+\titled{Figure 1}{Average benefit under two ways of accounting for study limitations}
+\begin{center}
+\begin{tikzpicture}[x=131pt,y=18pt,font=\sffamily\small]
+  \draw[rulegray] (-.5,0) -- (1.1,0);
+  \draw[slate,densely dashed] (0,0) -- (0,5.7);
+  \foreach \x in {-0.5,0,0.5,1} {
+    \draw[slate] (\x,0) -- (\x,-.12) node[below] {$\x$};
+  }
+  \node[anchor=west,font=\sffamily\small\bfseries,text=ink] at (-1.55,5.7) {Low risk of bias, excluding waiting lists};
+  \node[anchor=west,font=\sffamily\small\bfseries,text=ink] at (-1.55,2.7) {Extrapolation to zero standard error};
+  \node[anchor=east,font=\sffamily\small\bfseries,text=ink] at (1.89,5.7) {$g$ [95\% CI]};
+  \foreach \y/\lab/\v/\lo/\hi/\txt in {
+    4.7/Depression (66)/.59/.41/.76/{0.59\;[0.41,0.76]},
+    3.7/Anxiety (3)/.29/-.46/1.03/{0.29\;[-0.46,1.03]},
+    1.7/Depression (259)/.18/.03/.33/{0.18\;[0.03,0.33]},
+    .7/Anxiety (135)/.17/-.003/.35/{0.17\;[-0.003,0.35]}}{
+    \node[anchor=west] at (-1.55,\y) {\lab};
+    \draw[teal,line width=1.35pt] (\lo,\y) -- (\hi,\y);
+    \fill[ink] (\v,\y) circle[radius=2.75pt];
+    \node[anchor=east] at (1.89,\y) {$\txt$};
+  }
+\end{tikzpicture}
+\end{center}
+\tabnote{Parentheses give trial counts.
+The upper rows restrict the sample.
+The lower rows extrapolate from all trials by regressing effect estimates on their standard errors with inverse-variance weights.
+Each dot marks an estimate, and each line gives its 95\% CI.
+The analyses share studies.}
+
+The 66 depression trials showed moderate benefit on average, with a 95\% prediction interval of $[-0.61,1.79]$ for another trial.
+The three anxiety trials left substantial uncertainty.
+Less precise studies tended to report larger benefits.
+Extrapolation can underestimate benefit if patient populations or interventions vary with study size.
+
+We prespecified four comparisons and adjusted their $p$ values together using Holm's method.
+Estimates were larger against waiting lists in anxiety (135 trials, difference in $g=0.36$, 95\% CI $[0.14,0.58]$, $p=.0044$) and depression (259 trials, $0.35$ $[0.17,0.53]$, $p=.00064$).
+Estimates were smaller in low-risk trials across conditions ($-0.21$ $[-0.36,-0.06]$, 394 trials, $p=.0104$).
+The indirect comparison of CBT with activation across low-risk depression trials was inconclusive ($0.08$ $[-0.22,0.37]$, 120 trials, $p=.604$).
+Intervals are pointwise.
+Investigators did not randomize comparison conditions across studies. Differences in case mix could contribute to these patterns.
+
+\leaf{Outcomes over time}{Who starts, improves and stays well?}
+A course of care involves several distinct risks.
+People can leave before the first appointment, discontinue an intervention they have begun, or complete treatment without meeting a study threshold.
+Recurrence becomes possible only after initial improvement.
+We would need observations of the same people through each stage to estimate the probability of following any one of these paths.
+
+\subsection{Starting and completing treatment}
+% Provenance: deep-research/sources/nonresponse.md and patients.md.
+A synthesis of 115 CBT studies estimated dropout at 15.9\% before treatment and 26.2\% during treatment \citep{Fernandez2015Dropout}.
+These rates have different populations at risk and cannot be added.
+Across psychotherapies, termination rates depend on how investigators define an early departure \citep{Swift2012Premature}.
+A patient may leave because of rapid improvement, lack of improvement, scheduling difficulties or distress.
+Following people who leave and asking why they stopped would distinguish these possibilities.
+
+\subsection{Reaching a response threshold}
+% Provenance: experiments/10*/results/public_sensitivity_summary.json (response_rates_8disorders).
+In the Metapsy response analysis, 4,819 of 12,271 CBT participants in 271 trials across seven disorders met study criteria for response, compared with 1,614 of 9,846 controls.
+We combined 275 study-by-disorder records at the study level.
+The random-effects pooled response rate was 40.0\% (95\% CI $[36.9\%,43.2\%]$) with CBT and 14.5\% in controls.
+Restricting the analysis to 52 low-risk trials gave 40.3\% $[34.0\%,47.1\%]$ with CBT and 17.8\% in controls.
+Weighting explains why the pooled estimate differs from the raw fraction.
+Subtracting two separately pooled rates can give a different answer from pooling the randomized contrasts within trials.
+Neither arm's rate alone establishes how many people improved because of CBT.
+Some people would have improved under another condition, and some just below a response threshold may have regained a valued activity.
+
+\subsection{Maintaining gains}
+% Provenance: deep-research/sources/nonresponse.md.
+Among people who improved after acute cognitive therapy for depression, a synthesis estimated relapse or recurrence in 29\% within one year and 54\% within two \citep{Vittengl2007Relapse}.
+Preventive interventions can reduce recurrence \citep{Biesheuvel2015Recurrence}.
+The evidence for an enduring advantage of CBT is stronger when the medication group stops treatment than when it continues \citep{Cuijpers2013Enduring}.
+For anxiety, only six of 69 trials in one synthesis reported relapse \citep{VanDis2020LongTerm}.
+The mean symptom score could be unchanged as some recover and others relapse.
+
+\subsection{Detecting adverse outcomes}
+Among 132 psychological intervention trials published in 2010, 28 described monitoring harms \citep{Jonsson2014Harms}.
+That historical sample leaves present reporting practice uncertain.
+In 18 studies of guided internet self-help for depression, symptom deterioration occurred less often with treatment than in controls (risk ratio 0.47, 95\% CI $[0.29,0.75]$) \citep{Ebert2016Deterioration}.
+This is reassuring for the measured outcome.
+Identifying other adverse events requires monitoring both groups, following participants after withdrawal and distinguishing new problems from the course of the condition.
+
+\leaf{Clinical implications}{Which part of care could change the outcome?}
+\subsection{Patient characteristics and access}
+% Provenance: deep-research/sources/nonresponse.md and patients.md.
+A characteristic can predict a poor outcome across treatments while offering little help in choosing between them.
+For example, comorbid personality disorder predicted worse depression outcomes across treatment types \citep{newtonhowes2014personality}.
+An analysis of 1,700 outpatients from 16 trials found little evidence that baseline depression severity changed relative benefit from CBT and medication \citep{Weitz2015Severity}.
+In autism, conclusions can vary with the informant and the outcome \citep{weston2016autism}.
+Evidence about average benefit rarely warrants excluding individuals on the basis of a diagnosis.
+
+Language, time, privacy and transport can determine who has an opportunity to participate.
+In psychological services in England, longer waits and missed appointments predicted worse outcomes \citep{Clark2018IAPT}.
+Adapted psychotherapies can benefit adults with depression \citep{anik2021culturaldepression}.
+When adaptations change the language, examples and delivery together, their individual contributions remain uncertain.
+Services could report how many people they reach at each stage from referral to follow-up, including those never offered treatment.
+
+\subsection{Therapists and delivery}
+% Provenance: deep-research/sources/delivery.md and clinical-engagement.md.
+Across 20 studies, therapists accounted for about 5\% of variation in outcomes on average \citep{johns2019therapist}.
+Case mix could contribute to this variation.
+A cluster-randomized trial involving 2,233 patients directly tested a change in care.
+Among patients falling behind their expected progress, those whose therapists received structured feedback reported less severe symptoms after treatment \citep{Delgadillo2018Feedback}.
+This result concerns a particular change in practice and a defined group of patients.
+
+\subsection{What changes first?}
+Boarding the train could change a patient's belief about danger.
+A change in that belief could also enable the first trip.
+Both sequences predict an association between confidence and travel at discharge.
+A causal explanation requires evidence about timing and competing processes \citep{kazdin2007mediators}.
+In trials of the Unified Protocol, a treatment for several emotional disorders, clinical benefits across diagnoses coexisted with limited evidence that each module selectively changed its proposed process \citep{barlow2017up,southward2023upmodules}.
+
+\inset{\labeltext{A test of the executive-demand account}\quad
+We propose randomly assigning adults with anxiety to exposure with or without added restructuring.
+We would match contact, expectancy and practice time and measure executive function and ADHD separately at baseline.
+Assessors unaware of executive scores would rate skill use during rehearsal and daily stress.
+Among those learning both skills, we predict that lower executive capacity will be more strongly associated with difficulty using restructuring than with difficulty using exposure.
+The randomized comparison would test whether executive capacity modifies the benefit of adding restructuring for daily functioning.
+A precise estimate excluding a meaningful interaction would weaken that clinical claim.}
+
+The practical question for the travelers is whether they can return to work by train and sustain that change.
+A study measuring only symptom relief in the consulting room could miss that outcome.
+
+\tabnote{\textbf{Disclosures.} The review draws on published studies and secondary analyses of open data.
+Generative artificial intelligence assisted retrieval, coding, drafting and checks.
+Human verification remains pending.
+No funding or competing interests were reported.}
+
+\clearpage
+\markboth{References}{}
+\renewcommand{\bibsection}{\section*{References}}
+\renewcommand{\bibfont}{\fontsize{9.5}{11}\selectfont\interlinepenalty=10000}
+\setlength{\bibsep}{4.5pt}
+\bibliographystyle{vancouver}
+\bibliography{../deep-research/references}
+\end{document}

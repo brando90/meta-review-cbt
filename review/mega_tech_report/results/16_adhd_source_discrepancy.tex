@@ -1,0 +1,52 @@
+%% title: What did the ADHD component study report? (12-31-2026)
+%% result-date: 12-31-2026
+%% result-time: 01:35
+%% experiment: 16_adhd_source_discrepancy_start_31Dec2026
+%% headline: Figure 3 agrees with the abstract. The Results paragraph reports an estimate outside its own interval.
+
+\subsection*{Why we checked}
+During the duplicate reading, we found inconsistent values for the association of problem solving with inattention.
+The \href{https://doi.org/10.1136/bmjment-2024-301303}{review by Matsumoto and colleagues} also referred to a list of excluded studies in supplementary material.
+We specified the two follow-up checks after finding the conflict and before downloading the attachments.
+
+\subsection*{Which estimate?}
+We inspected the problem-solving row in the inattention column of
+\href{https://pmc-oa-opendata.s3.amazonaws.com/PMC11683884.1/bmjment-27-1-g003.jpg}{Figure 3}.
+That outcome network included 32 trials.
+The reported incremental standardized mean difference reflects the estimated contribution of a component under an additive model.
+The estimates below come from the same review.
+The brackets give reported 95\% confidence intervals.
+
+\begin{center}
+\begin{tabular}{@{}ll@{}}
+\toprule
+Location & Estimate and interval \\ \midrule
+Abstract & 0.42 [0.01, 0.83] \\
+Results text & 0.98 [0.001, 0.83] \\
+Figure 3, primary model & 0.42 [0.01, 0.83] \\
+Appendix 23, excluding high-risk studies & 0.43 [0.30, 0.83] \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+We retained the figure estimate and reported the conflict.
+The sensitivity analysis answers a different question.
+We did not locate a formal correction in the article XML or Crossref record.
+This mixed-age comparison cannot isolate the causal effect of adding cognitive restructuring for adults.
+
+\subsection*{Where are the exclusions?}
+Appendix 5 of the \href{https://pmc-oa-opendata.s3.amazonaws.com/PMC11683884.1/bmjment-27-1-s001.pdf}{supplement} identifies excluded reports and gives reasons.
+The first, middle and last pages of the list (pp.~19, 27 and 35) give examples involving a missing therapy component, an ineligible research question and a secondary analysis.
+Appendix 6 contains response data.
+Three examples confirm the presence of an itemized list without establishing that all decisions were appropriate.
+Neither masked reading had this file.
+The two original forms and experiment 15 results remain unchanged.
+
+\subsection*{Reproduction}
+Run \texttt{check\_source.py --download} in experiment 16.
+The script verifies the three source hashes, both text values, the identity of the figure and the exclusion examples.
+We read the image visually.
+No new inference or spending.
+\href{https://github.com/brando90/meta-review-cbt/commit/be0acdf0f0d1df7fe1a87ee13fdea54a84b44eee}{Plan}
+\quad\href{https://github.com/brando90/meta-review-cbt/blob/main/experiments/16_adhd_source_discrepancy_start_31Dec2026/results.md}{Results}
+\quad\href{https://docs.google.com/document/d/1hAh87FjF-ZFVRwlvQUYx4bcy2Qj8Sc4Zn0KptOFiS6c/edit}{Companion document}

@@ -1,11 +1,14 @@
-.PHONY: paper cpr screen test check-paper clean
+.PHONY: paper cpr brief screen test check-paper clean
 
-# Draft 4.6 feedback manuscript (latex/)
+# Draft 4.7 feedback manuscript (latex/)
 paper:
 	cd latex && latexmk -pdf -interaction=nonstopmode -halt-on-error main.tex
 
 cpr:
 	cd latex && latexmk -pdf -interaction=nonstopmode -halt-on-error cpr.tex
+
+brief:
+	cd latex && latexmk -pdf -interaction=nonstopmode -halt-on-error brief.tex
 
 # Evidence-screen companion (evidence-screen/)
 screen:
@@ -24,11 +27,14 @@ test:
 	python3 -m unittest experiments/12_review_coverage_and_cpr_build_start_30Dec2026/test_review.py
 	python3 experiments/13_exclusion_list_trace_start_30Dec2026/check_receipts.py
 	python3 experiments/14_supplement_credit_start_30Dec2026/check_files.py
+	python3 experiments/15_duplicate_source_appraisal_start_31Dec2026/test_appraise.py
+	python3 experiments/16_adhd_source_discrepancy_start_31Dec2026/check_source.py
 	python3 scripts/verify_numbers.py --self-test
 
-check-paper: paper cpr
+check-paper: paper cpr brief
 	python3 experiments/12_review_coverage_and_cpr_build_start_30Dec2026/check_build.py
+	python3 experiments/15_duplicate_source_appraisal_start_31Dec2026/check_papers.py
 
 clean:
-	cd latex && latexmk -C main.tex cpr.tex
+	cd latex && latexmk -C main.tex cpr.tex brief.tex
 	$(MAKE) -C evidence-screen clean

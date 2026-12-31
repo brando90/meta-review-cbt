@@ -4,6 +4,10 @@
 
 **TLDR:** Bibliographic identity checks and claim-content checks are separate. Through Draft 4.6 (`12-30-2026`), the bibliography holds `488` entries (`297` unique cited keys, `0` duplicate DOIs, `0` undefined citations/`\citegap`), combining the Draft 4.1 45-candidate receipt inventory with Draft 4.2 (`3`), Draft 4.3 (`13`), Draft 4.4 (`11` new + `1` consolidated `wettstein2026qol`), and Draft 4.5 (`3` new methodological entries) Crossref-verified additions alongside `35/48` (`72.9%`) full-text-inspected systematic reviews across `10/10` (`R1–R10`) failure domains in Experiment 09.
 
+## Draft 4.7, 12-31-2026
+
+We used the existing bibliography. The [39 numbered articles and nine unresolved files](../experiments/15_duplicate_source_appraisal_start_31Dec2026/sources.tsv) preserve the scope of the fixed 48-review register. Each full article has two model forms. Independent human verification is pending. [Matsumoto and colleagues](sources/adhd.md) report conflicting inattention estimates. The primary figure supports the abstract. The [verification script](../experiments/16_adhd_source_discrepancy_start_31Dec2026/check_source.py) checks both text values, the image identity and three examples from the supplement. Reading the figure requires visual inspection.
+
 ## Draft 4.6, 12-30-2026
 
 The bibliography is unchanged. The named draft cites 297 keys. The anonymous copy cites 112, including all 110 planned keys. We rechecked [Johnco et al.](https://pubmed.ncbi.nlm.nih.gov/24828838/) against Crossref and the published abstract. The pilot distinguishes distress relief and therapist ratings from measured skill quality after treatment and overall outcome. See the [source record](sources/ef.md).

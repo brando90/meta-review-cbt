@@ -1,0 +1,612 @@
+{
+  "registered": 48,
+  "usable": 39,
+  "overviews": [
+    "gosling2025umbrella",
+    "leichsenring2022umbrella"
+  ],
+  "overall": {
+    "original": [
+      "Ijaz2018TRD",
+      "matsumoto2024components",
+      "ostinelli2025adultnma",
+      "pompoli2018dismantling",
+      "vanginneken2021primary",
+      "williams2020chronicpain"
+    ],
+    "paired": [
+      "Biesheuvel2015Recurrence",
+      "Cuijpers2013Enduring",
+      "Ebert2016Deterioration",
+      "Ijaz2018TRD",
+      "Swift2012Premature",
+      "VanDis2020LongTerm",
+      "anik2021culturaldepression",
+      "carlbring2018icbt",
+      "carpenter2018cbt",
+      "ciharova2021restructuring",
+      "cuijpers2016update",
+      "cuijpers2019eysenck",
+      "cuijpers2023cbtdepression",
+      "cuijpers2025unified",
+      "driessen2015publicationbias",
+      "etzelmueller2020routine",
+      "fluckiger2018alliance",
+      "goldberg2018mbi",
+      "hoskins2026anxiety",
+      "johns2019therapist",
+      "karyotaki2017selfguided",
+      "kyriacou2023predictors",
+      "li2023chinese",
+      "matsumoto2024components",
+      "ostinelli2025adultnma",
+      "ougrin2011exposure",
+      "plessen2023multiverse",
+      "pompoli2018dismantling",
+      "robinson2020dose",
+      "sakiris2019up",
+      "stockton2019mediation",
+      "tapp2023id",
+      "truijens2019manual",
+      "vanginneken2021primary",
+      "wakefield2021iapt",
+      "weston2016autism",
+      "williams2020chronicpain"
+    ],
+    "missing": [
+      "Fernandez2015Dropout",
+      "Jonsson2014Harms",
+      "Rozental2017Deterioration",
+      "Vittengl2007Relapse",
+      "carlucci2021up",
+      "cuijpers2017components",
+      "knouse2017meta",
+      "springer2018remission",
+      "young2020cbt"
+    ],
+    "survived": [
+      "Ijaz2018TRD",
+      "ostinelli2025adultnma",
+      "vanginneken2021primary"
+    ],
+    "lost": false,
+    "reader_A": [
+      "Ijaz2018TRD",
+      "ostinelli2025adultnma",
+      "vanginneken2021primary"
+    ],
+    "reader_B": [
+      "Ijaz2018TRD",
+      "ostinelli2025adultnma",
+      "tapp2023id",
+      "vanginneken2021primary"
+    ],
+    "joint": [
+      "Ijaz2018TRD",
+      "ostinelli2025adultnma",
+      "vanginneken2021primary"
+    ],
+    "phase": [
+      "Ijaz2018TRD",
+      "ostinelli2025adultnma",
+      "vanginneken2021primary"
+    ],
+    "strict": [
+      "Ijaz2018TRD",
+      "vanginneken2021primary"
+    ],
+    "both": [
+      "Ijaz2018TRD",
+      "vanginneken2021primary"
+    ],
+    "either": [
+      "Ijaz2018TRD",
+      "ostinelli2025adultnma",
+      "tapp2023id",
+      "vanginneken2021primary"
+    ],
+    "new": []
+  },
+  "by_reason": {
+    "R1": {
+      "original": [
+        "matsumoto2024components",
+        "ostinelli2025adultnma"
+      ],
+      "paired": [
+        "hoskins2026anxiety",
+        "kyriacou2023predictors",
+        "matsumoto2024components",
+        "ostinelli2025adultnma"
+      ],
+      "missing": [
+        "knouse2017meta",
+        "young2020cbt"
+      ],
+      "survived": [
+        "ostinelli2025adultnma"
+      ],
+      "lost": false,
+      "reader_A": [
+        "ostinelli2025adultnma"
+      ],
+      "reader_B": [
+        "ostinelli2025adultnma"
+      ],
+      "joint": [
+        "ostinelli2025adultnma"
+      ],
+      "phase": [
+        "ostinelli2025adultnma"
+      ],
+      "strict": [],
+      "both": [],
+      "either": [
+        "ostinelli2025adultnma"
+      ],
+      "new": []
+    },
+    "R2": {
+      "original": [
+        "matsumoto2024components",
+        "pompoli2018dismantling"
+      ],
+      "paired": [
+        "ciharova2021restructuring",
+        "goldberg2018mbi",
+        "matsumoto2024components",
+        "ougrin2011exposure",
+        "pompoli2018dismantling"
+      ],
+      "missing": [
+        "cuijpers2017components"
+      ],
+      "survived": [],
+      "lost": true,
+      "reader_A": [],
+      "reader_B": [],
+      "joint": [],
+      "phase": [],
+      "strict": [],
+      "both": [],
+      "either": [],
+      "new": []
+    },
+    "R3": {
+      "original": [],
+      "paired": [
+        "carpenter2018cbt",
+        "cuijpers2016update",
+        "cuijpers2019eysenck",
+        "cuijpers2023cbtdepression",
+        "cuijpers2025unified",
+        "driessen2015publicationbias",
+        "plessen2023multiverse"
+      ],
+      "missing": [],
+      "survived": [],
+      "lost": false,
+      "reader_A": [],
+      "reader_B": [],
+      "joint": [],
+      "phase": [],
+      "strict": [],
+      "both": [],
+      "either": [],
+      "new": []
+    },
+    "R4": {
+      "original": [
+        "Ijaz2018TRD"
+      ],
+      "paired": [
+        "Cuijpers2013Enduring",
+        "Ijaz2018TRD",
+        "Swift2012Premature",
+        "karyotaki2017selfguided"
+      ],
+      "missing": [
+        "Fernandez2015Dropout",
+        "springer2018remission"
+      ],
+      "survived": [
+        "Ijaz2018TRD"
+      ],
+      "lost": false,
+      "reader_A": [
+        "Ijaz2018TRD"
+      ],
+      "reader_B": [
+        "Ijaz2018TRD"
+      ],
+      "joint": [
+        "Ijaz2018TRD"
+      ],
+      "phase": [
+        "Ijaz2018TRD"
+      ],
+      "strict": [
+        "Ijaz2018TRD"
+      ],
+      "both": [
+        "Ijaz2018TRD"
+      ],
+      "either": [
+        "Ijaz2018TRD"
+      ],
+      "new": []
+    },
+    "R5": {
+      "original": [],
+      "paired": [
+        "Biesheuvel2015Recurrence",
+        "Cuijpers2013Enduring",
+        "VanDis2020LongTerm"
+      ],
+      "missing": [
+        "Vittengl2007Relapse"
+      ],
+      "survived": [],
+      "lost": false,
+      "reader_A": [],
+      "reader_B": [],
+      "joint": [],
+      "phase": [],
+      "strict": [],
+      "both": [],
+      "either": [],
+      "new": []
+    },
+    "R6": {
+      "original": [],
+      "paired": [
+        "Ebert2016Deterioration"
+      ],
+      "missing": [
+        "Jonsson2014Harms",
+        "Rozental2017Deterioration"
+      ],
+      "survived": [],
+      "lost": false,
+      "reader_A": [],
+      "reader_B": [],
+      "joint": [],
+      "phase": [],
+      "strict": [],
+      "both": [],
+      "either": [],
+      "new": []
+    },
+    "R7": {
+      "original": [
+        "williams2020chronicpain"
+      ],
+      "paired": [
+        "stockton2019mediation",
+        "tapp2023id",
+        "weston2016autism",
+        "williams2020chronicpain"
+      ],
+      "missing": [],
+      "survived": [],
+      "lost": true,
+      "reader_A": [],
+      "reader_B": [
+        "tapp2023id"
+      ],
+      "joint": [],
+      "phase": [],
+      "strict": [],
+      "both": [],
+      "either": [
+        "tapp2023id"
+      ],
+      "new": []
+    },
+    "R8": {
+      "original": [
+        "vanginneken2021primary"
+      ],
+      "paired": [
+        "anik2021culturaldepression",
+        "li2023chinese",
+        "vanginneken2021primary"
+      ],
+      "missing": [],
+      "survived": [
+        "vanginneken2021primary"
+      ],
+      "lost": false,
+      "reader_A": [
+        "vanginneken2021primary"
+      ],
+      "reader_B": [
+        "vanginneken2021primary"
+      ],
+      "joint": [
+        "vanginneken2021primary"
+      ],
+      "phase": [
+        "vanginneken2021primary"
+      ],
+      "strict": [
+        "vanginneken2021primary"
+      ],
+      "both": [
+        "vanginneken2021primary"
+      ],
+      "either": [
+        "vanginneken2021primary"
+      ],
+      "new": []
+    },
+    "R9": {
+      "original": [],
+      "paired": [
+        "carlbring2018icbt",
+        "etzelmueller2020routine",
+        "fluckiger2018alliance",
+        "johns2019therapist",
+        "karyotaki2017selfguided",
+        "robinson2020dose",
+        "truijens2019manual",
+        "wakefield2021iapt"
+      ],
+      "missing": [],
+      "survived": [],
+      "lost": false,
+      "reader_A": [],
+      "reader_B": [],
+      "joint": [],
+      "phase": [],
+      "strict": [],
+      "both": [],
+      "either": [],
+      "new": []
+    },
+    "R10": {
+      "original": [],
+      "paired": [
+        "ciharova2021restructuring",
+        "goldberg2018mbi",
+        "plessen2023multiverse",
+        "sakiris2019up",
+        "stockton2019mediation"
+      ],
+      "missing": [
+        "carlucci2021up"
+      ],
+      "survived": [],
+      "lost": false,
+      "reader_A": [],
+      "reader_B": [],
+      "joint": [],
+      "phase": [],
+      "strict": [],
+      "both": [],
+      "either": [],
+      "new": []
+    }
+  },
+  "agreement": {
+    "I2": {
+      "matches": 37,
+      "pairs": 37,
+      "cells": {
+        "NN": 17,
+        "YY": 20
+      }
+    },
+    "I4": {
+      "matches": 37,
+      "pairs": 37,
+      "cells": {
+        "NN": 2,
+        "PP": 16,
+        "YY": 19
+      }
+    },
+    "I7": {
+      "matches": 33,
+      "pairs": 37,
+      "cells": {
+        "NN": 22,
+        "UU": 2,
+        "UY": 1,
+        "YN": 3,
+        "YY": 9
+      }
+    },
+    "I9": {
+      "matches": 37,
+      "pairs": 37,
+      "cells": {
+        "NN": 3,
+        "YY": 34
+      }
+    },
+    "I11": {
+      "matches": 36,
+      "pairs": 37,
+      "cells": {
+        "UN": 1,
+        "XX": 4,
+        "YY": 32
+      }
+    },
+    "I13": {
+      "matches": 34,
+      "pairs": 37,
+      "cells": {
+        "NY": 1,
+        "YN": 2,
+        "YY": 34
+      }
+    },
+    "I15": {
+      "matches": 35,
+      "pairs": 37,
+      "cells": {
+        "NN": 1,
+        "XX": 4,
+        "YN": 2,
+        "YY": 30
+      }
+    },
+    "D1": {
+      "matches": 33,
+      "pairs": 37,
+      "cells": {
+        "LL": 33,
+        "LU": 1,
+        "UL": 3
+      }
+    },
+    "D2": {
+      "matches": 32,
+      "pairs": 37,
+      "cells": {
+        "HH": 3,
+        "HU": 2,
+        "LL": 18,
+        "LU": 1,
+        "UH": 1,
+        "UL": 1,
+        "UU": 11
+      }
+    },
+    "D3": {
+      "matches": 34,
+      "pairs": 37,
+      "cells": {
+        "HH": 3,
+        "LL": 17,
+        "UL": 3,
+        "UU": 14
+      }
+    },
+    "D4": {
+      "matches": 27,
+      "pairs": 37,
+      "cells": {
+        "HH": 3,
+        "HU": 2,
+        "LL": 16,
+        "LU": 3,
+        "UH": 4,
+        "UL": 1,
+        "UU": 8
+      }
+    },
+    "A": {
+      "matches": 24,
+      "pairs": 37,
+      "cells": {
+        "NN": 10,
+        "NU": 6,
+        "NY": 2,
+        "UY": 2,
+        "YN": 2,
+        "YU": 1,
+        "YY": 14
+      }
+    },
+    "B": {
+      "matches": 37,
+      "pairs": 37,
+      "cells": {
+        "YY": 37
+      }
+    },
+    "C": {
+      "matches": 31,
+      "pairs": 37,
+      "cells": {
+        "NN": 1,
+        "UU": 2,
+        "UY": 3,
+        "YU": 3,
+        "YY": 28
+      }
+    },
+    "overall": {
+      "matches": 26,
+      "pairs": 37,
+      "cells": {
+        "HH": 6,
+        "HU": 2,
+        "LH": 1,
+        "LL": 12,
+        "LU": 2,
+        "UH": 4,
+        "UL": 2,
+        "UU": 8
+      }
+    }
+  },
+  "matches": 493,
+  "comparisons": 555,
+  "losses": [
+    "R2",
+    "R7"
+  ],
+  "coverage": {
+    "original": [
+      "R1",
+      "R2",
+      "R4",
+      "R7",
+      "R8"
+    ],
+    "survived": [
+      "R1",
+      "R4",
+      "R8"
+    ],
+    "reader_A": [
+      "R1",
+      "R4",
+      "R8"
+    ],
+    "reader_B": [
+      "R1",
+      "R4",
+      "R7",
+      "R8"
+    ],
+    "joint": [
+      "R1",
+      "R4",
+      "R8"
+    ],
+    "phase": [
+      "R1",
+      "R4",
+      "R8"
+    ],
+    "strict": [
+      "R4",
+      "R8"
+    ],
+    "both": [
+      "R4",
+      "R8"
+    ],
+    "either": [
+      "R1",
+      "R4",
+      "R7",
+      "R8"
+    ],
+    "new": []
+  },
+  "ceiling": [
+    "R1",
+    "R2",
+    "R4",
+    "R5",
+    "R6",
+    "R8",
+    "R10"
+  ]
+}

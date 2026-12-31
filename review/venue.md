@@ -2,7 +2,11 @@
 
 **Doc link:** <https://github.com/brando90/meta-review-cbt/blob/main/review/venue.md>
 
-**TLDR:** As of 12-30-2026, we have an actual [35-page double-spaced reading copy](../latex/cpr.pdf) and the [83-page named draft](../latex/main.pdf). Clinical Psychology Review remains the best fit at 6/10. Hold submission pending independent appraisal and clinical review.
+**TLDR:** As of 12-31-2026, hold submission to Clinical Psychology Review (6/10). Award NO. Our anonymous journal copy runs to 37 pages, the full draft to 86 and the condensed clinical brief to eight including references.
+
+## As of 12-31-2026
+
+The [journal copy](../latex/cpr.pdf) has a 231-word abstract and retains 110/110 planned sources among 112 references. The [brief](../latex/brief.pdf) uses 39 selected references. Both keep the clinical scope. The eight-page format is a project deliverable. It does not establish suitability for a machine learning conference. The main scientific concern is the lack of independent human appraisal. Our two model extractions retained three of six original qualifying reviews. Earlier counts below describe earlier drafts.
 
 ## As of 12-30-2026
 

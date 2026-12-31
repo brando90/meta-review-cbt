@@ -1,4 +1,4 @@
-# Claim-by-claim evidence map (Draft 4.6)
+# Claim-by-claim evidence map (Draft 4.7)
 
 **Doc link:** <https://github.com/brando90/meta-review-cbt/blob/main/review/claim_evidence_map.md>
 
@@ -102,3 +102,10 @@ See the [clinical-feedback change record](../experiments/03_clinical_goals_engag
 |---|---|---|---|
 | Every explanation has a well-documented review | [Experiment 12](../experiments/12_review_coverage_and_cpr_build_start_30Dec2026/results.md) found 5/10 with both criteria, 3/10 under explicit credit and at most 9/10 if every missing record qualifies. | Unsupported in this register | Method, Table 1 |
 | Anxiety benefit is precise under both restrictions | The [stored subgroup](../experiments/10_public_rct_and_ipd_sensitivity_checks_start_29Dec2026/results/public_sensitivity_summary.json) gives three low-risk, non-waitlist trials and g = 0.29 (95% interval −0.46 to 1.03). | Uncertain | Efficacy evidence |
+
+## As of 12-31-2026, Draft 4.7
+
+| Claim | Evidence | Judgment | Location |
+|---|---|---|---|
+| The five explanations retain their original documentation coverage | [Masked forms and all ten conclusions](../experiments/15_duplicate_source_appraisal_start_31Dec2026/results.md) retained 3/5, with 493/555 field matches but only 26/37 matching overall judgments. | Two lost coverage. Same-family readings cannot establish human agreement. | Methods and brief p. 2 |
+| Problem solving is associated with lower inattention | [Figure 3 and abstract](../experiments/16_adhd_source_discrepancy_start_31Dec2026/results.md) report 0.42 [0.01, 0.83]. Results text gives 0.98 [0.001, 0.83]. | Mixed-age additive model with internally inconsistent reporting. No randomized test of an executive moderator. | Adult ADHD |
