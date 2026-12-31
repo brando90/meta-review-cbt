@@ -1,0 +1,27 @@
+# Duplicate review appraisal, 12-31-2026
+
+**Doc link:** <https://github.com/brando90/meta-review-cbt/blob/main/experiments/15_duplicate_source_appraisal_start_31Dec2026/PREREG.md>
+
+**TLDR:** As of 12-31-2026 we know the earlier results. Before any new extraction we ask which documentation claims survive two fresh, separately prompted readings of the source articles.
+
+## Population and prediction
+
+Freeze the 48 unique keys, primary versus overview designations and R1–R10 assignments of experiment 09 (Git blob 13e57932f2440bbbc412e1f3ce72d1ccf39d1ffa) at a68d4d9. The existing analysis counted 6/33 primary syntheses covering five reasons, three reasons under strict credit. Predict that at least one of the five loses all its original qualifying reviews on duplicate inspection. This is a test of how much the original documentation claim depends on reviewer judgment. No direction of clinical effect is predicted.
+
+Use local full articles from experiments 08 and 09 plus complete downloadable articles from the frozen experiment 12 ledger, requiring the ledger hash where supplied. Retry public links, no authentication bypass. Check key, article identity and usable text. Provide identical numbered text for each recovered file, and locators for the two authenticated supplements in experiment 14. No prior scores, reasons or outcome counts in reader materials. Record hashes, source identifiers and all 48 dispositions, including any mismatch, inaccessible, incomplete or unpaired record. Never use abstracts or earlier annotations to fill missing assessments. Exclude the two overviews from primary coverage and tabulate separately.
+
+## Fixed protocol and decision
+
+Use the attached rubric, a deliberately shortened documentation check informed by AMSTAR 2 and ROBIS. Two fresh Codex worker contexts, same inherited GPT-6 family and platform defaults, no history fork, one extraction each. Reader A in ascending key order, B descending. No model selection, paid calls, requested temperature, seed, sampling overrides or retries for favorable ratings. Deployment revision, decoding parameters and hidden settings are not exposed by this interface. Exact task prompt with {R} = A or B and {ORDER} = ascending or descending follows.
+
+> You are reader {R} for a prospective research extraction. Work only in experiments/15_duplicate_source_appraisal_start_31Dec2026. Read rubric.md and the source texts in ../../_build/w4sources/ only. Do not read the project README, old ratings, results, manuscript, git history or the other reader's work. Apply the rubric once to every supplied review in {ORDER} order. Inspect source passages, including methods, results and interpretation. Use command-line text searches and targeted surrounding text to keep context bounded. Write only {R}.tsv incrementally with the specified header, codes, item-specific reasoning and line locators. Return counts and any limitations. No other agents, external calls, commits, emails or edits. This is model-assisted extraction, not clinical adjudication or QA. Stop within 24 minutes.
+
+Count matching codes and disagreements per field over paired primary articles. Preserve all raw calls and both reasons. Reconcile equal codes as recorded. For conflicts use a conservative documentation rule, retaining the common positive level for Y/P on search, otherwise U pending a human decision. Do not let a favorable code on one form resolve ambiguity on the other. Record discordant cells and their dispositions. Flag unsupported or malformed cells for human review, never silently change raw data. Unsupported affirmative findings cannot support a conclusion. Keep substantive disagreements open. This mechanical reconciliation cannot establish adjudicated bias ratings.
+
+An anchor requires Y (P acceptable for search, X for inapplicable items 11 and 15) on all seven, L in each of four domains and overall. Additionally report requiring Y on A, B and C, and strict search Y. For each reason show original, A, B, reconciled, stricter and newly accessible contributions. The primary comparison follows the original six keys only. Missing pairs are unresolved, not losses. Count a reason as lost only if all its original anchors are paired and none survives. Also show all paired primary keys, upper coverage if every missing primary were to qualify and coverage accepting a pass from either reader. Describe the effect on each conclusion, without automatically changing clinical grades. Acceptance for duplicate model extraction requires 48 explicit dispositions, two forms per usable text, and an explicit response to every conflict. Clinical adjudication remains a separate requirement.
+
+Fixed-register census, overlapping topics and shared model family. No population inference, p-values, confidence intervals, multiplicity adjustment, model training, human recruitment or new treatment estimates. Publish all comparisons even if uninformative. Secondary editorial goal is an anonymous eight-page synthesis alongside the journal-length and long drafts.
+
+## Disclosure
+
+[ICML 2027 p-hacking form](https://blog.icml.cc/2026/12/28/introducing-protections-against-p-hacking-and-llm-based-p-hacking/), **Yes** for a paper reporting counts based on newly generated model annotations. The clinical studies are secondary data. No new patient data. This named, dated Git plan covers only the new extraction and cannot preregister past work. No anonymous registry deposit or submission claimed. The intended journal is Clinical Psychology Review.

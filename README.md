@@ -14,6 +14,8 @@
 
 [Experiment 14](experiments/14_supplement_credit_start_30Dec2026/results.md) verified named exclusions with reasons in both credited supplements. The executive and component coverage results still depend on partial search credit for a shared review.
 
+As of 12-31-2026, [Experiment 15](experiments/15_duplicate_source_appraisal_start_31Dec2026/PREREG.md) tests whether the reviews supporting each explanation retain their documentation status when two fresh readers inspect the sources.
+
 ## Ranked evidence and experiments
 
 We rank work by its effect on the current interpretation. Brackets give 95% confidence intervals for effect estimates. Counts, document checks and logical bounds have no sampling interval or p-value. Commit links identify the source milestone. The [12-30-2026 correction](https://github.com/brando90/meta-review-cbt/commit/88ee1f69acff414958630b2804e262a057821985) aligns the anxiety subgroup with the original analysis file and figure.
