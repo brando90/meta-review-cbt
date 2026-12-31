@@ -2,7 +2,15 @@
 
 **Doc link:** <https://github.com/brando90/meta-review-cbt/blob/main/review/venue.md>
 
-**TLDR:** *Clinical Psychology Review* (Elsevier) remains the primary target and *Perspectives on Psychological Science* (APS/SAGE) the strongest conceptual test-case venue. Draft 4.5 (`12-29-2026`) fixes the `1–7` keyword limit in `latex/main.tex` (`7` keywords) and delivers two deterministic, non-destructive execution blueprints in [`experiments/11_cpr_50page_pruning_and_split_blueprint_start_29Dec2026/BLUEPRINT_50PAGE_CPR_AND_POPS_SPLIT_12-29-2026.md`](../experiments/11_cpr_50page_pruning_and_split_blueprint_start_29Dec2026/BLUEPRINT_50PAGE_CPR_AND_POPS_SPLIT_12-29-2026.md): **Option A** (`49 <= 50` pages single *CPR* manuscript) and **Option B** (`175`-word *PoPS* EF/ADHD paper + `39`-page/`186`-word *CPR* umbrella review).
+**TLDR:** As of 12-30-2026, we have an actual [34-page double-spaced reading copy](../latex/cpr.pdf) and the [83-page named draft](../latex/main.pdf). Clinical Psychology Review remains the best fit at 6/10. Hold submission pending independent appraisal and clinical review.
+
+## As of 12-30-2026
+
+The [Clinical Psychology Review guide](https://www.sciencedirect.com/journal/clinical-psychology-review/publish/guide-for-authors) includes tables and references in the ordinary 50 pages. The short build counts every page, keeps all 110 planned sources plus two more, and includes a 195-word abstract, seven keywords, unnumbered headings and clinical implications. [Highlights](../latex/highlights.txt) are separate. Anonymity is an editorial convenience. Prepare the author title page and check final reference style before submission. Refresh the search within three months of actual submission. The current targeted search cannot establish systematic coverage.
+
+[Perspectives on Psychological Science](https://www.psychologicalscience.org/publications/perspectives/pps-submissions) would require broader theoretical payoff. The 5/10 assessment refers to the present single review. The two-paper plan remains an option for the author. Award assessment is NO. Scores express editorial judgment and carry no acceptance probability.
+
+## Earlier venue comparison, 12-29-2026
 
 | Journal | Fit | Format | Length | Notes |
 |---|---|---|---|---|
