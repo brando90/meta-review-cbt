@@ -2,7 +2,9 @@
 
 **Doc link:** <https://github.com/brando90/meta-review-cbt/blob/main/review/claim_evidence_map.md>
 
-**TLDR:** The review retains all ten proposed reasons cognitive behavioral therapy (CBT) may fail, with executive function and attention-deficit/hyperactivity disorder (ADHD) as the deepest case study. Updated through Draft 4.5 (`12-29-2026`) with Experiment 09 (`35/48` open-access/PMC full-text AMSTAR-2/ROBIS Phase 3 & CCA primary-study overlap audit across `R1–R10`), pre-registered Experiment 10 (`2f77c53`: TOST equivalence & overlap-weighted observational IPD checks + 6-database Metapsy open-RCT sensitivity suite), and David H. Barlow's Unified Protocol in Section 15.
+**TLDR:** The review retains all ten proposed reasons cognitive behavioral therapy (CBT) may fail, with executive function and attention-deficit/hyperactivity disorder (ADHD) as the deepest case study. The [Draft 4.7 checks](#as-of-12-31-2026-draft-47) of 12-31-2026 distinguish documentation from clinical evidence.
+
+Earlier work through Draft 4.5 (`12-29-2026`) included Experiment 09 (`35/48` open-access/PMC full-text AMSTAR-2/ROBIS Phase 3 & CCA primary-study overlap audit across `R1–R10`), pre-registered Experiment 10 (`2f77c53`: TOST equivalence & overlap-weighted observational IPD checks + 6-database Metapsy open-RCT sensitivity suite), and David H. Barlow's Unified Protocol in Section 15.
 
 Status key: **S** supported, **P** partly supported, **N** not supported / contradicted, **G** gap in the sources searched, **Contested** credible evidence on both sides. A gap is not proof of absence. Section numbers refer to the current `latex/main.tex` input order. The first two tables retain earlier source checks; the Draft 4 and Draft 4.1 tables record targeted extensions, not a fresh verification of the entire bibliography.
 
@@ -109,3 +111,5 @@ See the [clinical-feedback change record](../experiments/03_clinical_goals_engag
 |---|---|---|---|
 | The five explanations retain their original documentation coverage | [Masked forms and all ten conclusions](../experiments/15_duplicate_source_appraisal_start_31Dec2026/results.md) retained 3/5, with 493/555 field matches but only 26/37 matching overall judgments. | Two lost coverage. Same-family readings cannot establish human agreement. | Methods and brief p. 2 |
 | Problem solving is associated with lower inattention | [Figure 3 and abstract](../experiments/16_adhd_source_discrepancy_start_31Dec2026/results.md) report 0.42 [0.01, 0.83]. Results text gives 0.98 [0.001, 0.83]. | Mixed-age additive model with internally inconsistent reporting. No randomized test of an executive moderator. | Adult ADHD |
+| Interoceptive exposure contributes more to panic remission than restructuring | [Table 3](../deep-research/sources/mechanisms.md) gives separate incremental odds ratios. Both credible intervals include one. | The point estimates alone cannot rank the components reliably. | Active ingredients |
+| Intellectual disability modifies response to CBT | [The review](../deep-research/sources/patients.md) includes several therapies. Its estimates depend on outlier removal. | These data cannot isolate a treatment interaction. | Patient factors |

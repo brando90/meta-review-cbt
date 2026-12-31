@@ -4,7 +4,7 @@
 
 **TLDR:** As of 12-31-2026, three of six previously qualifying reviews met the documentation criteria in two fresh model readings. They covered three of ten explanations for why cognitive behavioral therapy (CBT) can fail. **Hold submission.** Clinical interpretation still needs independent human review.
 
-[Eight-page anonymous brief](latex/brief.pdf) · [37-page anonymous journal draft](latex/cpr.pdf) · [Full Draft 4.7, 86 pages](latex/main.pdf) · [Technical report, 14 pages](review/mega_tech_report/mega_tech_report.pdf) · [Companion Google Doc](https://docs.google.com/document/d/1hAh87FjF-ZFVRwlvQUYx4bcy2Qj8Sc4Zn0KptOFiS6c/edit) · [Claim map](review/claim_evidence_map.md) · [Venue notes](review/venue.md) · [Experiment log](experiments/LOG.md) · [Verification history](deep-research/VERIFICATION.md)
+[Eight-page anonymous brief](latex/brief.pdf) · [37-page anonymous journal draft](latex/cpr.pdf) · [Full Draft 4.7, 85 pages](latex/main.pdf) · [Technical report, 14 pages](review/mega_tech_report/mega_tech_report.pdf) · [Companion Google Doc](https://docs.google.com/document/d/1hAh87FjF-ZFVRwlvQUYx4bcy2Qj8Sc4Zn0KptOFiS6c/edit) · [Claim map](review/claim_evidence_map.md) · [Venue notes](review/venue.md) · [Experiment log](experiments/LOG.md) · [Light QA](review/LIGHT_QA_DRAFT47_2026-12-31.md) · [Verification history](deep-research/VERIFICATION.md)
 
 ## Readiness as of 12-31-2026
 

@@ -1,5 +1,11 @@
 # Mechanisms and component evidence: literature slice notes
 
+**Doc link:** <https://github.com/brando90/meta-review-cbt/blob/main/deep-research/sources/mechanisms.md>
+
+**TLDR:** On 12-31-2026 we checked the published component estimates for panic disorder. The uncertainty around each estimate includes no incremental effect on remission.
+
+- pompoli2018dismantling | [10.1017/S0033291717003919](https://doi.org/10.1017/S0033291717003919) | VERIFIED full text, Table 3, [experiment 15](../../experiments/15_duplicate_source_appraisal_start_31Dec2026/sources.tsv) lines 144–157, 191–196, 248–252 | 72 studies overall. Incremental odds ratios for remission and 95% credible intervals were 1.49 [0.94, 2.36] for interoceptive exposure and 1.11 [0.73, 1.73] for cognitive restructuring. Sparse interaction data. These separate estimates do not provide a direct comparison.
+
 Scope: dismantling/component studies, mediation, exposure and inhibitory learning, third-wave alternatives, 2020-2026 work.
 Companion file: `/var/lib/agent/scratch/at735/lit/mechanisms.bib` (93 entries, every DOI resolved in Crossref via bibfetch.py and title/authors/year compared with expectation).
 Line format: `bibkey | DOI | design | headline numbers (quoted from abstract) | bearing on thesis | status`.
@@ -7,7 +13,7 @@ Status: VERIFIED = abstract read (Europe PMC, PubMed or OpenAlex) and quoted fig
 
 ## Synthesis (read this first)
 
-1. Component evidence in anxiety is thin and mostly null for cognitive restructuring (CR) as an *add-on*: Norton & Price (108 trials) found "no differential efficacy for any treatment components"; Pompoli's panic component NMA (72 studies) singled out interoceptive exposure, not CR; the 2025 full factorial trial in social anxiety (n=464) found psychoeducation and exposure active, CR and attention training not superior at post-test.
+1. Evidence on adding cognitive restructuring (CR) for anxiety is limited. Norton and Price found no differential efficacy across components in 108 trials. Pompoli's analysis yielded uncertain estimates for interoceptive exposure and CR. In a factorial trial of 464 participants with social anxiety, psychoeducation and exposure improved outcomes at post-test. The trial detected no superiority for CR or attention training.
 2. It is not clean evidence *against* cognitive methods. Ougrin (2011) found CT favoured over exposure in social phobia (though a 2012 correction re-analysed it and the data were partly mis-entered); Hofmann (2004) found continued gains to 6-month follow-up only after CBT, not exposure alone; Bryant (2008) found adding CR to exposure gave the best PTSD outcome; Resick (2008) found cognitive-only CPT beat written accounts. The thesis should say "no consistent added value", not "no value".
 3. The dichotomy is blurry. Hofmann (2008) argues exposure is itself a cognitive intervention (change in expectancy of harm); Johnco (2025, n=249) found threat-expectancy change predicted anxiety reduction and that CR-before-exposure worked about as well as behavioural experiments (small, non-significant edge for experiments); Krause (2022) found order of CR and exposure did not matter. Clark-Wells CT, the top-ranked social anxiety protocol (Sun 2025), runs on behavioural experiments.
 4. Mediation evidence is correlational and weak on temporal precedence. Kazdin (2007) and Cuijpers (2019) say no mechanism meets causal criteria; Burns & Spangler and Vittengl/Jarrett found little support for cognitive mediation of symptom change (median r = .06). But Lorenzo-Luaces (2015) and Cristea (2015) conclude cognitive change tracks symptom change however it is achieved, i.e. cognitive change is real but does not show that *restructuring* causes it. Anxiety-specific mediation reviews (PTSD, child anxiety) find negative cognitions are the most consistent mediator, with temporal precedence tested in a minority of studies.

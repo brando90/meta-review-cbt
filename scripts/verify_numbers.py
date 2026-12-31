@@ -100,6 +100,10 @@ def check_manuscript_sections(
         require_in("latex/sections/07-evidence.tex", f"$g={g:.2f}$ $[{lo:.2f}, {hi:.2f}]$", "restricted_interval")
         require_in("latex/cpr/review.tex", f"$g={g:.2f}$, 95\\% CI $[{lo:.2f},{hi:.2f}]$", "short_interval")
     trials = e10["arm10b_metapsy_open_rct_sensitivity"]
+    risk = c10['H10B_3_low_rob_attenuation_anx_dep']
+    require_in('latex/brief.tex',
+               f"Across {risk['k_unique_studies']} trials, the {risk['n_low_rob']} at low risk",
+               'brief_risk_denominator')
     prediction = s10["depression_cbt_low_rob_non_waitlist"]["pi95"]
     for path in ("latex/sections/07-evidence.tex", "latex/cpr/review.tex"):
         require_in(path, f"$[{prediction[0]:.2f},{prediction[1]:.2f}]$", "prediction_interval")
@@ -258,6 +262,8 @@ def verify_all(override_texts: dict[str, str] | None = None) -> dict[str, int]:
                'surviving_reasons')
     require_in('README.md', f"Accepting either reader covers {len(repeat['coverage']['either'])}/10",
                'either_reader')
+    require_in(f'{paired}/results.md',
+               f"could reach {len(repeat['ceiling'])}/{reasons}", 'coverage_ceiling')
     for path in ['latex/sections/02-method.tex', 'latex/cpr/review.tex']:
         require_in(path, r'\input{sections/paired-appraisal}', 'repeat_included')
     require_in('latex/sections/paired-appraisal.tex',
@@ -282,6 +288,9 @@ def verify_all(override_texts: dict[str, str] | None = None) -> dict[str, int]:
 
 def run_negative_mutation_self_test() -> int:
     mutations = [
+        ("latex/brief.tex", "the 119 at low risk", "the 394 at low risk"),
+        ("experiments/15_duplicate_source_appraisal_start_31Dec2026/results.md",
+         "could reach 7/10", "could reach 8/10"),
         ("latex/sections/paired-appraisal.tex", "493 of 555", "494 of 555"),
         ("latex/sections/10-adhd-cbt.tex", "$[0.001,0.83]$", "$[0.01,0.83]$"),
         ("README.md", "3/6 original reviews", "4/6 original reviews"),

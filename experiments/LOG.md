@@ -2,7 +2,9 @@
 
 **Doc link:** <https://github.com/brando90/meta-review-cbt/blob/main/experiments/LOG.md>
 
-**TLDR:** The November–December 2026 work extends the review's evidence records, adds reproducible benchmark figures (Exp 06), secondary observational IPD moderation and formal TOST/overlap-weighted sensitivity reanalyses of two public cohorts (Exps 07 & 10A; no new primary participant data collected), study-unique REML+HKSJ trial-level sensitivity checks across six open ODC-By-1.0 Metapsy RCT databases (Exp 10B, pre-registered at `2f77c53`), an expanded `35/48` (`10/10` `R1–R10`) open-access AMSTAR-2/ROBIS Phase 3 and CCA primary-study overlap audit (Exps 08 & 09), and a deterministic `<= 49`-page *Clinical Psychology Review* / *Perspectives on Psychological Science* pruning and split blueprint (Exp 11).
+**TLDR:** On 12-31-2026, two model readings retained three of six qualifying reviews. Human appraisal remains open.
+
+The November–December 2026 work extends the review's evidence records, adds reproducible benchmark figures (Exp 06), secondary observational IPD moderation and formal TOST/overlap-weighted sensitivity reanalyses of two public cohorts (Exps 07 & 10A; no new primary participant data collected), study-unique REML+HKSJ trial-level sensitivity checks across six open ODC-By-1.0 Metapsy RCT databases (Exp 10B, pre-registered at `2f77c53`), an expanded `35/48` (`10/10` `R1–R10`) open-access AMSTAR-2/ROBIS Phase 3 and CCA primary-study overlap audit (Exps 08 & 09), and a deterministic `<= 49`-page *Clinical Psychology Review* / *Perspectives on Psychological Science* pruning and split blueprint (Exp 11).
 
 | Date | Folder / question | Data | Code / record | Result | Caveats |
 |---|---|---|---|---|---|

@@ -5,7 +5,7 @@
 **TLDR:** As of 12-31-2026 the primary figure agrees with the abstract. Preserve the discrepancy and keep experiment 15 frozen.
 
 Created: 12-31-2026 01:33 CST
-Last updated: 12-31-2026 01:35 CST
+Last updated: 12-31-2026 01:59 CST
 
 ## Goal
 
@@ -35,3 +35,4 @@ None for this check.
 
 12-31-2026 01:33 CST -- Locked follow-up be0acdf before retrieving the attachments.
 12-31-2026 01:35 CST -- Checked hashes, locators and the original image.
+12-31-2026 01:59 CST -- Verified both printed sensitivity rows and documented the uncertainty. The primary figure remains the source for the manuscript.

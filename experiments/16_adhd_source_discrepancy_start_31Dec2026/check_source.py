@@ -50,7 +50,16 @@ def check(download):
         require(entry.startswith(reason), f'Exclusion p. {number}')
     require('Appendix 5.' in pages[12] and 'Appendix 6.' in pages[35], 'Appendix bounds')
     require('Appendix 23.' in pages[84], 'Sensitivity analysis')
-    return 'Three files verified including both texts and three exclusion examples. Read Figure 3 visually.'
+    sensitivity = ' '.join(pages[84].split()).replace('−', '-')
+    problem = sensitivity.split('Problem solving ', 1)[1].split('Relaxation ', 1)[0]
+    relaxation = sensitivity.split('Relaxation ', 1)[1].split('Nocebo ', 1)[0]
+    for cells, estimate, interval in [(problem, '0.43', '0.30, 0.83'),
+                                      (relaxation, '-0.43', '0.03, 0.83')]:
+        # Inattention is the fourth outcome in Appendix 23.
+        require(cells.split()[3] == estimate and re.findall(r'\(([^)]+)\)', cells)[3] == interval,
+                'Check printed inattention row in Appendix 23')
+    return ('Three files verified including both texts, three exclusion examples and '
+            'two Appendix 23 rows. Read Figure 3 visually.')
 
 
 if __name__ == '__main__':

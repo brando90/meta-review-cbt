@@ -2,7 +2,11 @@
 
 **Doc link:** <https://github.com/brando90/meta-review-cbt/blob/main/deep-research/VERIFICATION.md>
 
-**TLDR:** Bibliographic identity checks and claim-content checks are separate. Through Draft 4.6 (`12-30-2026`), the bibliography holds `488` entries (`297` unique cited keys, `0` duplicate DOIs, `0` undefined citations/`\citegap`), combining the Draft 4.1 45-candidate receipt inventory with Draft 4.2 (`3`), Draft 4.3 (`13`), Draft 4.4 (`11` new + `1` consolidated `wettstein2026qol`), and Draft 4.5 (`3` new methodological entries) Crossref-verified additions alongside `35/48` (`72.9%`) full-text-inspected systematic reviews across `10/10` (`R1–R10`) failure domains in Experiment 09.
+**TLDR:** As of 12-31-2026, Draft 4.7 retains all 297 cited keys. We checked the source text of 39 of 48 reviews with two model readings. Nine remain unresolved.
+
+## Bibliographic history
+
+Bibliographic identity checks and claim-content checks are separate. Through Draft 4.6 (`12-30-2026`), the bibliography holds `488` entries (`297` unique cited keys, `0` duplicate DOIs, `0` undefined citations/`\citegap`), combining the Draft 4.1 45-candidate receipt inventory with Draft 4.2 (`3`), Draft 4.3 (`13`), Draft 4.4 (`11` new + `1` consolidated `wettstein2026qol`), and Draft 4.5 (`3` new methodological entries) Crossref-verified additions alongside `35/48` (`72.9%`) full-text-inspected systematic reviews across `10/10` (`R1–R10`) failure domains in Experiment 09.
 
 ## Draft 4.7, 12-31-2026
 
