@@ -2,10 +2,10 @@
 
 **Doc link:** <https://github.com/brando90/meta-review-cbt/blob/main/experiments/15_duplicate_source_appraisal_start_31Dec2026/CKPT_exp15.md>
 
-**TLDR:** As of 12-31-2026 two separate reading contexts are extracting the 39 accessible texts.
+**TLDR:** As of 12-31-2026 both extractions cover the 39 accessible texts.
 
 Created: 12-31-2026 01:26 CST
-Last updated: 12-31-2026 01:30 CST
+Last updated: 12-31-2026 01:37 CST
 
 ## Goal
 
@@ -25,7 +25,7 @@ Nine sources lack a verifiable complete file. Clinical judgment remains open.
 
 ## Next steps
 
-[p 8/10] Check both forms against sources.tsv, freeze them before aggregation, and rebuild all copies.
+[p 8/10] Run appraise.py --write after the forms land and rebuild all copies.
 
 ## Brando to-do
 
@@ -35,3 +35,4 @@ None during the run.
 
 12-31-2026 01:26 CST -- Locked plan 73b852c after inspecting a68d4d9. Launch notice verified.
 12-31-2026 01:28 CST -- Both extraction contexts started on identical source texts.
+12-31-2026 01:37 CST -- Both 39-row forms checked against the 39 sources and sealed.

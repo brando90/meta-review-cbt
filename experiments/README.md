@@ -2,12 +2,14 @@
 
 **Doc link:** <https://github.com/brando90/meta-review-cbt/blob/main/experiments/README.md>
 
-**TLDR:** Houses all numbered evidence extensions, screening audits, secondary open-data reanalyses, methodological appraisals, and venue blueprints (`00`–`14`) on `main` (never in long-lived branches). For impact ranking and paper placement, see the root [`README.md`](../README.md) Ranked Experiment-Impact Guide and [`LOG.md`](LOG.md).
+**TLDR:** Houses all numbered evidence extensions, screening audits, secondary open-data reanalyses, methodological appraisals, and venue blueprints (`00`–`16`) on `main` (never in long-lived branches). For impact ranking and paper placement, see the root [`README.md`](../README.md) Ranked Experiment-Impact Guide and [`LOG.md`](LOG.md).
 
-## Active & Completed Experiment Folders (`00`–`14`)
+## Active & Completed Experiment Folders (`00`–`16`)
 
 | Folder | Date | Summary |
 |---|---|---|
+| [16_adhd_source_discrepancy_start_31Dec2026](16_adhd_source_discrepancy_start_31Dec2026/results.md) | 12-31-2026 | Checked an internal inconsistency against the source figure and inspected the named exclusions. |
+| [15_duplicate_source_appraisal_start_31Dec2026](15_duplicate_source_appraisal_start_31Dec2026/results.md) | 12-31-2026 | Paired model extractions of the 39 available texts in the 48-review register. |
 | [14_supplement_credit_start_30Dec2026](14_supplement_credit_start_30Dec2026/results.md) | 12-30-2026 | Checked individual exclusions in both credited supplements. |
 | [13_exclusion_list_trace_start_30Dec2026](13_exclusion_list_trace_start_30Dec2026/results.md) | 12-30-2026 | Follow-up on exclusion lists in three reviews. |
 | [12_review_coverage_and_cpr_build_start_30Dec2026](12_review_coverage_and_cpr_build_start_30Dec2026/results.md) | 12-30-2026 | Review documentation, retrieval and two compiled manuscripts. |
@@ -24,4 +26,4 @@
 | [`01_1st_principles_evolutionary_argument_against_cbt/`](01_1st_principles_evolutionary_argument_against_cbt/changes_to_paper_based_on_my_evolutionary_argument.md) | `11-08-2026` | Evolutionary-learning boundary analysis (`23` candidate receipts) + shared verification harness (`check_revision.py`, `test_verification_receipts.py`, `7/7` tests). |
 | [`00_including_andreas_emails/`](00_including_andreas_emails/change_to_paper_based_on_her_view.md) | `11-08-2026` | Initial collaborator-outline integration notes (no private correspondence). |
 
-**TLDR-end:** [meta-review-cbt: experiments index] As of 12-30-2026, workstreams 00–14 are on main. Run `make test` for offline checks.
+**TLDR-end:** [meta-review-cbt: experiments index] As of 12-31-2026, workstreams 00–16 are on main. Run `make test` for offline checks.
