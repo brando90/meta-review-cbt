@@ -7,6 +7,7 @@ import json
 import math
 import sys
 import unittest
+from unittest.mock import patch
 from pathlib import Path
 
 import numpy as np
@@ -20,6 +21,20 @@ import run_public_sensitivity_checks as mod
 
 
 class TestPublicSensitivityChecks(unittest.TestCase):
+    def test_all_whiskers_fit_the_rendered_axes(self):
+        saved = json.loads((EXP_DIR / "results/public_sensitivity_summary.json").read_text())
+        with patch.object(mod.plt.Figure, "savefig", autospec=True) as save:
+            mod.render_figure(saved["arm10a_observational_ipd_sensitivity"],
+                              saved["arm10b_metapsy_open_rct_sensitivity"])
+        figure = save.call_args.args[0]
+        for ax, expected in zip(figure.axes, (4, 9), strict=True):
+            left, right = ax.get_xlim()
+            segments = [seg for group in ax.collections for seg in group.get_segments()]
+            self.assertEqual(len(segments), expected)
+            for segment in segments:
+                self.assertLess(left, segment[:, 0].min())
+                self.assertGreater(right, segment[:, 0].max())
+
     def test_tost_synthetic_equivalence_and_nonequivalence(self) -> None:
         rng = np.random.default_rng(123)
         n = 800

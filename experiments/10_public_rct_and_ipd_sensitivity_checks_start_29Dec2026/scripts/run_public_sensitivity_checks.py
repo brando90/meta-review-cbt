@@ -1080,18 +1080,18 @@ def render_figure(arm_a: dict[str, Any], arm_b: dict[str, Any]) -> None:
         "axes.spines.top": False,
         "axes.spines.right": False,
     })
-    fig, axes = plt.subplots(1, 2, figsize=(13.0, 4.7), dpi=300, gridspec_kw={"wspace": 0.68})
+    fig, axes = plt.subplots(2, 1, figsize=(6.6, 8.8), dpi=300, gridspec_kw={"hspace": 0.44})
 
     # Panel A: Arm 10A TOST 90% CIs on partial r vs +/-0.10 and +/-0.20 equivalence bounds
     ax = axes[0]
     tost_items = [
-        ("T1: PIPS iCBT vs Antidep\n(MBI × arm, n=694)", "T1_pips_icbt_vs_antidep_AD"),
-        ("T2: PIPS Within-iCBT\n(MBI slope, n=611)", "T2_pips_within_icbt_AD"),
-        ("T5: Wettstein Adult ADHD\n(LP × CBT, Total QoL, n=558)", "T5_wettstein_Total_x_LP"),
-        ("T6: Wettstein Adult ADHD\n(LP × CBT, Psych Health, n=558)", "T6_wettstein_PH_x_LP"),
+        ("Planning × group\nCBT vs medication (n=694)", "T1_pips_icbt_vs_antidep_AD"),
+        ("Planning slope\nWithin internet CBT (n=611)", "T2_pips_within_icbt_AD"),
+        ("Productivity × group\nQuality of life (n=558)", "T5_wettstein_Total_x_LP"),
+        ("Productivity × group\nPsychological health (n=558)", "T6_wettstein_PH_x_LP"),
     ]
-    ax.axvspan(-0.10, 0.10, color="#2ecc71", alpha=0.14, label="Strict small equivalence (|r| < 0.10)")
-    ax.axvspan(-0.20, -0.10, color="#f1c40f", alpha=0.12, label="Moderate equivalence (|r| < 0.20)")
+    ax.axvspan(-0.10, 0.10, color="#2ecc71", alpha=0.14, label="Inner margin (|r| < 0.10)")
+    ax.axvspan(-0.20, -0.10, color="#f1c40f", alpha=0.12, label="Outer margin (|r| < 0.20)")
     ax.axvspan(0.10, 0.20, color="#f1c40f", alpha=0.12)
     ax.axvline(0.0, color="#444444", lw=0.8, ls="--")
     for bd in (-0.20, -0.10, 0.10, 0.20):
@@ -1108,30 +1108,31 @@ def render_figure(arm_a: dict[str, Any], arm_b: dict[str, Any]) -> None:
             r_est, yp, xerr=[[r_est - lo], [hi - r_est]],
             fmt="o", color="#1f4e79", markersize=5.5, elinewidth=1.8, capsize=3.5,
         )
-        tag = f"r={r_est:+.03f} [{lo:+.03f}, {hi:+.03f}]\nTOST p(.10)={p10:.3f}, p(.20)<.001"
-        ax.text(max(hi + 0.012, 0.112), yp, tag, va="center", fontsize=7.1, color="#222222")
+        p20_text = "<.001" if p20 < .001 else f"={p20:.3f}"
+        tag = f"r={r_est:+.03f} [{lo:+.03f}, {hi:+.03f}]\np(.10)={p10:.3f}, p(.20){p20_text}"
+        ax.text(max(hi + 0.012, 0.214), yp, tag, va="center", fontsize=7.1, color="#222222")
 
     ax.set_yticks(y_pos)
     ax.set_yticklabels([x[0] for x in tost_items], fontsize=7.8)
-    ax.set_xlim(-0.23, 0.36)
+    ax.set_xlim(-0.23, 0.50)
     ax.set_ylim(-0.55, len(tost_items) - 0.15)
-    ax.set_xlabel("Residualized Partial Pearson r (90% Equivalence CI)")
-    ax.set_title("A. Observational IPD TOST Equivalence Bounds (Exp 10A)", fontsize=9.2, fontweight="bold")
+    ax.set_xlabel("Partial correlation (90% interval)")
+    ax.set_title("A. Observational associations and equivalence tests", fontsize=9.2, fontweight="bold")
     ax.legend(frameon=True, facecolor="white", edgecolor="none", framealpha=0.90, loc="upper left", fontsize=6.9)
 
     # Panel B: Arm 10B Study-Unique Metapsy Open-RCT REML+HKSJ Forest Plot
     ax = axes[1]
     st = arm_b["strata_reml_hksj"]
     forest_rows = [
-        ("Anxiety CBT vs Waitlist", st["anxiety_cbt_waitlist"], "#c0392b"),
-        ("Anxiety CBT vs CAU / Placebo", st["anxiety_cbt_non_waitlist"], "#2980b9"),
-        ("Anxiety CBT (Low RoB + Non-WL)", st["anxiety_cbt_low_rob_non_waitlist"], "#1f4e79"),
-        ("Depression CBT vs Waitlist", st["depression_cbt_waitlist"], "#c0392b"),
-        ("Depression CBT vs CAU / Other", st["depression_cbt_non_waitlist"], "#2980b9"),
-        ("Depression CBT (Low RoB + Non-WL)", st["depression_cbt_low_rob_non_waitlist"], "#1f4e79"),
-        ("Depression Low-RoB: CBT (all ctrl)", st["depression_cbt_low_rob"], "#16a085"),
-        ("Depression Low-RoB: Behav. Activ.", st["depression_bat_low_rob"], "#27ae60"),
-        ("Transdiagnostic CBT (Low RoB)", st["transdiagnostic_cbt_low_rob"], "#8e44ad"),
+        ("Anxiety, waitlist", st["anxiety_cbt_waitlist"], "#c0392b"),
+        ("Anxiety, other controls", st["anxiety_cbt_non_waitlist"], "#2980b9"),
+        ("Anxiety (low risk, no waitlist)", st["anxiety_cbt_low_rob_non_waitlist"], "#1f4e79"),
+        ("Depression, waitlist", st["depression_cbt_waitlist"], "#c0392b"),
+        ("Depression, other controls", st["depression_cbt_non_waitlist"], "#2980b9"),
+        ("Depression (low risk, no waitlist)", st["depression_cbt_low_rob_non_waitlist"], "#1f4e79"),
+        ("Depression, low risk, CBT", st["depression_cbt_low_rob"], "#16a085"),
+        ("Depression, low risk, activation", st["depression_bat_low_rob"], "#27ae60"),
+        ("Transdiagnostic CBT (low risk)", st["transdiagnostic_cbt_low_rob"], "#8e44ad"),
     ]
     yp_b = np.arange(len(forest_rows))[::-1]
     ax.axvline(0.0, color="#444444", lw=0.8, ls="--")
@@ -1150,13 +1151,15 @@ def render_figure(arm_a: dict[str, Any], arm_b: dict[str, Any]) -> None:
 
     ax.set_yticks(yp_b)
     ax.set_yticklabels([x[0] for x in forest_rows], fontsize=7.8)
-    ax.set_xlim(-0.08, 1.85)
+    # Include the lower whisker of every stored interval, even when it crosses zero.
+    lower = min(row["ci95_hksj"][0] for _, row, _ in forest_rows)
+    upper = max(row["ci95_hksj"][1] for _, row, _ in forest_rows)
+    ax.set_xlim(min(-0.08, lower - 0.08), max(1.85, upper + 0.80))
     ax.set_ylim(-0.6, len(forest_rows) - 0.3)
-    ax.set_xlabel("Pooled Hedges' g (REML + 95% HKSJ CI, study-unique)")
-    ax.set_title("B. Open Metapsy RCT Comparator & RoB Sensitivity (Exp 10B)", fontsize=9.2, fontweight="bold")
+    ax.set_xlabel("Pooled Hedges’ g (95% interval)")
+    ax.set_title("B. Trial effects by comparator and risk of bias", fontsize=9.2, fontweight="bold")
 
-    fig.subplots_adjust(wspace=0.68)
-    fig.savefig(FIG_OUT, bbox_inches="tight")
+    fig.savefig(FIG_OUT, bbox_inches="tight", metadata={"CreationDate": None})
     plt.close(fig)
 
 
@@ -1211,4 +1214,11 @@ def main() -> None:
 
 
 if __name__ == "__main__":
-    main()
+    if sys.argv[1:] == ["--figure-only"]:
+        saved = json.loads((RESULTS_DIR / "public_sensitivity_summary.json").read_text())
+        render_figure(saved["arm10a_observational_ipd_sensitivity"],
+                      saved["arm10b_metapsy_open_rct_sensitivity"])
+    elif sys.argv[1:]:
+        raise SystemExit("Usage: run_public_sensitivity_checks.py [--figure-only]")
+    else:
+        main()

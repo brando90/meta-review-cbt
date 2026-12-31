@@ -37,3 +37,5 @@ python3 -m unittest experiments/10_public_rct_and_ipd_sensitivity_checks_start_2
 ```
 
 As of 12-30-2026, the stored low-risk anxiety subgroup without waitlists contains three trials, g = 0.288 (95% interval −0.458 to 1.033). The indirect comparison with activation did not test equivalence. These clarifications use the original [analysis output](results/public_sensitivity_summary.json).
+
+The 12-30-2026 figure revision stacks the panels and extends the horizontal axis to show the entire three-study interval. Rebuild from the saved estimates without fitting models by running `python3 experiments/10_public_rct_and_ipd_sensitivity_checks_start_29Dec2026/scripts/run_public_sensitivity_checks.py --figure-only`.
