@@ -12,6 +12,8 @@
 
 **#1 blocker experiment [p 8/10]** Independently duplicate the appraisal of the 48-review register against source documents. Record item-level reasons, disagreements, the three final ROBIS questions and the effect of adjudication on each of the ten conclusions. Keep a review unresolved if its text is inaccessible. Reconsider readiness when all 48 dispositions are explicit, both raters have assessed each accessible source, and every changed conclusion is reconciled. These are project criteria for confidence. They are not journal requirements. Clinical review and author approval remain pending.
 
+[Experiment 14](experiments/14_supplement_credit_start_30Dec2026/PREREG.md) checks whether the two exclusion supplements credited in the executive and component analyses actually identify omitted studies.
+
 ## Ranked evidence and experiments
 
 We rank work by its effect on the current interpretation. Brackets give 95% confidence intervals for effect estimates. Counts, document checks and logical bounds have no sampling interval or p-value. Commit links identify the source milestone. The [12-30-2026 correction](https://github.com/brando90/meta-review-cbt/commit/88ee1f69acff414958630b2804e262a057821985) aligns the anxiety subgroup with the original analysis file and figure.
