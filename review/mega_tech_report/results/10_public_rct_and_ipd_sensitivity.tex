@@ -2,14 +2,25 @@
 %% result-date: 12-29-2026
 %% result-time: 19:35
 %% experiment: 10_public_rct_and_ipd_sensitivity_checks_start_29Dec2026
-%% headline: Pre-registered (2f77c53): 4/4 adult IPD models TOST-equivalent within $|r|$<0.20 ($p_{\text{Holm}}\le$1.04e-4) \& overlap-weighted null ($p_{\text{Holm}}$=1.000); across 394 unique Metapsy CBT RCTs, waitlist (+0.35/+0.36 g) and non-low-RoB (+0.21 g) were associated with larger effects. The indirect comparison with activation was inconclusive (+0.08 g, p=.60) and 7-disorder CBT response averages 40.0\% (k=271).
+%% headline: Four observational models met a partial-correlation margin of 0.20. Estimates were larger against waitlists. The indirect contrast with activation was inconclusive.
 
-\subsection*{Bottom line}
-Under pre-registration locked on \texttt{origin/main} at commit \texttt{2f77c53} before execution, Arm 10A shows across $N=1{,}401$ ($n=1{,}252$) adult observational IPD records that all four executive-planning and ADHD-productivity models achieve Two One-Sided Tests (TOST) equivalence within $|\text{partial } r|<0.20$ ($p_{\text{TOST, Holm}}\le 1.04\times 10^{-4}$); within-iCBT planning rules out slopes $\ge 0.10$ outcome SDs ($90\%$ HC3 CI $[-0.009, +0.086]$ SD) while between-arm interactions retain $0.171$--$0.215$ SD $90\%$ bounds and remain null under overlap weighting ($\max|\text{SMD}|\le 7.0\times 10^{-7}$, $p_{\text{Holm}}=1.000$), bottom-quartile ($\le P_{25}$) tail tests ($p_{\text{Holm}}=1.000$), and Two-Step QC ($705/781$). Arm 10B reanalyzes six SHA-256-verified ODC-By-1.0 Metapsy RCT databases at one observation per study ($\rho=0.50$), showing larger estimates against waitlists in anxiety ($k=135$, $\Delta g=+0.360$ $[+0.141, +0.580]$, $p_{\text{Holm}}=.0044$) and depression ($k=259$, $\Delta g=+0.353$ $[+0.171, +0.534]$, $p_{\text{Holm}}=.00064$), Low-RoB attenuation ($k=394$, $\Delta g=-0.212$ $[-0.360, -0.064]$, $p_{\text{Holm}}=.0104$; WL-adjusted $-0.165$, $p=.026$), Low-RoB depression CBT vs.\ behavioral activation contrast ($k=120$, $\Delta g=+0.077$ $[-0.216, +0.370]$, $p_{\text{Holm}}=.604$), moderate surviving Low-RoB Non-WL depression CBT efficacy ($k=66$, $g=0.587$ $[0.415, 0.759]$), and $40.0\%$ ($[36.9\%, 43.2\%]$, $k=271$ unique studies / $275$ pairs across $7$ disorders, $4{,}819/12{,}271$) pooled CBT response ($60.0\%$ non-response).
+\subsection*{Observational cohorts}
+We fixed the plan at \texttt{2f77c53}. Of 1,401 adult records, 1,252 contributed
+to the primary models. All four tests of equivalence met the margin
+$|\text{partial }r|<0.20$ (Holm-adjusted $p\le 1.04\times 10^{-4}$).
+One met 0.10. For planning within internet CBT, the standardized
+slope had a 90\% interval of $[-0.009,0.086]$. The between-treatment
+intervals allowed interactions of 0.171--0.215 outcome standard deviations.
+Overlap weighting and bottom-quartile tests detected no interactions.
+In the planning cohort, 705 of 781 passed both quality checks.
 
-As of 12-30-2026, the stored restricted anxiety estimate is $g=0.288$ ($95\%$ interval $[-0.458,1.033]$, three trials). Descriptive strata count each trial once within a stratum. For moderator regressions a trial with both comparators contributes only its non-waitlist comparison. The contrast with activation is indirect and does not test equivalence.
+\subsection*{Randomized trials}
+We combined outcomes within trials from six Metapsy databases assuming
+a correlation of 0.50. In 66 low-risk depression trials without
+waitlists, $g=0.59$ (95\% CI $[0.41,0.76]$). The 95\% prediction
+interval for another trial was $[-0.61,1.79]$. Three corresponding anxiety trials
+gave $g=0.29$ $[-0.46,1.03]$. The contrasts below compare sets of trials.
 
-\subsection*{Results}
 \begin{center}
 \small
 \begin{tabular}{@{}lrrlr@{}}
@@ -23,16 +34,23 @@ CBT vs.\ activation, indirect & 120 & 0.077 & $[-0.216,0.370]$ & .604\\
 \bottomrule
 \end{tabular}
 \end{center}
-The comparator analyses included 97 waitlist and 38 other anxiety trials,
+Mixed-control trials contributed their non-waitlist contrasts only to the
+comparator regressions. These included 97 waitlist and 38 other anxiety trials,
 and 108 waitlist and 151 other depression trials. The risk comparison
 included 119 low-risk trials and 275 others. Excluding two shared trials
-left 101 CBT and 19 activation trials for the indirect contrast. In a
-separate set, pooled response was 40.0\% for CBT and 14.5\% for controls.
+left 101 CBT and 19 activation trials for the indirect contrast. Across
+271 CBT trials with 275 study-by-disorder records, pooled response was
+40.0\% $[36.9\%,43.2\%]$. Raw counts were 4,819 responders among 12,271 patients.
+
+
+Extrapolation to zero standard error gave $g=0.17$ $[-0.003,0.35]$ in anxiety
+and $g=0.18$ $[0.03,0.33]$ in depression across the full sets of trials.
+If true effects vary with study size, this adjustment may underestimate benefit.
 
 \subsection*{Interpretation and reproduction}
 The cohorts were observational. The trial comparison does not identify
 individual moderators. The Python analyses used restricted maximum
-likelihood and robust intervals. All five tests passed, with no new spend.
+likelihood and robust intervals. All six tests passed, with no new spend.
 \href{https://github.com/brando90/meta-review-cbt/blob/main/experiments/10_public_rct_and_ipd_sensitivity_checks_start_29Dec2026/results.md}{Results}
 \quad\href{https://github.com/brando90/meta-review-cbt/commit/2f77c53fac8142e7f74b39985be2243f3d21494f}{Plan}
 \quad\href{https://docs.google.com/document/d/1hAh87FjF-ZFVRwlvQUYx4bcy2Qj8Sc4Zn0KptOFiS6c/edit}{Companion document}

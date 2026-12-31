@@ -2,7 +2,7 @@
 """Deterministic repository-wide number, citation, overfull, privacy, and BibTeX verifier.
 
 Cross-checks exact empirical figures dynamically against:
-  - experiments/{07,08,09,10,11}/results/*.json
+  - experiments/{07,08,09,10,11}/results/*.json and experiment 12 coverage.json
   - latex/main.tex, latex/sections/*.tex, latex/tables/tab_amstar2_robis.tex, latex/main.log
   - deep-research/references.bib
   - README.md, review/venue.md, review/HONEST_VENUE_READINESS_ASSESSMENT_12-{28,29}-2026.md
@@ -99,6 +99,18 @@ def check_manuscript_sections(
                    else f"$k={k}$, $g={g:.2f}$", "restricted_trials")
         require_in("latex/sections/07-evidence.tex", f"$g={g:.2f}$ $[{lo:.2f}, {hi:.2f}]$", "restricted_interval")
         require_in("latex/cpr/review.tex", f"$g={g:.2f}$, 95\\% CI $[{lo:.2f},{hi:.2f}]$", "short_interval")
+    trials = e10["arm10b_metapsy_open_rct_sensitivity"]
+    prediction = s10["depression_cbt_low_rob_non_waitlist"]["pi95"]
+    for path in ("latex/sections/07-evidence.tex", "latex/cpr/review.tex"):
+        require_in(path, f"$[{prediction[0]:.2f},{prediction[1]:.2f}]$", "prediction_interval")
+        for disorder in ("anxiety", "depression"):
+            pet = trials["small_study_egger_pet"][disorder + "_cbt"]
+            lower, upper = pet["pet_ci95"]
+            digits = 3 if abs(lower) < .01 else 2
+            require_in(path, f"$g={pet['pet_intercept_g_at_se0']:.2f}$ "
+                       f"(95\\% CI $[{lower:.{digits}f},{upper:.2f}]$)", "pet_interval")
+            mantissa, exponent = f"{pet['egger_p_value']:.1e}".split("e")
+            require_in(path, f"$p={mantissa}\\times 10^{{{int(exponent)}}}$", "egger_p")
     for tok in [
         f"$k={c10['H10B_1_anxiety_waitlist_inflation']['k_unique_studies']}$",
         f"$\\Delta g=+{c10['H10B_1_anxiety_waitlist_inflation']['delta_g_waitlist_minus_nonwl']:.2f}$",
@@ -205,6 +217,7 @@ def verify_all(override_texts: dict[str, str] | None = None) -> dict[str, int]:
     e10 = load_json("experiments/10_public_rct_and_ipd_sensitivity_checks_start_29Dec2026/results/public_sensitivity_summary.json")
     e11 = load_json("experiments/11_cpr_50page_pruning_and_split_blueprint_start_29Dec2026/results/pruning_split_metrics.json")
 
+    e12 = load_json("experiments/12_review_coverage_and_cpr_build_start_30Dec2026/coverage.json")
     checks = 0
     errors: list[str] = []
 
@@ -216,6 +229,19 @@ def verify_all(override_texts: dict[str, str] | None = None) -> dict[str, int]:
 
     checks += check_tex_and_bib(read_rel, e11, errors)
     check_manuscript_sections(require_in, e07, e09, e10)
+    reasons = len(e12['by_reason'])
+    coverage = e12['coverage']
+    overall = e12['overall']
+    for token in (
+        f"{overall['joint']['lower']}/{overall['primary']} primary syntheses",
+        f"{len(coverage['joint']['observed'])}/{reasons} reasons",
+        f"{len(coverage['joint_explicit']['observed'])}/{reasons} under explicit credit",
+        f"Best case {len(coverage['joint']['possible'])}/{reasons}",
+    ):
+        require_in("README.md", token, "coverage")
+    for path in ("latex/sections/11-moderators.tex", "latex/cpr/review.tex"):
+        require_in(path, "44 older adults", "pilot_size")
+        require_in(path, "predicted neither", "pilot_outcomes")
     checks += check_docs_and_privacy(read_rel, require_in, e09, e10, e11, errors)
 
     if errors:
@@ -231,6 +257,10 @@ def run_negative_mutation_self_test() -> int:
         ("latex/sections/12-nonresponse.tex", "$40.0\\%$ (95\\% HKSJ CI $[36.9\\%, 43.2\\%]$", "$59.9\\%$ (95\\% HKSJ CI $[36.9\\%, 43.2\\%]$"),
         ("latex/sections/07-evidence.tex", "$k=3$ low-risk non-waitlist", "$k=4$ low-risk non-waitlist"),
         ("latex/cpr/review.tex", "[-0.46,1.03]", "[-0.08,0.61]"),
+        ("latex/cpr/review.tex", "[-0.003,0.35]", "[0.003,0.35]"),
+        ("latex/sections/07-evidence.tex", "[-0.61,1.79]", "[0.61,1.79]"),
+        ("latex/cpr/review.tex", "predicted neither", "predicted both"),
+        ("README.md", "Best case 9/10", "Best case 10/10"),
         ("latex/main.tex", "Draft 4.6", "Draft 4.4"),
     ]
     caught = 0

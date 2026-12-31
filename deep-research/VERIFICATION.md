@@ -2,7 +2,13 @@
 
 **Doc link:** <https://github.com/brando90/meta-review-cbt/blob/main/deep-research/VERIFICATION.md>
 
-**TLDR:** Bibliographic identity checks and claim-content checks are separate. Through Draft 4.5 (`12-29-2026`), the bibliography holds `488` entries (`297` unique cited keys, `0` duplicate DOIs, `0` undefined citations/`\citegap`), combining the Draft 4.1 45-candidate receipt inventory with Draft 4.2 (`3`), Draft 4.3 (`13`), Draft 4.4 (`11` new + `1` consolidated `wettstein2026qol`), and Draft 4.5 (`3` new methodological entries) Crossref-verified additions alongside `35/48` (`72.9%`) full-text-inspected systematic reviews across `10/10` (`R1–R10`) failure domains in Experiment 09.
+**TLDR:** Bibliographic identity checks and claim-content checks are separate. Through Draft 4.6 (`12-30-2026`), the bibliography holds `488` entries (`297` unique cited keys, `0` duplicate DOIs, `0` undefined citations/`\citegap`), combining the Draft 4.1 45-candidate receipt inventory with Draft 4.2 (`3`), Draft 4.3 (`13`), Draft 4.4 (`11` new + `1` consolidated `wettstein2026qol`), and Draft 4.5 (`3` new methodological entries) Crossref-verified additions alongside `35/48` (`72.9%`) full-text-inspected systematic reviews across `10/10` (`R1–R10`) failure domains in Experiment 09.
+
+## Draft 4.6, 12-30-2026
+
+The bibliography is unchanged. The named draft cites 297 keys. The anonymous copy cites 112, including all 110 planned keys. We rechecked [Johnco et al.](https://pubmed.ncbi.nlm.nih.gov/24828838/) against Crossref and the published abstract. The pilot distinguishes distress relief and therapist ratings from measured skill quality after treatment and overall outcome. See the [source record](sources/ef.md).
+
+[Experiment 12](../experiments/12_review_coverage_and_cpr_build_start_30Dec2026/retrieval.csv) separates four additional files, four web renderings and five unresolved texts. [Experiment 13](../experiments/13_exclusion_list_trace_start_30Dec2026/results.md) found two sets of included-study materials and one inaccessible attachment. We matched the two articles in [experiment 14](../experiments/14_supplement_credit_start_30Dec2026/results.md) to Crossref and verified individual excluded studies and reasons in both supplements. The file checks leave the original ratings frozen. The full register still needs independent appraisal.
 
 ## Draft 4.1 clinical-feedback follow-up — 11-08-2026
 

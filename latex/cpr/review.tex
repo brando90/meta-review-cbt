@@ -62,6 +62,8 @@ critical items of A MeaSurement Tool to Assess systematic Reviews (AMSTAR~2)
 and the four concern domains of Risk of Bias in Systematic Reviews (ROBIS)
 \citep{shea2017amstar2,whiting2016robis}. Among the 35, 20 documented
 a prior protocol and eight listed excluded studies or pointed to a supplement.
+A single coding pass assisted by artificial intelligence (AI) produced these
+ratings. No second rater independently appraised the reviews.
 The preliminary overall ROBIS label matched the most concerning domain in
 all 35 records. Phase~3 requires judgments about how limitations affect
 interpretation, relevance and emphasis. We lack separate answers to these
@@ -85,7 +87,12 @@ Six of 33 primary syntheses met the first criterion and 16 met the second.
 All six meeting the first also met the second. They covered five of ten
 explanations (Table~\ref{tab:coverage}). Only executive demands and the
 cognitive component retained coverage if any one qualifying review was
-removed. Requiring explicit documentation left three reviews covering
+removed. This depended on partial credit for one shared review's search
+\citep{matsumoto2024components} and supplement credit for two others.
+We subsequently verified individual exclusions with reasons in Appendix S6
+of \citet{ostinelli2025adultnma} and Supplement 4 of
+\citet{pompoli2018dismantling}. We kept the original coding for both analyses.
+Requiring explicit documentation left three reviews covering
 three explanations. Even if every missing review qualified, coverage could
 reach only nine. All seven primary reviews assigned to effect estimates
 had counts alone recorded for exclusions. Three nonetheless had low
@@ -171,10 +178,11 @@ Neither a study of children with primary anxiety nor one involving autistic
 children found that ADHD consistently predicted poorer CBT response
 \citep{gould2018cbtanxiety,ngcordell2025adhd}.
 
-The distinction between a skill and a package is clearest in older adults.
-Lower flexibility predicted poorer restructuring quality and less relief
-during the exercise, even though overall treatment outcomes were similar
-\citep{johnco2014flex}. In a pilot study, persistent executive difficulty
+In a pilot study of 44 older adults, baseline flexibility predicted
+therapists' ratings of restructuring skill and the relief participants
+reported during restructuring. It predicted neither the measured quality
+of restructuring after treatment nor overall CBT outcome
+\citep{johnco2014flex}. In another pilot, persistent executive difficulty
 accompanied poor response \citep{mohlman2005ef}. A measure taken during
 treatment can itself change with symptoms, however. A review of late-life
 anxiety found little replication of executive predictors
@@ -312,6 +320,7 @@ moderator coefficients compare estimates between sets of trials.
 \begin{table}[!htbp]
 \centering
 \caption{How treatment estimates varied across randomized trials}
+\par\smallskip
 \begingroup
 \small
 \setlength{\tabcolsep}{4pt}
@@ -352,9 +361,20 @@ patterns. In particular, the indirect activation contrast cannot demonstrate
 equivalence.
 
 In 66 low-risk depression trials with controls other than waiting lists,
-CBT retained a moderate benefit ($g=0.59$, 95\% CI $[0.41,0.76]$).
+CBT showed a moderate average benefit ($g=0.59$, 95\% CI $[0.41,0.76]$).
+The 95\% prediction interval for another trial was $[-0.61,1.79]$.
 The corresponding anxiety estimate rested on only three trials
-($g=0.29$, 95\% CI $[-0.46,1.03]$). We consider comparator sensitivity
+($g=0.29$, 95\% CI $[-0.46,1.03]$).
+
+In the full sets of 135 anxiety and 259 depression trials, less precise
+studies reported larger effects (Egger tests, $p=2.7\times 10^{-10}$ and
+$p=1.7\times 10^{-9}$, respectively). We regressed each effect on its
+standard error using inverse-variance weights. Extrapolation to zero
+standard error gave $g=0.17$ (95\% CI $[-0.003,0.35]$) for anxiety
+and $g=0.18$ (95\% CI $[0.03,0.33]$) for depression. If treatments or
+populations differ systematically with study size, extrapolation can
+underestimate benefit. Asymmetry alone cannot identify publication bias.
+We consider comparator sensitivity
 (R3) supported. The size of a causal effect of comparator choice remains
 uncertain.
 
@@ -599,11 +619,22 @@ early would reduce ambiguity about who is missing from follow-up. The
 available evidence does not justify selecting or withholding a treatment
 on the basis of ADHD status or a single executive test.
 
+\section{Limitations}
+
+Our searches were selective. The documentation analysis reuses a single
+set of AI-assisted ratings. Independent appraisal could change which
+explanations have qualifying evidence. The trial comparisons reuse some
+of the same studies, and differences between trials may reflect case mix.
+Our observational cohorts measured planning and self-reported difficulties.
+Neither isolated the effect of adding cognitive restructuring. We cannot
+infer from these cohorts who would benefit from that component.
+
 \section{Conclusion}
 
-CBT retains average benefits under demanding comparisons. Its limits
-include incomplete response, uneven access and uncertainty about how
-change occurs. The most informative next studies will specify where a
+CBT showed an average benefit in low-risk depression trials with
+non-waitlist controls. Estimates varied with study precision, and the
+corresponding anxiety evidence was sparse. Incomplete response, uneven
+access and uncertainty about how change occurs remain important limits. The most informative next studies will specify where a
 person encounters difficulty and manipulate the part of treatment
 expected to address it. In the executive-function case, the decisive
 outcome is whether patients can use what they learned when they need it.

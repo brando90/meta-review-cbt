@@ -2,11 +2,11 @@
 
 **Doc link:** <https://github.com/brando90/meta-review-cbt/blob/main/review/venue.md>
 
-**TLDR:** As of 12-30-2026, we have an actual [34-page double-spaced reading copy](../latex/cpr.pdf) and the [83-page named draft](../latex/main.pdf). Clinical Psychology Review remains the best fit at 6/10. Hold submission pending independent appraisal and clinical review.
+**TLDR:** As of 12-30-2026, we have an actual [35-page double-spaced reading copy](../latex/cpr.pdf) and the [83-page named draft](../latex/main.pdf). Clinical Psychology Review remains the best fit at 6/10. Hold submission pending independent appraisal and clinical review.
 
 ## As of 12-30-2026
 
-The [Clinical Psychology Review guide](https://www.sciencedirect.com/journal/clinical-psychology-review/publish/guide-for-authors) includes tables and references in the ordinary 50 pages. The short build counts every page, keeps all 110 planned sources plus two more, and includes a 195-word abstract, seven keywords, unnumbered headings and clinical implications. [Highlights](../latex/highlights.txt) are separate. Anonymity is an editorial convenience. Prepare the author title page and check final reference style before submission. Refresh the search within three months of actual submission. The current targeted search cannot establish systematic coverage.
+The [Clinical Psychology Review guide](https://www.sciencedirect.com/journal/clinical-psychology-review/publish/guide-for-authors) includes tables and references in the ordinary 50 pages. The short build counts every page, keeps all 110 planned sources plus two more, and includes a 222-word abstract, seven keywords, unnumbered headings and clinical implications. [Highlights](../latex/highlights.txt) are separate. Anonymity is an editorial convenience. Prepare the author title page and check final reference style before submission. Refresh the search within three months of actual submission. The current targeted search cannot establish systematic coverage.
 
 [Perspectives on Psychological Science](https://www.psychologicalscience.org/publications/perspectives/pps-submissions) would require broader theoretical payoff. The 5/10 assessment refers to the present single review. The two-paper plan remains an option for the author. Award assessment is NO. Scores express editorial judgment and carry no acceptance probability.
 

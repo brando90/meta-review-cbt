@@ -26,7 +26,11 @@ def inspect():
             'abstract or keywords')
     require(3 <= len(highlights) <= 5 and all(0 < len(h) <= 85 for h in highlights), 'highlights')
     require('12pt' in source and r'\doublespacing' in source, 'layout')
-    require(r'\section{Clinical implications}' in body, 'missing clinical implications')
+    for heading in ('Clinical implications', 'Limitations', 'Conclusion'):
+        require(r'\section{' + heading + '}' in body, 'missing ' + heading)
+    require('A single coding pass assisted by artificial intelligence' in body
+            and 'No second rater independently appraised' in body, 'missing appraisal disclosure')
+    require('secondary analyses of open datasets' in source, 'missing secondary analysis disclosure')
     require(OUT.read_text() == render(json.loads((HERE / 'coverage.json').read_text())), 'stale table')
     require(all(f'(R{i})' in body for i in range(1, 11)), 'missing narrative judgment')
     plan = json.loads(next(HERE.parent.glob('11_*/results/pruning_split_metrics.json')).read_text())
@@ -51,7 +55,7 @@ def inspect():
                                   r'^Author:[ \t]*\S.*$', info + text + urls, re.I | re.M),
                     'identifying text, metadata or link')
             require(pages <= 50 and 'References' in text, 'inclusive page budget')
-            require('Clinical implications' in text and 'Table 1' in text, 'rendered content')
+            require('Clinical implications' in text and 'Limitations' in text and 'Table 1' in text, 'rendered content')
     return dict(pages=counts, abstract_words=words, keywords=len(keywords),
                 highlight_lengths=[len(h) for h in highlights], references=len(actual),
                 retained=len(planned & actual), additional=sorted(actual-planned))

@@ -6,3 +6,5 @@ plessen2023multiverse	10.1136/bmjment-2022-300626	https://pmc-oa-opendata.s3.ama
 plessen2023multiverse	10.1136/bmjment-2022-300626	https://osf.io/download/75h2c/	c0efcdc1279f937ceacfeb73beb19e272ba4e14081b9f5e7cd3fdc163fc2220f	Raw workbook, Sheet1 column definitions
 carpenter2018cbt	10.1002/da.22728	https://pmc.ncbi.nlm.nih.gov/articles/PMC5992015/bin/NIHMS938007-supplement-Supp_TableS1.docx	unresolved	HTML response instead of document
 carpenter2018cbt	10.1002/da.22728	https://onlinelibrary.wiley.com/doi/suppl/10.1002/da.22728/supinfo/da22728-sup-0001-TableS1.docx	unresolved	Publisher access denied
+carpenter2018cbt	10.1002/da.22728	https://www.ebi.ac.uk/europepmc/webservices/rest/PMC5992015/supplementaryFiles	unresolved	Europe PMC metadata indicates a supplement but the file service returned HTTP 500
+carpenter2018cbt	10.1002/da.22728	https://europepmc.org/articles/PMC5992015/bin/NIHMS938007-supplement-Supp_TableS1.docx	unresolved	Europe PMC attachment returned HTTP 403
