@@ -310,14 +310,6 @@ def short_cell(val: str) -> str:
     return mapping.get(val, val)
 
 
-def compact_rating(rating: str) -> str:
-    r = rating.replace(" [Umbrella]", "\\textsuperscript{$\\dagger$}")
-    r = r.replace("High/Moderate (0 critical flaws)", "High/Mod")
-    r = r.replace("Low (1 critical flaw)", "Low")
-    r = re.sub(r"Critically Low \(\d+ critical flaws\)", "Crit. Low", r)
-    return r
-
-
 def write_latex_table(records: list[dict[str, Any]], cca_res: dict[str, Any]) -> None:
     OUT_TEX.parent.mkdir(parents=True, exist_ok=True)
     ft = [r for r in records if r["access_level"] == "FULL_TEXT_VERIFIED"]
@@ -333,11 +325,11 @@ def write_latex_table(records: list[dict[str, Any]], cca_res: dict[str, Any]) ->
         r"\resizebox{\textwidth}{!}{%",
         r"\begin{tabular}{@{}llccccccccll@{}}",
         r"\toprule",
-        r"Review & Reasons & I2 & I4 & I7 & I9 & I11 & I13 & I15 & ROBIS (D1--D4 / Ph3) & AMSTAR-2 (main / strict) \\ \midrule",
+        r"Review & Reasons & I2 & I4 & I7 & I9 & I11 & I13 & I15 & ROBIS (worst / overall) & Omissions (main / strict) \\ \midrule",
     ]
     for r in ft:
-        s_main = compact_rating(r["amstar2_main"]["rating"])
-        s_str = compact_rating(r["amstar2_strict"]["rating"])
+        s_main = r["amstar2_main"]["critical_flaws"]
+        s_str = r["amstar2_strict"]["critical_flaws"]
         robis_str = f"{r['robis_domain_summary']} / {r['robis_phase3']}"
         reasons_str = r["reasons"].replace(";", ",")
         cite_str = f"\\citet{{{r['bib_key']}}}"
@@ -350,11 +342,11 @@ def write_latex_table(records: list[dict[str, Any]], cca_res: dict[str, Any]) ->
     lines.extend([
         r"\bottomrule",
         r"\end{tabular}}",
-        r"\vspace{3pt}\caption{\textbf{Expanded single-rater AMSTAR-2 critical-domain and ROBIS (D1--D4 plus preliminary Phase~3) audit of 35 core and domain-anchor cited systematic reviews and meta-analyses with verified open-access or PubMed Central full text across all ten failure explanations (R1--R10).} "
-        f"An additional {n_pending} cited core reviews (12 paywalled; 1 PDF-only PMC deposit \\citealp{{Vittengl2007Relapse}}) remain strictly coded \\emph{{Pending Full Text}} rather than scored from abstracts (35 of 48 [72.9\\%] full-text verified). "
+        r"\vspace{3pt}\caption{\textbf{Initial documentation screen for 35 of 48 reviews across ten explanations.} "
+        f"We left {n_pending} unscored at the time of the audit. Omissions count undocumented items under two project rules. Neither count is a formal confidence rating. "
         r"AMSTAR-2 critical domains \citep{shea2017amstar2}: I2 = a priori protocol; I4 = search (\emph{Part.} = Partial Yes, $\ge 2$ databases; \emph{No} = single database); I7 = study-level excluded list (\emph{No*} = PRISMA counts/flowchart only; \emph{Supp*} = main text explicitly cites excluded-study supplement, credited in main and unmet in strict); I9 = primary-study RoB (\emph{Part.} = $\le 4$-criterion subset or observational checklist); I11 = synthesis (\emph{NoMA} = narrative synthesis without meta-analysis, not a critical flaw); I13 = RoB in interpretation; I15 = publication bias. "
         r"\textsuperscript{$\dagger$}Umbrella overviews (\citealp{gosling2025umbrella,leichsenring2022umbrella}). "
-        f"ROBIS reports worst-domain D1--D4 concern alongside single-rater preliminary Phase~3 overall risk of bias \\citep{{whiting2016robis}}. Primary-study Corrected Covered Area \\citep{{pieper2014cca}} is {dep_cca_pct:.2f}\\% (Very High) across open depression efficacy/response/deterioration trial tables and {anx_cca_pct:.2f}\\% (High) across six anxiety/transdiagnostic syntheses.}}\\label{{tab:amstar2}}",
+        f"ROBIS shows the highest concern across D1--D4 alongside the recorded preliminary overall label \\citep{{whiting2016robis}}. Primary-study Corrected Covered Area \\citep{{pieper2014cca}} is {dep_cca_pct:.2f}\\% (Very High) across open depression efficacy/response/deterioration trial tables and {anx_cca_pct:.2f}\\% (High) across six anxiety/transdiagnostic syntheses.}}\\label{{tab:amstar2}}",
         r"\end{table}",
     ])
     OUT_TEX.write_text("\n".join(lines) + "\n")

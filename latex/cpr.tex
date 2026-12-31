@@ -1,0 +1,60 @@
+% Anonymous reading copy. The complete named review is main.tex.
+\documentclass[preprint,12pt,authoryear,letterpaper]{elsarticle}
+\usepackage[utf8]{inputenc}
+\usepackage{geometry}
+\geometry{letterpaper,margin=1in}
+\usepackage{setspace,amsmath,booktabs,graphicx,microtype}
+\usepackage[hidelinks]{hyperref}
+\hypersetup{pdfauthor={},pdftitle={Why does cognitive behavioral therapy fail?}}
+\biboptions{authoryear,round}
+\setcounter{secnumdepth}{0}
+\myfooter[L]{Critical review for discussion}
+% The class adds a trailing space outside its full-width first-page footer.
+\makeatletter
+\def\ps@pprintTitle{\let\@oddhead\@empty\let\@evenhead\@empty
+  \def\@oddfoot{\small\itshape\@elsarticlemyfooter\hfil\thepage}%
+  \let\@evenfoot\@oddfoot}
+\makeatother
+\begin{document}
+\doublespacing
+\begin{frontmatter}
+\title{Why Does Cognitive Behavioral Therapy Fail? Ten Explanations and a Test Case in Adult ADHD}
+\begin{abstract}
+% Problem and distinction between package and component effects.
+A person may complete cognitive behavioral therapy (CBT) without improving,
+recover and later relapse, or leave before receiving the intended treatment.
+Each outcome calls for a different explanation. We critically review ten
+accounts of treatment failure, using executive function in adults with
+attention-deficit/hyperactivity disorder (ADHD) as a test case.
+% Scope and evidence.
+We examined selected reviews, component trials and open datasets. Of 48
+reviews in a targeted audit, 35 had full-text records. All ten explanations
+had some coverage, but only five had a primary synthesis meeting both
+prespecified documentation criteria. Across 66 depression trials with low
+risk of bias and controls other than waiting lists, the mean standardized
+benefit was 0.59 (95\% confidence interval 0.41 to 0.76). In a separate set
+of 271 trials, the pooled proportion meeting response criteria was 40.0\%.
+% Implications and limits.
+Evidence for the incremental benefit of restructuring varied by comparison.
+Two observational cohorts constrained the size of several associations
+between executive measures and outcomes, while leaving the effects of
+specific components unresolved. We propose testing whether executive
+demands affect the acquisition and use of a skill even when overall
+symptom change is similar. Such tests require randomization, direct measures
+of skill use and follow-up outside treatment.
+\end{abstract}
+\begin{keyword}
+cognitive behavioral therapy \sep cognitive restructuring \sep executive function \sep adult ADHD \sep non-response \sep treatment moderators \sep critical review
+\end{keyword}
+\end{frontmatter}
+\input{cpr/review}
+\section{Declarations}
+No funding or competing interests were reported. This is a theoretical
+review. Search records, extraction notes and analysis code accompany the
+full draft. Generative artificial intelligence assisted retrieval, evidence
+coding, drafting and checking. The authors must verify the extractions and
+interpretations before submission.
+\clearpage
+\bibliographystyle{elsarticle-harv}
+\bibliography{../deep-research/references}
+\end{document}

@@ -9,11 +9,17 @@
 \hypersetup{pdfauthor={Brando Miranda}}
 \biboptions{authoryear,round}
 \journal{Clinical Psychology Review}
-\myfooter[L]{Draft 4.5: for feedback, not submitted.}
+\myfooter[L]{Draft 4.6 for feedback. Not submitted.}
 
 \usepackage{xcolor}
 \newcommand{\citegap}[1]{\textcolor{red}{[CITE: #1]}}
 
+% The class adds a trailing space outside its full-width first-page footer.
+\makeatletter
+\def\ps@pprintTitle{\let\@oddhead\@empty\let\@evenhead\@empty
+  \def\@oddfoot{\small\itshape\@elsarticlemyfooter\hfil\thepage}%
+  \let\@evenfoot\@oddfoot}
+\makeatother
 \begin{document}
 \begin{frontmatter}
 \title{Why Does CBT Fail? A Critical Review of Ten Proposed Explanations, with Executive Function and Adult ADHD as a Test Case}
@@ -54,7 +60,7 @@ cognitive behavioral therapy \sep cognitive restructuring \sep executive functio
 \textbf{Competing interests:} none declared.
 \textbf{Author note:} this is a theoretical critical review by a non-clinician; it is not medical advice.
 \textbf{Data and materials:} search, bibliographic and source-check records are in the public repository at \url{https://github.com/brando90/meta-review-cbt}.
-\textbf{Generative artificial intelligence (AI) assistance:} generative AI tools assisted literature retrieval, drafting and checking.
+\textbf{Generative artificial intelligence (AI) assistance:} generative AI tools assisted literature retrieval, evidence coding, drafting and checking.
 Author verification is required before submission.
 
 \bibliographystyle{elsarticle-harv}

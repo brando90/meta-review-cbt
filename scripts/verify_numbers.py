@@ -32,8 +32,8 @@ def check_tex_and_bib(read_rel: Callable[[str], str], e11: dict, errors: list[st
     checks = 0
     main_tex = read_rel("latex/main.tex")
     checks += 1
-    if "Draft 4.5: for feedback, not submitted." not in main_tex:
-        errors.append("[main_footer] Missing Draft 4.5 footer in latex/main.tex")
+    if "Draft 4.6 for feedback. Not submitted." not in main_tex:
+        errors.append("[main_footer] Missing Draft 4.6 footer in latex/main.tex")
     kw_m = re.search(r"\\begin\{keyword\}(.*?)\\end\{keyword\}", main_tex, re.S)
     checks += 1
     if not kw_m:
@@ -58,7 +58,7 @@ def check_tex_and_bib(read_rel: Callable[[str], str], e11: dict, errors: list[st
         errors.append("[latex_log] Undefined references in latex/main.log")
     body_overfulls = [
         ln for ln in log_txt.splitlines()
-        if ln.startswith("Overfull \\hbox") and "while \\output is active" not in ln
+        if ln.startswith("Overfull ")
     ]
     if body_overfulls:
         errors.append(f"[latex_log] Body Overfull hboxes found: {body_overfulls}")
@@ -91,6 +91,14 @@ def check_manuscript_sections(
     c10 = e10["arm10b_metapsy_open_rct_sensitivity"]["confirmatory_holm4"]
     s10 = e10["arm10b_metapsy_open_rct_sensitivity"]["strata_reml_hksj"]
     r10 = e10["arm10b_metapsy_open_rct_sensitivity"]["response_rates_8disorders"]
+    for disorder in ("anxiety", "depression"):
+        est = s10[f"{disorder}_cbt_low_rob_non_waitlist"]
+        k, g = est["k"], est["pooled_g"]
+        lo, hi = est["ci95_hksj"]
+        require_in("latex/sections/07-evidence.tex", f"$k={k}$ low-risk non-waitlist" if disorder == "anxiety"
+                   else f"$k={k}$, $g={g:.2f}$", "restricted_trials")
+        require_in("latex/sections/07-evidence.tex", f"$g={g:.2f}$ $[{lo:.2f}, {hi:.2f}]$", "restricted_interval")
+        require_in("latex/cpr/review.tex", f"$g={g:.2f}$, 95\\% CI $[{lo:.2f},{hi:.2f}]$", "short_interval")
     for tok in [
         f"$k={c10['H10B_1_anxiety_waitlist_inflation']['k_unique_studies']}$",
         f"$\\Delta g=+{c10['H10B_1_anxiety_waitlist_inflation']['delta_g_waitlist_minus_nonwl']:.2f}$",
@@ -164,7 +172,7 @@ def check_docs_and_privacy(
         f"`{e11['option_a_single_paper_cpr_50page_trim']['retained_primary_anchor_keys_count']}` retained",
         "venue_anchors_sync",
     )
-    require_in("review/claim_evidence_map.md", "# Claim-by-claim evidence map (Draft 4.5)", "claim_map_header")
+    require_in("review/claim_evidence_map.md", "# Claim-by-claim evidence map (Draft 4.6)", "claim_map_header")
 
     # AGENTS.md Hard Rule 4: ensure unconfirmed prospective collaborator names do not appear in review docs
     # (checked via SHA-256 bigram hashes so literal names never appear in this script either)
@@ -221,7 +229,9 @@ def run_negative_mutation_self_test() -> int:
         ("latex/sections/07-evidence.tex", "$p_{\\text{Holm}}=.0044$", "$p_{\\text{Holm}}=.0440$"),
         ("latex/sections/11-moderators.tex", "$705/781$ passing", "$758/781$ passing"),
         ("latex/sections/12-nonresponse.tex", "$40.0\\%$ (95\\% HKSJ CI $[36.9\\%, 43.2\\%]$", "$59.9\\%$ (95\\% HKSJ CI $[36.9\\%, 43.2\\%]$"),
-        ("latex/main.tex", "Draft 4.5", "Draft 4.4"),
+        ("latex/sections/07-evidence.tex", "$k=3$ low-risk non-waitlist", "$k=4$ low-risk non-waitlist"),
+        ("latex/cpr/review.tex", "[-0.46,1.03]", "[-0.08,0.61]"),
+        ("latex/main.tex", "Draft 4.6", "Draft 4.4"),
     ]
     caught = 0
     for rel, orig, bad in mutations:

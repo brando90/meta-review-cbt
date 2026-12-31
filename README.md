@@ -1,6 +1,6 @@
 # meta-review-cbt
 
-Experiment 12 tests whether the ten explanations retain review coverage under stricter documentation criteria and whether the entire argument fits a 50-page paper.
+Experiment 12 tests whether the ten explanations retain review coverage under stricter documentation criteria and whether the entire argument fits a 50-page paper. Experiment 13 checks the exclusion documentation behind the finding for comparator and measurement bias.
 
 **Doc link:** <https://github.com/brando90/meta-review-cbt/blob/main/README.md>
 
