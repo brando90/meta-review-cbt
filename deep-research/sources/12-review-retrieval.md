@@ -22,3 +22,7 @@ We refer to the [seven AMSTAR 2 critical domains](https://www.bmj.com/content/35
 | Vittengl 2007 PARTIAL viewer | Adult depression, MEDLINE and PsycINFO. Appendix gives examples of exclusions. Full list and protocol unverified. | Effect coding described. Duplicate extraction and formal bias tool unverified. | Random effects with one estimate per study per analysis. Unpublished work excluded. Formal publication-bias check unverified. | Data limitations acknowledged. Relapse after initial benefit and lack of initial response require different denominators. |
 
 Young, Knouse, Fernandez, Rozental and Carlucci remain PARTIAL with no full-text judgments. The ledger retains unsuccessful routes. The frozen analysis continues to treat all 13 as unknown.
+
+## As of 12-30-2026, exclusion-list follow-up
+
+[Experiment 13 source log](../../experiments/13_exclusion_list_trace_start_30Dec2026/results.md) and [receipts](../../experiments/13_exclusion_list_trace_start_30Dec2026/receipts.tsv). Cuijpers 2023 (10.1002/wps.21069) VERIFIED supporting files and Plessen 2023 (10.1136/bmjment-2022-300626) VERIFIED supplemental PDF and workbook structure. Both describe included studies. Carpenter 2018 (10.1002/da.22728) PARTIAL because the full article describes the attachment but the document itself was unavailable. We did not infer exclusion-list absence from inaccessibility.

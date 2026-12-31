@@ -1,34 +1,38 @@
-%% title: Pre-Registered Public-Dataset IPD Equivalence (TOST) \& Open Metapsy RCT Sensitivity Suite (12-29-2026)
+%% title: Observational cohorts and randomized trials (12-29-2026)
 %% result-date: 12-29-2026
 %% result-time: 19:35
 %% experiment: 10_public_rct_and_ipd_sensitivity_checks_start_29Dec2026
-%% headline: Pre-registered (2f77c53): 4/4 adult IPD models TOST-equivalent within $|r|$<0.20 ($p_{\text{Holm}}\le$1.04e-4) \& overlap-weighted null ($p_{\text{Holm}}$=1.000); across 394 unique Metapsy CBT RCTs, waitlist (+0.35/+0.36 g) and non-low-RoB (+0.21 g) inflate efficacy while Low-RoB CBT matches Behavioral Activation (+0.08 g, p=.60) and 7-disorder CBT response averages 40.0\% (k=271).
+%% headline: Pre-registered (2f77c53): 4/4 adult IPD models TOST-equivalent within $|r|$<0.20 ($p_{\text{Holm}}\le$1.04e-4) \& overlap-weighted null ($p_{\text{Holm}}$=1.000); across 394 unique Metapsy CBT RCTs, waitlist (+0.35/+0.36 g) and non-low-RoB (+0.21 g) were associated with larger effects. The indirect comparison with activation was inconclusive (+0.08 g, p=.60) and 7-disorder CBT response averages 40.0\% (k=271).
 
 \subsection*{Bottom line}
-Under pre-registration locked on \texttt{origin/main} at commit \texttt{2f77c53} before execution, Arm 10A shows across $N=1{,}401$ ($n=1{,}252$) adult observational IPD records that all four executive-planning and ADHD-productivity models achieve Two One-Sided Tests (TOST) equivalence within $|\text{partial } r|<0.20$ ($p_{\text{TOST, Holm}}\le 1.04\times 10^{-4}$); within-iCBT planning rules out slopes $\ge 0.10$ outcome SDs ($90\%$ HC3 CI $[-0.009, +0.086]$ SD) while between-arm interactions retain $0.171$--$0.215$ SD $90\%$ bounds and remain null under overlap weighting ($\max|\text{SMD}|\le 7.0\times 10^{-7}$, $p_{\text{Holm}}=1.000$), bottom-quartile ($\le P_{25}$) tail tests ($p_{\text{Holm}}=1.000$), and Two-Step QC ($705/781$). Arm 10B reanalyzes six SHA-256-verified ODC-By-1.0 Metapsy RCT databases at one observation per study ($\rho=0.50$), confirming waitlist inflation in anxiety ($k=135$, $\Delta g=+0.360$ $[+0.141, +0.580]$, $p_{\text{Holm}}=.0044$) and depression ($k=259$, $\Delta g=+0.353$ $[+0.171, +0.534]$, $p_{\text{Holm}}=.00064$), Low-RoB attenuation ($k=394$, $\Delta g=-0.212$ $[-0.360, -0.064]$, $p_{\text{Holm}}=.0104$; WL-adjusted $-0.165$, $p=.026$), Low-RoB depression CBT vs.\ Behavioral Activation parity ($k=120$, $\Delta g=+0.077$ $[-0.216, +0.370]$, $p_{\text{Holm}}=.604$), moderate surviving Low-RoB Non-WL depression CBT efficacy ($k=66$, $g=0.587$ $[0.415, 0.759]$), and $40.0\%$ ($[36.9\%, 43.2\%]$, $k=271$ unique studies / $275$ pairs across $7$ disorders, $4{,}819/12{,}271$) pooled CBT response ($60.0\%$ non-response).
+Under pre-registration locked on \texttt{origin/main} at commit \texttt{2f77c53} before execution, Arm 10A shows across $N=1{,}401$ ($n=1{,}252$) adult observational IPD records that all four executive-planning and ADHD-productivity models achieve Two One-Sided Tests (TOST) equivalence within $|\text{partial } r|<0.20$ ($p_{\text{TOST, Holm}}\le 1.04\times 10^{-4}$); within-iCBT planning rules out slopes $\ge 0.10$ outcome SDs ($90\%$ HC3 CI $[-0.009, +0.086]$ SD) while between-arm interactions retain $0.171$--$0.215$ SD $90\%$ bounds and remain null under overlap weighting ($\max|\text{SMD}|\le 7.0\times 10^{-7}$, $p_{\text{Holm}}=1.000$), bottom-quartile ($\le P_{25}$) tail tests ($p_{\text{Holm}}=1.000$), and Two-Step QC ($705/781$). Arm 10B reanalyzes six SHA-256-verified ODC-By-1.0 Metapsy RCT databases at one observation per study ($\rho=0.50$), showing larger estimates against waitlists in anxiety ($k=135$, $\Delta g=+0.360$ $[+0.141, +0.580]$, $p_{\text{Holm}}=.0044$) and depression ($k=259$, $\Delta g=+0.353$ $[+0.171, +0.534]$, $p_{\text{Holm}}=.00064$), Low-RoB attenuation ($k=394$, $\Delta g=-0.212$ $[-0.360, -0.064]$, $p_{\text{Holm}}=.0104$; WL-adjusted $-0.165$, $p=.026$), Low-RoB depression CBT vs.\ behavioral activation contrast ($k=120$, $\Delta g=+0.077$ $[-0.216, +0.370]$, $p_{\text{Holm}}=.604$), moderate surviving Low-RoB Non-WL depression CBT efficacy ($k=66$, $g=0.587$ $[0.415, 0.759]$), and $40.0\%$ ($[36.9\%, 43.2\%]$, $k=271$ unique studies / $275$ pairs across $7$ disorders, $4{,}819/12{,}271$) pooled CBT response ($60.0\%$ non-response).
+
+As of 12-30-2026, the stored restricted anxiety estimate is $g=0.288$ ($95\%$ interval $[-0.458,1.033]$, three trials). Descriptive strata count each trial once within a stratum. For moderator regressions a trial with both comparators contributes only its non-waitlist comparison. The contrast with activation is indirect and does not test equivalence.
 
 \subsection*{Results}
-\FitWidth{\begin{tabular}{@{}l r r r l@{}}
+\begin{center}
+\small
+\begin{tabular}{@{}lrrlr@{}}
 \toprule
-Pre-Registered Arm \& Contrast & Sample / Unique $k$ & Estimate [$95\%$ HKSJ or $90\%$ TOST CI] & Holm $p$ & Pre-Registered Verdict \\ \midrule
-\textbf{10A-A1:} TOST $|\text{partial } r|<0.20$ (\texttt{T1, T2, T5, T6}) & $n=558$--$694$ ($1{,}252$ distinct) & $r \in [-0.013, +0.052]$, all $90\%$ CIs $\subset (-0.20, +0.20)$ & $\le 1.04\times 10^{-4}$ & \textbf{4/4 EQUIVALENT} ($|r|<0.10$: \texttt{T1} $.048$, others $.059$--$.116$) \\
-\textbf{10A-A2:} Overlap-weighted interactions (\texttt{T1, T5, T6}) & $n=694, 558, 558$ & $\max|\text{SMD}|$: $0.206\text{--}0.448 \to \le 7.0\times 10^{-7}$ & $1.000$ ($3/3$) & \textbf{3/3 NULL} after exact baseline balancing \\
-\textbf{10B-H1:} Anxiety CBT Waitlist minus Non-Waitlist & $k=135$ ($97$ WL, $38$ non-WL) & $\Delta g = +0.360$ $[+0.141, +0.580]$ & $0.00444$ & \textbf{CONFIRMED} ($g=0.993$ WL vs.\ $0.616$ non-WL; $0.265$ in $k=4$ Low-RoB non-WL) \\
-\textbf{10B-H2:} Depression CBT Waitlist minus Non-Waitlist & $k=259$ ($108$ WL, $151$ non-WL) & $\Delta g = +0.353$ $[+0.171, +0.534]$ & $0.000640$ & \textbf{CONFIRMED} ($g=0.994$ WL vs.\ $0.649$ non-WL; $0.587$ in $k=66$ Low-RoB non-WL) \\
-\textbf{10B-H3:} Low-RoB minus Non-Low-RoB (Anxiety+Dep CBT) & $k=394$ ($119$ Low, $275$ Non-Low) & $\Delta g = -0.212$ $[-0.360, -0.064]$ & $0.0104$ & \textbf{CONFIRMED} (Waitlist-adjusted $-0.165$ $[-0.309, -0.020]$, $p=.0256$) \\
-\textbf{10B-H4:} Low-RoB Depression CBT minus Behav.\ Activation & $k=120$ ($101$ CBT, $19$ BAT) & $\Delta g = +0.077$ $[-0.216, +0.370]$ & $0.604$ & \textbf{PARITY} (Low-RoB $g=0.667$ CBT vs.\ $0.574$ BAT) \\
-\textbf{10B-Resp:} 7-Disorder CBT Trial Response Rate & $k=271$ ($52$ Low-RoB) & $40.0\%$ $[36.9\%, 43.2\%]$ ($4{,}819/12{,}271$) & --- & Control $14.5\%$ $[13.0\%, 16.1\%]$; Low-RoB CBT $40.3\%$ vs.\ $17.8\%$ ctrl \\
+Study-level contrast & Trials & $\Delta g$ & 95\% interval & Holm $p$\\
+\midrule
+Waitlist vs.\ other, anxiety & 135 & 0.360 & $[0.141,0.580]$ & .00444\\
+Waitlist vs.\ other, depression & 259 & 0.353 & $[0.171,0.534]$ & .00064\\
+Low vs.\ other risk of bias & 394 & $-0.212$ & $[-0.360,-0.064]$ & .0104\\
+CBT vs.\ activation, indirect & 120 & 0.077 & $[-0.216,0.370]$ & .604\\
 \bottomrule
-\end{tabular}}
+\end{tabular}
+\end{center}
+The comparator analyses included 97 waitlist and 38 other anxiety trials,
+and 108 waitlist and 151 other depression trials. The risk comparison
+included 119 low-risk trials and 275 others. Excluding two shared trials
+left 101 CBT and 19 activation trials for the indirect contrast. In a
+separate set, pooled response was 40.0\% for CBT and 14.5\% for controls.
 
-\subsection*{Caveats}
-\begin{itemize}
-  \item Arm 10A cohorts remain observational full-package treatments; Arm 10B analyzes study-level randomized trial outcomes rather than individual-participant executive-function moderators.
-\end{itemize}
-
-\subsection*{Appendix: methods, harness and provenance}
-\begin{itemize}
-  \item \textbf{Harness \& spend:} Pure CPU Python (\texttt{numpy}, \texttt{scipy}, \texttt{pandas}) REML + truncated Knapp--Hartung + Fisher-$z$/HC3 TOST + Li--Morgan--Zaslavsky overlap weights; $0$ LLM calls; $\$0.00$ spend; $5/5$ unit tests PASS.
-  \item \textbf{Canonical records:} \url{https://github.com/brando90/meta-review-cbt/blob/main/experiments/10_public_rct_and_ipd_sensitivity_checks_start_29Dec2026/results.md} and pre-registration commit \texttt{2f77c53}.
-  \item \textbf{Companion Google Doc:} \url{https://docs.google.com/document/d/1hAh87FjF-ZFVRwlvQUYx4bcy2Qj8Sc4Zn0KptOFiS6c/edit}
-\end{itemize}
+\subsection*{Interpretation and reproduction}
+The cohorts were observational. The trial comparison does not identify
+individual moderators. The Python analyses used restricted maximum
+likelihood and robust intervals. All five tests passed, with no new spend.
+\href{https://github.com/brando90/meta-review-cbt/blob/main/experiments/10_public_rct_and_ipd_sensitivity_checks_start_29Dec2026/results.md}{Results}
+\quad\href{https://github.com/brando90/meta-review-cbt/commit/2f77c53fac8142e7f74b39985be2243f3d21494f}{Plan}
+\quad\href{https://docs.google.com/document/d/1hAh87FjF-ZFVRwlvQUYx4bcy2Qj8Sc4Zn0KptOFiS6c/edit}{Companion document}

@@ -2,12 +2,14 @@
 
 **Doc link:** <https://github.com/brando90/meta-review-cbt/blob/main/experiments/README.md>
 
-**TLDR:** Houses all numbered evidence extensions, screening audits, secondary open-data reanalyses, methodological appraisals, and venue blueprints (`00`–`11`) on `main` (never in long-lived branches). For impact ranking and paper placement, see the root [`README.md`](../README.md) Ranked Experiment-Impact Guide and [`LOG.md`](LOG.md).
+**TLDR:** Houses all numbered evidence extensions, screening audits, secondary open-data reanalyses, methodological appraisals, and venue blueprints (`00`–`13`) on `main` (never in long-lived branches). For impact ranking and paper placement, see the root [`README.md`](../README.md) Ranked Experiment-Impact Guide and [`LOG.md`](LOG.md).
 
-## Active & Completed Experiment Folders (`00`–`11`)
+## Active & Completed Experiment Folders (`00`–`13`)
 
 | Folder | Date | Summary |
 |---|---|---|
+| [13_exclusion_list_trace_start_30Dec2026](13_exclusion_list_trace_start_30Dec2026/results.md) | 12-30-2026 | Follow-up on exclusion lists in three reviews. |
+| [12_review_coverage_and_cpr_build_start_30Dec2026](12_review_coverage_and_cpr_build_start_30Dec2026/results.md) | 12-30-2026 | Review documentation, retrieval and two compiled manuscripts. |
 | [`11_cpr_50page_pruning_and_split_blueprint_start_29Dec2026/`](11_cpr_50page_pruning_and_split_blueprint_start_29Dec2026/README.md) | `12-29-2026` | Deterministic Option A (`49 <= 50`p single *CPR* trim, `110` retained anchors, `0` orphaned multi-citation brackets, `5` Highlights `<= 78/85` chars) and Option B (*PoPS* `175`w + *CPR* `39`p/`186`w split) blueprints (`3/3` tests). |
 | [`10_public_rct_and_ipd_sensitivity_checks_start_29Dec2026/`](10_public_rct_and_ipd_sensitivity_checks_start_29Dec2026/README.md) | `12-29-2026` | Pre-registered (`2f77c53`) IPD TOST equivalence / overlap-weighted / bottom-quartile checks (`N=1,401` / `n=1,252`, Two-Step QC `705/781`) + study-unique REML+HKSJ sensitivity suite across `6` ODC-By-1.0 Metapsy open RCT databases (`k=394` anxiety/depression CBT RCTs; `k=271` unique CBT response RCTs across `7` disorders; `5/5` tests). |
 | [`09_oa_amstar2_robis_r1_r10_and_cca_overlap_start_29Dec2026/`](09_oa_amstar2_robis_r1_r10_and_cca_overlap_start_29Dec2026/README.md) | `12-29-2026` | Expanded `35/48` (`72.9%`) open-access/PMC full-text AMSTAR-2 and ROBIS Phase 3 appraisal covering `10/10` reasons `R1–R10` + exact Depression (`19.33%`) and Anxiety (`12.00%`) CCA primary-study overlap matrices (`3/3` tests). |
@@ -21,4 +23,4 @@
 | [`01_1st_principles_evolutionary_argument_against_cbt/`](01_1st_principles_evolutionary_argument_against_cbt/changes_to_paper_based_on_my_evolutionary_argument.md) | `11-08-2026` | Evolutionary-learning boundary analysis (`23` candidate receipts) + shared verification harness (`check_revision.py`, `test_verification_receipts.py`, `7/7` tests). |
 | [`00_including_andreas_emails/`](00_including_andreas_emails/change_to_paper_based_on_her_view.md) | `11-08-2026` | Initial collaborator-outline integration notes (no private correspondence). |
 
-**TLDR-end:** [meta-review-cbt: experiments index] Indexes all `12` numbered workstreams (`00`–`11`) on `main`, with `35/35` deterministic unit tests and `verify_numbers.py --self-test` wired into `make test`.
+**TLDR-end:** [meta-review-cbt: experiments index] Indexes all `12` numbered workstreams (`00`–`13`) on `main`, with `35/35` deterministic unit tests and `verify_numbers.py --self-test` wired into `make test`.
