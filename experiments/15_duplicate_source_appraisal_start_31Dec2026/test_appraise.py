@@ -1,10 +1,12 @@
 """Offline checks for a fixed denominator, reconciliation and sensitivity rules."""
 from pathlib import Path
+import csv
 import sys
 import unittest
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import appraise as audit
+import human_packet
 
 
 class TestAppraisal(unittest.TestCase):
@@ -39,6 +41,14 @@ class TestAppraisal(unittest.TestCase):
         for cell in ['X Wrong item 1', 'Y', 'Y No locator', 'Y Outside 112']:
             with self.assertRaises(ValueError):
                 audit.parse(dict(example, I4=cell), 'test', 100)
+
+    def test_blank_worksheet(self):
+        with (audit.HERE / 'blank_appraisal.csv').open() as stream:
+            header, *rows = csv.reader(stream)
+        self.assertEqual(header, human_packet.IDENTITY + human_packet.FIELDS)
+        self.assertEqual(rows, human_packet.worksheet())
+        self.assertEqual(human_packet.QUESTIONS, audit.FIELDS)
+        self.assertTrue(all(not any(row[2:]) for row in rows))
 
     def test_raw_to_paper(self):
         summary, rows, conflicts = audit.audit()
