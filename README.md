@@ -14,6 +14,8 @@
 
 [Experiment 15](experiments/15_duplicate_source_appraisal_start_31Dec2026/results.md) asked which of the original judgments held up on source inspection. [Experiment 16](experiments/16_adhd_source_discrepancy_start_31Dec2026/results.md) investigated a conflicting estimate and exclusion list in the review shared by the executive and component explanations.
 
+[Experiment 17](experiments/17_human_appraisal_validator_start_31Dec2026/README.md) checks that independent human appraisals and their reconciliation are documented before we reassess the evidence for each proposed explanation for CBT failure.
+
 ## Ranked evidence and experiments
 
 We rank work by its effect on the current interpretation. Brackets give 95% confidence intervals for effect estimates. Counts, document checks and logical bounds have no sampling interval or p-value. Commit links identify the source milestone. The [12-30-2026 correction](https://github.com/brando90/meta-review-cbt/commit/88ee1f69acff414958630b2804e262a057821985) aligns the anxiety subgroup with the original analysis file and figure.
