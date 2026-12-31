@@ -2,6 +2,36 @@
 
 **Doc link:** <https://github.com/brando90/meta-review-cbt/blob/main/experiments/15_duplicate_source_appraisal_start_31Dec2026/CKPT_exp15.md>
 
-**TLDR:** As of 12-31-2026 the [analysis plan](PREREG.md) is ready. No new ratings yet.
+**TLDR:** As of 12-31-2026 two separate reading contexts are extracting the 39 accessible texts.
 
-Read the source files on the local Mac, with two separate model contexts and one coordinating writer. No cluster jobs or paid services. The coordinator owns notices and publication. Stop at 90 minutes. Resume from the frozen register and commit the forms before computing agreement.
+Created: 12-31-2026 01:26 CST
+Last updated: 12-31-2026 01:30 CST
+
+## Goal
+
+Test the original six reviews against two fresh readings and show how every reason fares.
+
+## What ran
+
+Local Mac CPU, Python 3.11, no cluster jobs, no paid calls. Coordinator owns notices, builds and publication. Two Codex contexts own A.tsv and B.tsv. One editor prepared the separate brief. Account routed by coordinator. Usage reset unknown. Extraction bounded at 24 minutes, reserve the remaining time for validation and the requested Stanford Claude review. Overall 90-minute deadline at 02:54 CST.
+
+## Results
+
+39/48 texts prepared, including two overviews. Census, no sampling error estimated.
+
+## Stuck / blocked
+
+Nine sources lack a verifiable complete file. Clinical judgment remains open.
+
+## Next steps
+
+[p 8/10] Check both forms against sources.tsv, freeze them before aggregation, and rebuild all copies.
+
+## Brando to-do
+
+None during the run.
+
+## Log
+
+12-31-2026 01:26 CST -- Locked plan 73b852c after inspecting a68d4d9. Launch notice verified.
+12-31-2026 01:28 CST -- Both extraction contexts started on identical source texts.
