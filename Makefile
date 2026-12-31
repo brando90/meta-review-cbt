@@ -18,6 +18,7 @@ test:
 	python3 -m unittest experiments/09_oa_amstar2_robis_r1_r10_and_cca_overlap_start_29Dec2026/tests/test_exp09_amstar2_robis_cca.py
 	python3 -m unittest experiments/10_public_rct_and_ipd_sensitivity_checks_start_29Dec2026/tests/test_public_sensitivity_checks.py
 	python3 -m unittest experiments/11_cpr_50page_pruning_and_split_blueprint_start_29Dec2026/tests/test_blueprint.py
+	python3 -m unittest experiments/12_review_coverage_and_cpr_build_start_30Dec2026/test_review.py
 	python3 scripts/verify_numbers.py --self-test
 
 clean:

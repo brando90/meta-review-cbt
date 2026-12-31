@@ -1,0 +1,1091 @@
+{
+  "blob": "13e57932f2440bbbc412e1f3ce72d1ccf39d1ffa",
+  "matched_worst": 35,
+  "overall": {
+    "n": 48,
+    "primary": 33,
+    "pending": [
+      "young2020cbt",
+      "knouse2017meta",
+      "cuijpers2017components",
+      "ciharova2021restructuring",
+      "Fernandez2015Dropout",
+      "Swift2012Premature",
+      "springer2018remission",
+      "Vittengl2007Relapse",
+      "Rozental2017Deterioration",
+      "Jonsson2014Harms",
+      "fluckiger2018alliance",
+      "sakiris2019up",
+      "carlucci2021up"
+    ],
+    "seven": {
+      "keys": [
+        "matsumoto2024components",
+        "ostinelli2025adultnma",
+        "pompoli2018dismantling",
+        "Ijaz2018TRD",
+        "williams2020chronicpain",
+        "vanginneken2021primary"
+      ],
+      "lower": 6,
+      "upper": 19
+    },
+    "explicit": {
+      "keys": [
+        "Ijaz2018TRD",
+        "williams2020chronicpain",
+        "vanginneken2021primary"
+      ],
+      "lower": 3,
+      "upper": 16
+    },
+    "robis": {
+      "keys": [
+        "matsumoto2024components",
+        "ostinelli2025adultnma",
+        "kyriacou2023predictors",
+        "pompoli2018dismantling",
+        "cuijpers2023cbtdepression",
+        "carpenter2018cbt",
+        "plessen2023multiverse",
+        "Ijaz2018TRD",
+        "VanDis2020LongTerm",
+        "weston2016autism",
+        "tapp2023id",
+        "williams2020chronicpain",
+        "li2023chinese",
+        "vanginneken2021primary",
+        "etzelmueller2020routine",
+        "robinson2020dose"
+      ],
+      "lower": 16,
+      "upper": 29
+    },
+    "joint": {
+      "keys": [
+        "matsumoto2024components",
+        "ostinelli2025adultnma",
+        "pompoli2018dismantling",
+        "Ijaz2018TRD",
+        "williams2020chronicpain",
+        "vanginneken2021primary"
+      ],
+      "lower": 6,
+      "upper": 19
+    },
+    "joint_explicit": {
+      "keys": [
+        "Ijaz2018TRD",
+        "williams2020chronicpain",
+        "vanginneken2021primary"
+      ],
+      "lower": 3,
+      "upper": 16
+    }
+  },
+  "coverage": {
+    "seven": {
+      "observed": [
+        "R1",
+        "R2",
+        "R4",
+        "R7",
+        "R8"
+      ],
+      "possible": [
+        "R1",
+        "R2",
+        "R4",
+        "R5",
+        "R6",
+        "R7",
+        "R8",
+        "R9",
+        "R10"
+      ],
+      "redundant": [
+        "R1",
+        "R2"
+      ]
+    },
+    "explicit": {
+      "observed": [
+        "R4",
+        "R7",
+        "R8"
+      ],
+      "possible": [
+        "R1",
+        "R2",
+        "R4",
+        "R5",
+        "R6",
+        "R7",
+        "R8",
+        "R9",
+        "R10"
+      ],
+      "redundant": []
+    },
+    "robis": {
+      "observed": [
+        "R1",
+        "R2",
+        "R3",
+        "R4",
+        "R5",
+        "R7",
+        "R8",
+        "R9",
+        "R10"
+      ],
+      "possible": [
+        "R1",
+        "R2",
+        "R3",
+        "R4",
+        "R5",
+        "R6",
+        "R7",
+        "R8",
+        "R9",
+        "R10"
+      ],
+      "redundant": [
+        "R1",
+        "R2",
+        "R3",
+        "R7",
+        "R8",
+        "R9"
+      ]
+    },
+    "joint": {
+      "observed": [
+        "R1",
+        "R2",
+        "R4",
+        "R7",
+        "R8"
+      ],
+      "possible": [
+        "R1",
+        "R2",
+        "R4",
+        "R5",
+        "R6",
+        "R7",
+        "R8",
+        "R9",
+        "R10"
+      ],
+      "redundant": [
+        "R1",
+        "R2"
+      ]
+    },
+    "joint_explicit": {
+      "observed": [
+        "R4",
+        "R7",
+        "R8"
+      ],
+      "possible": [
+        "R1",
+        "R2",
+        "R4",
+        "R5",
+        "R6",
+        "R7",
+        "R8",
+        "R9",
+        "R10"
+      ],
+      "redundant": []
+    }
+  },
+  "by_reason": {
+    "R1": {
+      "n": 7,
+      "primary": 4,
+      "pending": [
+        "young2020cbt",
+        "knouse2017meta"
+      ],
+      "seven": {
+        "keys": [
+          "matsumoto2024components",
+          "ostinelli2025adultnma"
+        ],
+        "lower": 2,
+        "upper": 4
+      },
+      "explicit": {
+        "keys": [],
+        "lower": 0,
+        "upper": 2
+      },
+      "robis": {
+        "keys": [
+          "matsumoto2024components",
+          "ostinelli2025adultnma",
+          "kyriacou2023predictors"
+        ],
+        "lower": 3,
+        "upper": 5
+      },
+      "joint": {
+        "keys": [
+          "matsumoto2024components",
+          "ostinelli2025adultnma"
+        ],
+        "lower": 2,
+        "upper": 4
+      },
+      "joint_explicit": {
+        "keys": [],
+        "lower": 0,
+        "upper": 2
+      }
+    },
+    "R2": {
+      "n": 6,
+      "primary": 4,
+      "pending": [
+        "cuijpers2017components",
+        "ciharova2021restructuring"
+      ],
+      "seven": {
+        "keys": [
+          "matsumoto2024components",
+          "pompoli2018dismantling"
+        ],
+        "lower": 2,
+        "upper": 4
+      },
+      "explicit": {
+        "keys": [],
+        "lower": 0,
+        "upper": 2
+      },
+      "robis": {
+        "keys": [
+          "matsumoto2024components",
+          "pompoli2018dismantling"
+        ],
+        "lower": 2,
+        "upper": 4
+      },
+      "joint": {
+        "keys": [
+          "matsumoto2024components",
+          "pompoli2018dismantling"
+        ],
+        "lower": 2,
+        "upper": 4
+      },
+      "joint_explicit": {
+        "keys": [],
+        "lower": 0,
+        "upper": 2
+      }
+    },
+    "R3": {
+      "n": 8,
+      "primary": 7,
+      "pending": [],
+      "seven": {
+        "keys": [],
+        "lower": 0,
+        "upper": 0
+      },
+      "explicit": {
+        "keys": [],
+        "lower": 0,
+        "upper": 0
+      },
+      "robis": {
+        "keys": [
+          "cuijpers2023cbtdepression",
+          "carpenter2018cbt",
+          "plessen2023multiverse"
+        ],
+        "lower": 3,
+        "upper": 3
+      },
+      "joint": {
+        "keys": [],
+        "lower": 0,
+        "upper": 0
+      },
+      "joint_explicit": {
+        "keys": [],
+        "lower": 0,
+        "upper": 0
+      }
+    },
+    "R4": {
+      "n": 6,
+      "primary": 3,
+      "pending": [
+        "Fernandez2015Dropout",
+        "Swift2012Premature",
+        "springer2018remission"
+      ],
+      "seven": {
+        "keys": [
+          "Ijaz2018TRD"
+        ],
+        "lower": 1,
+        "upper": 4
+      },
+      "explicit": {
+        "keys": [
+          "Ijaz2018TRD"
+        ],
+        "lower": 1,
+        "upper": 4
+      },
+      "robis": {
+        "keys": [
+          "Ijaz2018TRD"
+        ],
+        "lower": 1,
+        "upper": 4
+      },
+      "joint": {
+        "keys": [
+          "Ijaz2018TRD"
+        ],
+        "lower": 1,
+        "upper": 4
+      },
+      "joint_explicit": {
+        "keys": [
+          "Ijaz2018TRD"
+        ],
+        "lower": 1,
+        "upper": 4
+      }
+    },
+    "R5": {
+      "n": 4,
+      "primary": 3,
+      "pending": [
+        "Vittengl2007Relapse"
+      ],
+      "seven": {
+        "keys": [],
+        "lower": 0,
+        "upper": 1
+      },
+      "explicit": {
+        "keys": [],
+        "lower": 0,
+        "upper": 1
+      },
+      "robis": {
+        "keys": [
+          "VanDis2020LongTerm"
+        ],
+        "lower": 1,
+        "upper": 2
+      },
+      "joint": {
+        "keys": [],
+        "lower": 0,
+        "upper": 1
+      },
+      "joint_explicit": {
+        "keys": [],
+        "lower": 0,
+        "upper": 1
+      }
+    },
+    "R6": {
+      "n": 3,
+      "primary": 1,
+      "pending": [
+        "Rozental2017Deterioration",
+        "Jonsson2014Harms"
+      ],
+      "seven": {
+        "keys": [],
+        "lower": 0,
+        "upper": 2
+      },
+      "explicit": {
+        "keys": [],
+        "lower": 0,
+        "upper": 2
+      },
+      "robis": {
+        "keys": [],
+        "lower": 0,
+        "upper": 2
+      },
+      "joint": {
+        "keys": [],
+        "lower": 0,
+        "upper": 2
+      },
+      "joint_explicit": {
+        "keys": [],
+        "lower": 0,
+        "upper": 2
+      }
+    },
+    "R7": {
+      "n": 4,
+      "primary": 4,
+      "pending": [],
+      "seven": {
+        "keys": [
+          "williams2020chronicpain"
+        ],
+        "lower": 1,
+        "upper": 1
+      },
+      "explicit": {
+        "keys": [
+          "williams2020chronicpain"
+        ],
+        "lower": 1,
+        "upper": 1
+      },
+      "robis": {
+        "keys": [
+          "weston2016autism",
+          "tapp2023id",
+          "williams2020chronicpain"
+        ],
+        "lower": 3,
+        "upper": 3
+      },
+      "joint": {
+        "keys": [
+          "williams2020chronicpain"
+        ],
+        "lower": 1,
+        "upper": 1
+      },
+      "joint_explicit": {
+        "keys": [
+          "williams2020chronicpain"
+        ],
+        "lower": 1,
+        "upper": 1
+      }
+    },
+    "R8": {
+      "n": 3,
+      "primary": 3,
+      "pending": [],
+      "seven": {
+        "keys": [
+          "vanginneken2021primary"
+        ],
+        "lower": 1,
+        "upper": 1
+      },
+      "explicit": {
+        "keys": [
+          "vanginneken2021primary"
+        ],
+        "lower": 1,
+        "upper": 1
+      },
+      "robis": {
+        "keys": [
+          "li2023chinese",
+          "vanginneken2021primary"
+        ],
+        "lower": 2,
+        "upper": 2
+      },
+      "joint": {
+        "keys": [
+          "vanginneken2021primary"
+        ],
+        "lower": 1,
+        "upper": 1
+      },
+      "joint_explicit": {
+        "keys": [
+          "vanginneken2021primary"
+        ],
+        "lower": 1,
+        "upper": 1
+      }
+    },
+    "R9": {
+      "n": 8,
+      "primary": 7,
+      "pending": [
+        "fluckiger2018alliance"
+      ],
+      "seven": {
+        "keys": [],
+        "lower": 0,
+        "upper": 1
+      },
+      "explicit": {
+        "keys": [],
+        "lower": 0,
+        "upper": 1
+      },
+      "robis": {
+        "keys": [
+          "etzelmueller2020routine",
+          "robinson2020dose"
+        ],
+        "lower": 2,
+        "upper": 3
+      },
+      "joint": {
+        "keys": [],
+        "lower": 0,
+        "upper": 1
+      },
+      "joint_explicit": {
+        "keys": [],
+        "lower": 0,
+        "upper": 1
+      }
+    },
+    "R10": {
+      "n": 6,
+      "primary": 3,
+      "pending": [
+        "ciharova2021restructuring",
+        "sakiris2019up",
+        "carlucci2021up"
+      ],
+      "seven": {
+        "keys": [],
+        "lower": 0,
+        "upper": 3
+      },
+      "explicit": {
+        "keys": [],
+        "lower": 0,
+        "upper": 3
+      },
+      "robis": {
+        "keys": [
+          "plessen2023multiverse"
+        ],
+        "lower": 1,
+        "upper": 4
+      },
+      "joint": {
+        "keys": [],
+        "lower": 0,
+        "upper": 3
+      },
+      "joint_explicit": {
+        "keys": [],
+        "lower": 0,
+        "upper": 3
+      }
+    }
+  },
+  "reviews": {
+    "matsumoto2024components": {
+      "reasons": [
+        "R1",
+        "R2"
+      ],
+      "matches_worst": true,
+      "status": "primary",
+      "seven": true,
+      "explicit": false,
+      "robis": true,
+      "joint": true,
+      "joint_explicit": false
+    },
+    "ostinelli2025adultnma": {
+      "reasons": [
+        "R1"
+      ],
+      "matches_worst": true,
+      "status": "primary",
+      "seven": true,
+      "explicit": false,
+      "robis": true,
+      "joint": true,
+      "joint_explicit": false
+    },
+    "gosling2025umbrella": {
+      "reasons": [
+        "R1"
+      ],
+      "matches_worst": true,
+      "status": "overview"
+    },
+    "hoskins2026anxiety": {
+      "reasons": [
+        "R1"
+      ],
+      "matches_worst": true,
+      "status": "primary",
+      "seven": false,
+      "explicit": false,
+      "robis": false,
+      "joint": false,
+      "joint_explicit": false
+    },
+    "kyriacou2023predictors": {
+      "reasons": [
+        "R1"
+      ],
+      "matches_worst": true,
+      "status": "primary",
+      "seven": false,
+      "explicit": false,
+      "robis": true,
+      "joint": false,
+      "joint_explicit": false
+    },
+    "pompoli2018dismantling": {
+      "reasons": [
+        "R2"
+      ],
+      "matches_worst": true,
+      "status": "primary",
+      "seven": true,
+      "explicit": false,
+      "robis": true,
+      "joint": true,
+      "joint_explicit": false
+    },
+    "ougrin2011exposure": {
+      "reasons": [
+        "R2"
+      ],
+      "matches_worst": true,
+      "status": "primary",
+      "seven": false,
+      "explicit": false,
+      "robis": false,
+      "joint": false,
+      "joint_explicit": false
+    },
+    "goldberg2018mbi": {
+      "reasons": [
+        "R2",
+        "R10"
+      ],
+      "matches_worst": true,
+      "status": "primary",
+      "seven": false,
+      "explicit": false,
+      "robis": false,
+      "joint": false,
+      "joint_explicit": false
+    },
+    "cuijpers2025unified": {
+      "reasons": [
+        "R3"
+      ],
+      "matches_worst": true,
+      "status": "primary",
+      "seven": false,
+      "explicit": false,
+      "robis": false,
+      "joint": false,
+      "joint_explicit": false
+    },
+    "cuijpers2016update": {
+      "reasons": [
+        "R3"
+      ],
+      "matches_worst": true,
+      "status": "primary",
+      "seven": false,
+      "explicit": false,
+      "robis": false,
+      "joint": false,
+      "joint_explicit": false
+    },
+    "cuijpers2023cbtdepression": {
+      "reasons": [
+        "R3"
+      ],
+      "matches_worst": true,
+      "status": "primary",
+      "seven": false,
+      "explicit": false,
+      "robis": true,
+      "joint": false,
+      "joint_explicit": false
+    },
+    "carpenter2018cbt": {
+      "reasons": [
+        "R3"
+      ],
+      "matches_worst": true,
+      "status": "primary",
+      "seven": false,
+      "explicit": false,
+      "robis": true,
+      "joint": false,
+      "joint_explicit": false
+    },
+    "cuijpers2019eysenck": {
+      "reasons": [
+        "R3"
+      ],
+      "matches_worst": true,
+      "status": "primary",
+      "seven": false,
+      "explicit": false,
+      "robis": false,
+      "joint": false,
+      "joint_explicit": false
+    },
+    "driessen2015publicationbias": {
+      "reasons": [
+        "R3"
+      ],
+      "matches_worst": true,
+      "status": "primary",
+      "seven": false,
+      "explicit": false,
+      "robis": false,
+      "joint": false,
+      "joint_explicit": false
+    },
+    "leichsenring2022umbrella": {
+      "reasons": [
+        "R3"
+      ],
+      "matches_worst": true,
+      "status": "overview"
+    },
+    "plessen2023multiverse": {
+      "reasons": [
+        "R3",
+        "R10"
+      ],
+      "matches_worst": true,
+      "status": "primary",
+      "seven": false,
+      "explicit": false,
+      "robis": true,
+      "joint": false,
+      "joint_explicit": false
+    },
+    "Cuijpers2013Enduring": {
+      "reasons": [
+        "R4",
+        "R5"
+      ],
+      "matches_worst": true,
+      "status": "primary",
+      "seven": false,
+      "explicit": false,
+      "robis": false,
+      "joint": false,
+      "joint_explicit": false
+    },
+    "Ijaz2018TRD": {
+      "reasons": [
+        "R4"
+      ],
+      "matches_worst": true,
+      "status": "primary",
+      "seven": true,
+      "explicit": true,
+      "robis": true,
+      "joint": true,
+      "joint_explicit": true
+    },
+    "karyotaki2017selfguided": {
+      "reasons": [
+        "R4",
+        "R9"
+      ],
+      "matches_worst": true,
+      "status": "primary",
+      "seven": false,
+      "explicit": false,
+      "robis": false,
+      "joint": false,
+      "joint_explicit": false
+    },
+    "VanDis2020LongTerm": {
+      "reasons": [
+        "R5"
+      ],
+      "matches_worst": true,
+      "status": "primary",
+      "seven": false,
+      "explicit": false,
+      "robis": true,
+      "joint": false,
+      "joint_explicit": false
+    },
+    "Biesheuvel2015Recurrence": {
+      "reasons": [
+        "R5"
+      ],
+      "matches_worst": true,
+      "status": "primary",
+      "seven": false,
+      "explicit": false,
+      "robis": false,
+      "joint": false,
+      "joint_explicit": false
+    },
+    "Ebert2016Deterioration": {
+      "reasons": [
+        "R6"
+      ],
+      "matches_worst": true,
+      "status": "primary",
+      "seven": false,
+      "explicit": false,
+      "robis": false,
+      "joint": false,
+      "joint_explicit": false
+    },
+    "weston2016autism": {
+      "reasons": [
+        "R7"
+      ],
+      "matches_worst": true,
+      "status": "primary",
+      "seven": false,
+      "explicit": false,
+      "robis": true,
+      "joint": false,
+      "joint_explicit": false
+    },
+    "tapp2023id": {
+      "reasons": [
+        "R7"
+      ],
+      "matches_worst": true,
+      "status": "primary",
+      "seven": false,
+      "explicit": false,
+      "robis": true,
+      "joint": false,
+      "joint_explicit": false
+    },
+    "williams2020chronicpain": {
+      "reasons": [
+        "R7"
+      ],
+      "matches_worst": true,
+      "status": "primary",
+      "seven": true,
+      "explicit": true,
+      "robis": true,
+      "joint": true,
+      "joint_explicit": true
+    },
+    "anik2021culturaldepression": {
+      "reasons": [
+        "R8"
+      ],
+      "matches_worst": true,
+      "status": "primary",
+      "seven": false,
+      "explicit": false,
+      "robis": false,
+      "joint": false,
+      "joint_explicit": false
+    },
+    "li2023chinese": {
+      "reasons": [
+        "R8"
+      ],
+      "matches_worst": true,
+      "status": "primary",
+      "seven": false,
+      "explicit": false,
+      "robis": true,
+      "joint": false,
+      "joint_explicit": false
+    },
+    "vanginneken2021primary": {
+      "reasons": [
+        "R8"
+      ],
+      "matches_worst": true,
+      "status": "primary",
+      "seven": true,
+      "explicit": true,
+      "robis": true,
+      "joint": true,
+      "joint_explicit": true
+    },
+    "johns2019therapist": {
+      "reasons": [
+        "R9"
+      ],
+      "matches_worst": true,
+      "status": "primary",
+      "seven": false,
+      "explicit": false,
+      "robis": false,
+      "joint": false,
+      "joint_explicit": false
+    },
+    "etzelmueller2020routine": {
+      "reasons": [
+        "R9"
+      ],
+      "matches_worst": true,
+      "status": "primary",
+      "seven": false,
+      "explicit": false,
+      "robis": true,
+      "joint": false,
+      "joint_explicit": false
+    },
+    "carlbring2018icbt": {
+      "reasons": [
+        "R9"
+      ],
+      "matches_worst": true,
+      "status": "primary",
+      "seven": false,
+      "explicit": false,
+      "robis": false,
+      "joint": false,
+      "joint_explicit": false
+    },
+    "wakefield2021iapt": {
+      "reasons": [
+        "R9"
+      ],
+      "matches_worst": true,
+      "status": "primary",
+      "seven": false,
+      "explicit": false,
+      "robis": false,
+      "joint": false,
+      "joint_explicit": false
+    },
+    "robinson2020dose": {
+      "reasons": [
+        "R9"
+      ],
+      "matches_worst": true,
+      "status": "primary",
+      "seven": false,
+      "explicit": false,
+      "robis": true,
+      "joint": false,
+      "joint_explicit": false
+    },
+    "truijens2019manual": {
+      "reasons": [
+        "R9"
+      ],
+      "matches_worst": true,
+      "status": "primary",
+      "seven": false,
+      "explicit": false,
+      "robis": false,
+      "joint": false,
+      "joint_explicit": false
+    },
+    "stockton2019mediation": {
+      "reasons": [
+        "R7",
+        "R10"
+      ],
+      "matches_worst": true,
+      "status": "primary",
+      "seven": false,
+      "explicit": false,
+      "robis": false,
+      "joint": false,
+      "joint_explicit": false
+    },
+    "young2020cbt": {
+      "reasons": [
+        "R1"
+      ],
+      "status": "pending"
+    },
+    "knouse2017meta": {
+      "reasons": [
+        "R1"
+      ],
+      "status": "pending"
+    },
+    "cuijpers2017components": {
+      "reasons": [
+        "R2"
+      ],
+      "status": "pending"
+    },
+    "ciharova2021restructuring": {
+      "reasons": [
+        "R2",
+        "R10"
+      ],
+      "status": "pending"
+    },
+    "Fernandez2015Dropout": {
+      "reasons": [
+        "R4"
+      ],
+      "status": "pending"
+    },
+    "Swift2012Premature": {
+      "reasons": [
+        "R4"
+      ],
+      "status": "pending"
+    },
+    "springer2018remission": {
+      "reasons": [
+        "R4"
+      ],
+      "status": "pending"
+    },
+    "Vittengl2007Relapse": {
+      "reasons": [
+        "R5"
+      ],
+      "status": "pending"
+    },
+    "Rozental2017Deterioration": {
+      "reasons": [
+        "R6"
+      ],
+      "status": "pending"
+    },
+    "Jonsson2014Harms": {
+      "reasons": [
+        "R6"
+      ],
+      "status": "pending"
+    },
+    "fluckiger2018alliance": {
+      "reasons": [
+        "R9"
+      ],
+      "status": "pending"
+    },
+    "sakiris2019up": {
+      "reasons": [
+        "R10"
+      ],
+      "status": "pending"
+    },
+    "carlucci2021up": {
+      "reasons": [
+        "R10"
+      ],
+      "status": "pending"
+    }
+  }
+}
