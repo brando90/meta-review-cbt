@@ -19,7 +19,9 @@ We use the [12-31-2026 aggregate lists](../15_duplicate_source_appraisal_start_3
 | R9 Delivery | 8 | 0 | 0 | — | 0 |
 | R10 Mechanism | 5 | 1 | 0 | — | 1 |
 
-The [machine-readable graph](coverage.json) has 48 source nodes and 53 primary source–explanation assignments. The 37 paired primary syntheses contribute 44 assignments and the nine unresolved primary syntheses contribute nine. Seven paired sources each occur under two explanations. The two overviews are recorded as excluded nodes with no eligible edges. Each edge retains the applicable published credit flags. The original screen covered 5/10 explanations, either model reader covered 4/10, and joint credit with full search details covered 2/10. All 100 numeric cells in the dated table and all ten published aggregate explanation sets matched.
+The [machine-readable graph](coverage.json) has 48 source nodes and 53 primary source–explanation assignments. The 37 paired primary syntheses contribute 44 assignments and the nine unresolved primary syntheses contribute nine. Seven paired sources each occur under two explanations. The two overviews are recorded as excluded nodes with no eligible edges. Each edge retains the applicable published credit flags. All 100 numeric cells in the dated table and all ten published aggregate explanation sets matched.
+
+The original screen covered 5/10 explanations. Model reader A credited sources covering 3/10 (R1, R4 and R8). Model reader B credited sources covering those three plus R7, for 4/10. Accepting credit from at least one reader therefore covered 4/10. Applying the joint reconciliation rule covered 3/10, falling to 2/10 when we also required full search details.
 
 ## Single-source removals
 
@@ -67,4 +69,4 @@ python3 -B experiments/18_review_source_coverage_start_01Jan2027/test_analyze.py
 
 The test suite passed 13/13 checks, comprising 10 synthetic tests and three dated-receipt tests. The latter verify the published counts, graph and removal totals, and the minima using a separate enumeration. The output check verifies byte-for-byte reproduction and the published coverage endpoints. To regenerate, run `analyze.py` without `--check` and redirect standard output to `coverage.json` in this experiment folder.
 
-The repository's `test` and `screen` Makefile targets stopped at their first dependency because `evidence-screen/` is outside this sparse checkout. The experiment checks above run entirely in the sparse checkout.
+During QA on 01-01-2027, we built and inspected the eight-page evidence-screen companion in a temporary copy. The repository checks passed with one exclusion. We omitted Experiment 15's `test_raw_to_paper` because it requires the sealed model forms. Experiment 18 uses only the two published aggregate files.

@@ -105,6 +105,16 @@ class DatedReceiptTests(unittest.TestCase):
         self.assertEqual(check["aggregate_coverage_mismatches"], [])
         self.assertTrue(check["observed_matches"])
         self.assertTrue(check["ceiling_matches"])
+        counts = self.result["counts_by_explanation"]
+
+        def covered(rule):
+            return {reason for reason, row in counts.items() if row[rule]}
+
+        self.assertEqual(covered("reader_A"), {"R1", "R4", "R8"})
+        self.assertEqual(covered("reader_B"), {"R1", "R4", "R7", "R8"})
+        self.assertEqual(covered("either"), covered("reader_A") | covered("reader_B"))
+        self.assertEqual(covered("joint"), {"R1", "R4", "R8"})
+        self.assertEqual(covered("strict"), {"R4", "R8"})
         self.assertEqual(self.result["observed"]["reasons"], ["R1", "R4", "R8"])
         self.assertEqual(self.result["unresolved_scenario"]["ceiling_reasons"],
                          ["R1", "R2", "R4", "R5", "R6", "R8", "R10"])
