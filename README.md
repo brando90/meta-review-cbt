@@ -16,6 +16,8 @@
 
 [Experiment 17](experiments/17_human_appraisal_validator_start_31Dec2026/README.md) checks that independent human appraisals and their reconciliation are documented before we reassess the evidence for each proposed explanation for CBT failure.
 
+[Experiment 18](experiments/18_review_source_coverage_start_01Jan2027/results.md) tests how much the review's coverage of the ten proposed explanations depends on individual review sources and on unresolved texts.
+
 ## Ranked evidence and experiments
 
 We rank work by its effect on the current interpretation. Brackets give 95% confidence intervals for effect estimates. Counts, document checks and logical bounds have no sampling interval or p-value. Commit links identify the source milestone. The [12-30-2026 correction](https://github.com/brando90/meta-review-cbt/commit/88ee1f69acff414958630b2804e262a057821985) aligns the anxiety subgroup with the original analysis file and figure.
