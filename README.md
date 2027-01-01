@@ -68,6 +68,8 @@ python3 experiments/14_supplement_credit_start_30Dec2026/check_files.py --downlo
 python3 experiments/15_duplicate_source_appraisal_start_31Dec2026/appraise.py
 python3 experiments/15_duplicate_source_appraisal_start_31Dec2026/check_papers.py
 python3 experiments/16_adhd_source_discrepancy_start_31Dec2026/check_source.py --download
+python3 experiments/17_human_appraisal_validator_start_31Dec2026/validate_appraisals.py check-blank
+python3 experiments/17_human_appraisal_validator_start_31Dec2026/test_validate_appraisals.py
 ```
 
 The eight-page synthesis is in [latex/brief.tex](latex/brief.tex). The named manuscript is in [latex/main.tex](latex/main.tex), the anonymous reading copy in [latex/cpr.tex](latex/cpr.tex). Both use the same [bibliography](deep-research/references.bib), review coverage table and underlying analyses. The technical report is assembled from [dated result files](review/mega_tech_report/results/). No manuscript has been submitted.

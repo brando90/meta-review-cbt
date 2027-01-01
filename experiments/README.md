@@ -8,7 +8,7 @@
 
 | Folder | Date | Summary |
 |---|---|---|
-| [17_human_appraisal_validator_start_31Dec2026](17_human_appraisal_validator_start_31Dec2026/README.md) | 12-31-2026 | Offline checks for two human worksheets and their reconciliation. Human appraisals pending. |
+| [17_human_appraisal_validator_start_31Dec2026](17_human_appraisal_validator_start_31Dec2026/results.md) | 12-31-2026 | Offline checks for two human worksheets and their reconciliation. Human appraisals pending. |
 | [16_adhd_source_discrepancy_start_31Dec2026](16_adhd_source_discrepancy_start_31Dec2026/results.md) | 12-31-2026 | Checked an internal inconsistency against the source figure and inspected the named exclusions. |
 | [15_duplicate_source_appraisal_start_31Dec2026](15_duplicate_source_appraisal_start_31Dec2026/results.md) | 12-31-2026 | Paired model extractions of the 39 available texts in the 48-review register. |
 | [14_supplement_credit_start_30Dec2026](14_supplement_credit_start_30Dec2026/results.md) | 12-30-2026 | Checked individual exclusions in both credited supplements. |

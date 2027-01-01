@@ -29,6 +29,7 @@ test:
 	python3 experiments/14_supplement_credit_start_30Dec2026/check_files.py
 	python3 experiments/15_duplicate_source_appraisal_start_31Dec2026/test_appraise.py
 	python3 experiments/16_adhd_source_discrepancy_start_31Dec2026/check_source.py
+	python3 experiments/17_human_appraisal_validator_start_31Dec2026/test_validate_appraisals.py
 	python3 scripts/verify_numbers.py --self-test
 
 check-paper: paper cpr brief

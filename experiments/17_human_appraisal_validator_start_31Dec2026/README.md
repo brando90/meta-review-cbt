@@ -42,4 +42,4 @@ Exit status 0 means the worksheet checks passed. Exit status 1 flags a missing o
 
 ## Verification and scientific status
 
-The suite passed 25 checks, including 24 synthetic tests and one check of the tracked blank worksheet. Every appraisal cell in that worksheet was empty across all 48 sources. The validator uses the dated receipts and the human worksheets. Any revisions to clinical judgments or coverage estimates await independent human appraisal and interpretation.
+The suite passed 25 checks, including 24 synthetic tests and one check of the tracked blank worksheet. Every appraisal cell in that worksheet was empty across all 48 sources. The validator uses the dated receipts and the human worksheets. Any revisions to clinical judgments or coverage estimates await independent human appraisal and interpretation. See [results](results.md) for the implementation-test record, kept separate from the pending human appraisals.
