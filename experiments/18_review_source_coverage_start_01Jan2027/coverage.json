@@ -1,0 +1,1308 @@
+{
+  "input": {
+    "commit": "b148519ae65885db01c2286039e1a5062f6cf42d",
+    "folder": "experiments/15_duplicate_source_appraisal_start_31Dec2026",
+    "files": [
+      "summary.json",
+      "results.md"
+    ],
+    "appraisal": "same-family model extractions"
+  },
+  "denominator_explanations": 10,
+  "counts_by_explanation": {
+    "R1": {
+      "topic": "Executive demands",
+      "paired": 4,
+      "missing": 2,
+      "original": 2,
+      "reader_A": 1,
+      "reader_B": 1,
+      "joint": 1,
+      "survived": 1,
+      "phase": 1,
+      "strict": 0,
+      "both": 0,
+      "either": 1,
+      "new": 0
+    },
+    "R2": {
+      "topic": "Cognitive component",
+      "paired": 5,
+      "missing": 1,
+      "original": 2,
+      "reader_A": 0,
+      "reader_B": 0,
+      "joint": 0,
+      "survived": 0,
+      "phase": 0,
+      "strict": 0,
+      "both": 0,
+      "either": 0,
+      "new": 0
+    },
+    "R3": {
+      "topic": "Effect estimates",
+      "paired": 7,
+      "missing": 0,
+      "original": 0,
+      "reader_A": 0,
+      "reader_B": 0,
+      "joint": 0,
+      "survived": 0,
+      "phase": 0,
+      "strict": 0,
+      "both": 0,
+      "either": 0,
+      "new": 0
+    },
+    "R4": {
+      "topic": "Response and dropout",
+      "paired": 4,
+      "missing": 2,
+      "original": 1,
+      "reader_A": 1,
+      "reader_B": 1,
+      "joint": 1,
+      "survived": 1,
+      "phase": 1,
+      "strict": 1,
+      "both": 1,
+      "either": 1,
+      "new": 0
+    },
+    "R5": {
+      "topic": "Relapse",
+      "paired": 3,
+      "missing": 1,
+      "original": 0,
+      "reader_A": 0,
+      "reader_B": 0,
+      "joint": 0,
+      "survived": 0,
+      "phase": 0,
+      "strict": 0,
+      "both": 0,
+      "either": 0,
+      "new": 0
+    },
+    "R6": {
+      "topic": "Harms",
+      "paired": 1,
+      "missing": 2,
+      "original": 0,
+      "reader_A": 0,
+      "reader_B": 0,
+      "joint": 0,
+      "survived": 0,
+      "phase": 0,
+      "strict": 0,
+      "both": 0,
+      "either": 0,
+      "new": 0
+    },
+    "R7": {
+      "topic": "Patient factors",
+      "paired": 4,
+      "missing": 0,
+      "original": 1,
+      "reader_A": 0,
+      "reader_B": 1,
+      "joint": 0,
+      "survived": 0,
+      "phase": 0,
+      "strict": 0,
+      "both": 0,
+      "either": 1,
+      "new": 0
+    },
+    "R8": {
+      "topic": "Context",
+      "paired": 3,
+      "missing": 0,
+      "original": 1,
+      "reader_A": 1,
+      "reader_B": 1,
+      "joint": 1,
+      "survived": 1,
+      "phase": 1,
+      "strict": 1,
+      "both": 1,
+      "either": 1,
+      "new": 0
+    },
+    "R9": {
+      "topic": "Delivery",
+      "paired": 8,
+      "missing": 0,
+      "original": 0,
+      "reader_A": 0,
+      "reader_B": 0,
+      "joint": 0,
+      "survived": 0,
+      "phase": 0,
+      "strict": 0,
+      "both": 0,
+      "either": 0,
+      "new": 0
+    },
+    "R10": {
+      "topic": "Mechanism",
+      "paired": 5,
+      "missing": 1,
+      "original": 0,
+      "reader_A": 0,
+      "reader_B": 0,
+      "joint": 0,
+      "survived": 0,
+      "phase": 0,
+      "strict": 0,
+      "both": 0,
+      "either": 0,
+      "new": 0
+    }
+  },
+  "graph": {
+    "source_status": {
+      "Biesheuvel2015Recurrence": "paired_primary",
+      "Cuijpers2013Enduring": "paired_primary",
+      "Ebert2016Deterioration": "paired_primary",
+      "Fernandez2015Dropout": "unresolved_primary",
+      "Ijaz2018TRD": "paired_primary",
+      "Jonsson2014Harms": "unresolved_primary",
+      "Rozental2017Deterioration": "unresolved_primary",
+      "Swift2012Premature": "paired_primary",
+      "VanDis2020LongTerm": "paired_primary",
+      "Vittengl2007Relapse": "unresolved_primary",
+      "anik2021culturaldepression": "paired_primary",
+      "carlbring2018icbt": "paired_primary",
+      "carlucci2021up": "unresolved_primary",
+      "carpenter2018cbt": "paired_primary",
+      "ciharova2021restructuring": "paired_primary",
+      "cuijpers2016update": "paired_primary",
+      "cuijpers2017components": "unresolved_primary",
+      "cuijpers2019eysenck": "paired_primary",
+      "cuijpers2023cbtdepression": "paired_primary",
+      "cuijpers2025unified": "paired_primary",
+      "driessen2015publicationbias": "paired_primary",
+      "etzelmueller2020routine": "paired_primary",
+      "fluckiger2018alliance": "paired_primary",
+      "goldberg2018mbi": "paired_primary",
+      "gosling2025umbrella": "excluded_overview",
+      "hoskins2026anxiety": "paired_primary",
+      "johns2019therapist": "paired_primary",
+      "karyotaki2017selfguided": "paired_primary",
+      "knouse2017meta": "unresolved_primary",
+      "kyriacou2023predictors": "paired_primary",
+      "leichsenring2022umbrella": "excluded_overview",
+      "li2023chinese": "paired_primary",
+      "matsumoto2024components": "paired_primary",
+      "ostinelli2025adultnma": "paired_primary",
+      "ougrin2011exposure": "paired_primary",
+      "plessen2023multiverse": "paired_primary",
+      "pompoli2018dismantling": "paired_primary",
+      "robinson2020dose": "paired_primary",
+      "sakiris2019up": "paired_primary",
+      "springer2018remission": "unresolved_primary",
+      "stockton2019mediation": "paired_primary",
+      "tapp2023id": "paired_primary",
+      "truijens2019manual": "paired_primary",
+      "vanginneken2021primary": "paired_primary",
+      "wakefield2021iapt": "paired_primary",
+      "weston2016autism": "paired_primary",
+      "williams2020chronicpain": "paired_primary",
+      "young2020cbt": "unresolved_primary"
+    },
+    "edges": [
+      {
+        "reason": "R1",
+        "source": "hoskins2026anxiety",
+        "credit": []
+      },
+      {
+        "reason": "R1",
+        "source": "knouse2017meta",
+        "credit": []
+      },
+      {
+        "reason": "R1",
+        "source": "kyriacou2023predictors",
+        "credit": []
+      },
+      {
+        "reason": "R1",
+        "source": "matsumoto2024components",
+        "credit": [
+          "original"
+        ]
+      },
+      {
+        "reason": "R1",
+        "source": "ostinelli2025adultnma",
+        "credit": [
+          "original",
+          "reader_A",
+          "reader_B",
+          "joint",
+          "survived",
+          "phase",
+          "either"
+        ]
+      },
+      {
+        "reason": "R1",
+        "source": "young2020cbt",
+        "credit": []
+      },
+      {
+        "reason": "R2",
+        "source": "ciharova2021restructuring",
+        "credit": []
+      },
+      {
+        "reason": "R2",
+        "source": "cuijpers2017components",
+        "credit": []
+      },
+      {
+        "reason": "R2",
+        "source": "goldberg2018mbi",
+        "credit": []
+      },
+      {
+        "reason": "R2",
+        "source": "matsumoto2024components",
+        "credit": [
+          "original"
+        ]
+      },
+      {
+        "reason": "R2",
+        "source": "ougrin2011exposure",
+        "credit": []
+      },
+      {
+        "reason": "R2",
+        "source": "pompoli2018dismantling",
+        "credit": [
+          "original"
+        ]
+      },
+      {
+        "reason": "R3",
+        "source": "carpenter2018cbt",
+        "credit": []
+      },
+      {
+        "reason": "R3",
+        "source": "cuijpers2016update",
+        "credit": []
+      },
+      {
+        "reason": "R3",
+        "source": "cuijpers2019eysenck",
+        "credit": []
+      },
+      {
+        "reason": "R3",
+        "source": "cuijpers2023cbtdepression",
+        "credit": []
+      },
+      {
+        "reason": "R3",
+        "source": "cuijpers2025unified",
+        "credit": []
+      },
+      {
+        "reason": "R3",
+        "source": "driessen2015publicationbias",
+        "credit": []
+      },
+      {
+        "reason": "R3",
+        "source": "plessen2023multiverse",
+        "credit": []
+      },
+      {
+        "reason": "R4",
+        "source": "Cuijpers2013Enduring",
+        "credit": []
+      },
+      {
+        "reason": "R4",
+        "source": "Fernandez2015Dropout",
+        "credit": []
+      },
+      {
+        "reason": "R4",
+        "source": "Ijaz2018TRD",
+        "credit": [
+          "original",
+          "reader_A",
+          "reader_B",
+          "joint",
+          "survived",
+          "phase",
+          "strict",
+          "both",
+          "either"
+        ]
+      },
+      {
+        "reason": "R4",
+        "source": "Swift2012Premature",
+        "credit": []
+      },
+      {
+        "reason": "R4",
+        "source": "karyotaki2017selfguided",
+        "credit": []
+      },
+      {
+        "reason": "R4",
+        "source": "springer2018remission",
+        "credit": []
+      },
+      {
+        "reason": "R5",
+        "source": "Biesheuvel2015Recurrence",
+        "credit": []
+      },
+      {
+        "reason": "R5",
+        "source": "Cuijpers2013Enduring",
+        "credit": []
+      },
+      {
+        "reason": "R5",
+        "source": "VanDis2020LongTerm",
+        "credit": []
+      },
+      {
+        "reason": "R5",
+        "source": "Vittengl2007Relapse",
+        "credit": []
+      },
+      {
+        "reason": "R6",
+        "source": "Ebert2016Deterioration",
+        "credit": []
+      },
+      {
+        "reason": "R6",
+        "source": "Jonsson2014Harms",
+        "credit": []
+      },
+      {
+        "reason": "R6",
+        "source": "Rozental2017Deterioration",
+        "credit": []
+      },
+      {
+        "reason": "R7",
+        "source": "stockton2019mediation",
+        "credit": []
+      },
+      {
+        "reason": "R7",
+        "source": "tapp2023id",
+        "credit": [
+          "reader_B",
+          "either"
+        ]
+      },
+      {
+        "reason": "R7",
+        "source": "weston2016autism",
+        "credit": []
+      },
+      {
+        "reason": "R7",
+        "source": "williams2020chronicpain",
+        "credit": [
+          "original"
+        ]
+      },
+      {
+        "reason": "R8",
+        "source": "anik2021culturaldepression",
+        "credit": []
+      },
+      {
+        "reason": "R8",
+        "source": "li2023chinese",
+        "credit": []
+      },
+      {
+        "reason": "R8",
+        "source": "vanginneken2021primary",
+        "credit": [
+          "original",
+          "reader_A",
+          "reader_B",
+          "joint",
+          "survived",
+          "phase",
+          "strict",
+          "both",
+          "either"
+        ]
+      },
+      {
+        "reason": "R9",
+        "source": "carlbring2018icbt",
+        "credit": []
+      },
+      {
+        "reason": "R9",
+        "source": "etzelmueller2020routine",
+        "credit": []
+      },
+      {
+        "reason": "R9",
+        "source": "fluckiger2018alliance",
+        "credit": []
+      },
+      {
+        "reason": "R9",
+        "source": "johns2019therapist",
+        "credit": []
+      },
+      {
+        "reason": "R9",
+        "source": "karyotaki2017selfguided",
+        "credit": []
+      },
+      {
+        "reason": "R9",
+        "source": "robinson2020dose",
+        "credit": []
+      },
+      {
+        "reason": "R9",
+        "source": "truijens2019manual",
+        "credit": []
+      },
+      {
+        "reason": "R9",
+        "source": "wakefield2021iapt",
+        "credit": []
+      },
+      {
+        "reason": "R10",
+        "source": "carlucci2021up",
+        "credit": []
+      },
+      {
+        "reason": "R10",
+        "source": "ciharova2021restructuring",
+        "credit": []
+      },
+      {
+        "reason": "R10",
+        "source": "goldberg2018mbi",
+        "credit": []
+      },
+      {
+        "reason": "R10",
+        "source": "plessen2023multiverse",
+        "credit": []
+      },
+      {
+        "reason": "R10",
+        "source": "sakiris2019up",
+        "credit": []
+      },
+      {
+        "reason": "R10",
+        "source": "stockton2019mediation",
+        "credit": []
+      }
+    ]
+  },
+  "observed": {
+    "reasons": [
+      "R1",
+      "R4",
+      "R8"
+    ],
+    "sources": [
+      "Ijaz2018TRD",
+      "ostinelli2025adultnma",
+      "vanginneken2021primary"
+    ]
+  },
+  "unresolved_scenario": {
+    "ceiling_reasons": [
+      "R1",
+      "R2",
+      "R4",
+      "R5",
+      "R6",
+      "R8",
+      "R10"
+    ],
+    "candidate_sources": [
+      "Fernandez2015Dropout",
+      "Jonsson2014Harms",
+      "Rozental2017Deterioration",
+      "Vittengl2007Relapse",
+      "carlucci2021up",
+      "cuijpers2017components",
+      "knouse2017meta",
+      "springer2018remission",
+      "young2020cbt"
+    ],
+    "subsets_examined": 512,
+    "frontier": [
+      {
+        "target": 0,
+        "exactly": null,
+        "at_least": {
+          "min_sources": 0,
+          "witness": [],
+          "witness_reasons": [
+            "R1",
+            "R4",
+            "R8"
+          ],
+          "number_of_minimum_subsets": 1,
+          "required_sources": []
+        }
+      },
+      {
+        "target": 1,
+        "exactly": null,
+        "at_least": {
+          "min_sources": 0,
+          "witness": [],
+          "witness_reasons": [
+            "R1",
+            "R4",
+            "R8"
+          ],
+          "number_of_minimum_subsets": 1,
+          "required_sources": []
+        }
+      },
+      {
+        "target": 2,
+        "exactly": null,
+        "at_least": {
+          "min_sources": 0,
+          "witness": [],
+          "witness_reasons": [
+            "R1",
+            "R4",
+            "R8"
+          ],
+          "number_of_minimum_subsets": 1,
+          "required_sources": []
+        }
+      },
+      {
+        "target": 3,
+        "exactly": {
+          "min_sources": 0,
+          "witness": [],
+          "witness_reasons": [
+            "R1",
+            "R4",
+            "R8"
+          ],
+          "number_of_minimum_subsets": 1,
+          "required_sources": []
+        },
+        "at_least": {
+          "min_sources": 0,
+          "witness": [],
+          "witness_reasons": [
+            "R1",
+            "R4",
+            "R8"
+          ],
+          "number_of_minimum_subsets": 1,
+          "required_sources": []
+        }
+      },
+      {
+        "target": 4,
+        "exactly": {
+          "min_sources": 1,
+          "witness": [
+            "Jonsson2014Harms"
+          ],
+          "witness_reasons": [
+            "R1",
+            "R4",
+            "R6",
+            "R8"
+          ],
+          "number_of_minimum_subsets": 5,
+          "required_sources": []
+        },
+        "at_least": {
+          "min_sources": 1,
+          "witness": [
+            "Jonsson2014Harms"
+          ],
+          "witness_reasons": [
+            "R1",
+            "R4",
+            "R6",
+            "R8"
+          ],
+          "number_of_minimum_subsets": 5,
+          "required_sources": []
+        }
+      },
+      {
+        "target": 5,
+        "exactly": {
+          "min_sources": 2,
+          "witness": [
+            "Jonsson2014Harms",
+            "Vittengl2007Relapse"
+          ],
+          "witness_reasons": [
+            "R1",
+            "R4",
+            "R5",
+            "R6",
+            "R8"
+          ],
+          "number_of_minimum_subsets": 9,
+          "required_sources": []
+        },
+        "at_least": {
+          "min_sources": 2,
+          "witness": [
+            "Jonsson2014Harms",
+            "Vittengl2007Relapse"
+          ],
+          "witness_reasons": [
+            "R1",
+            "R4",
+            "R5",
+            "R6",
+            "R8"
+          ],
+          "number_of_minimum_subsets": 9,
+          "required_sources": []
+        }
+      },
+      {
+        "target": 6,
+        "exactly": {
+          "min_sources": 3,
+          "witness": [
+            "Jonsson2014Harms",
+            "Vittengl2007Relapse",
+            "carlucci2021up"
+          ],
+          "witness_reasons": [
+            "R1",
+            "R4",
+            "R5",
+            "R6",
+            "R8",
+            "R10"
+          ],
+          "number_of_minimum_subsets": 7,
+          "required_sources": []
+        },
+        "at_least": {
+          "min_sources": 3,
+          "witness": [
+            "Jonsson2014Harms",
+            "Vittengl2007Relapse",
+            "carlucci2021up"
+          ],
+          "witness_reasons": [
+            "R1",
+            "R4",
+            "R5",
+            "R6",
+            "R8",
+            "R10"
+          ],
+          "number_of_minimum_subsets": 7,
+          "required_sources": []
+        }
+      },
+      {
+        "target": 7,
+        "exactly": {
+          "min_sources": 4,
+          "witness": [
+            "Jonsson2014Harms",
+            "Vittengl2007Relapse",
+            "carlucci2021up",
+            "cuijpers2017components"
+          ],
+          "witness_reasons": [
+            "R1",
+            "R2",
+            "R4",
+            "R5",
+            "R6",
+            "R8",
+            "R10"
+          ],
+          "number_of_minimum_subsets": 2,
+          "required_sources": [
+            "Vittengl2007Relapse",
+            "carlucci2021up",
+            "cuijpers2017components"
+          ]
+        },
+        "at_least": {
+          "min_sources": 4,
+          "witness": [
+            "Jonsson2014Harms",
+            "Vittengl2007Relapse",
+            "carlucci2021up",
+            "cuijpers2017components"
+          ],
+          "witness_reasons": [
+            "R1",
+            "R2",
+            "R4",
+            "R5",
+            "R6",
+            "R8",
+            "R10"
+          ],
+          "number_of_minimum_subsets": 2,
+          "required_sources": [
+            "Vittengl2007Relapse",
+            "carlucci2021up",
+            "cuijpers2017components"
+          ]
+        }
+      },
+      {
+        "target": 8,
+        "exactly": null,
+        "at_least": null
+      },
+      {
+        "target": 9,
+        "exactly": null,
+        "at_least": null
+      },
+      {
+        "target": 10,
+        "exactly": null,
+        "at_least": null
+      }
+    ]
+  },
+  "single_source_removal": {
+    "observed": {
+      "Biesheuvel2015Recurrence": {
+        "lost_reasons": [],
+        "drop": 0,
+        "remaining": 3
+      },
+      "Cuijpers2013Enduring": {
+        "lost_reasons": [],
+        "drop": 0,
+        "remaining": 3
+      },
+      "Ebert2016Deterioration": {
+        "lost_reasons": [],
+        "drop": 0,
+        "remaining": 3
+      },
+      "Fernandez2015Dropout": {
+        "lost_reasons": [],
+        "drop": 0,
+        "remaining": 3
+      },
+      "Ijaz2018TRD": {
+        "lost_reasons": [
+          "R4"
+        ],
+        "drop": 1,
+        "remaining": 2
+      },
+      "Jonsson2014Harms": {
+        "lost_reasons": [],
+        "drop": 0,
+        "remaining": 3
+      },
+      "Rozental2017Deterioration": {
+        "lost_reasons": [],
+        "drop": 0,
+        "remaining": 3
+      },
+      "Swift2012Premature": {
+        "lost_reasons": [],
+        "drop": 0,
+        "remaining": 3
+      },
+      "VanDis2020LongTerm": {
+        "lost_reasons": [],
+        "drop": 0,
+        "remaining": 3
+      },
+      "Vittengl2007Relapse": {
+        "lost_reasons": [],
+        "drop": 0,
+        "remaining": 3
+      },
+      "anik2021culturaldepression": {
+        "lost_reasons": [],
+        "drop": 0,
+        "remaining": 3
+      },
+      "carlbring2018icbt": {
+        "lost_reasons": [],
+        "drop": 0,
+        "remaining": 3
+      },
+      "carlucci2021up": {
+        "lost_reasons": [],
+        "drop": 0,
+        "remaining": 3
+      },
+      "carpenter2018cbt": {
+        "lost_reasons": [],
+        "drop": 0,
+        "remaining": 3
+      },
+      "ciharova2021restructuring": {
+        "lost_reasons": [],
+        "drop": 0,
+        "remaining": 3
+      },
+      "cuijpers2016update": {
+        "lost_reasons": [],
+        "drop": 0,
+        "remaining": 3
+      },
+      "cuijpers2017components": {
+        "lost_reasons": [],
+        "drop": 0,
+        "remaining": 3
+      },
+      "cuijpers2019eysenck": {
+        "lost_reasons": [],
+        "drop": 0,
+        "remaining": 3
+      },
+      "cuijpers2023cbtdepression": {
+        "lost_reasons": [],
+        "drop": 0,
+        "remaining": 3
+      },
+      "cuijpers2025unified": {
+        "lost_reasons": [],
+        "drop": 0,
+        "remaining": 3
+      },
+      "driessen2015publicationbias": {
+        "lost_reasons": [],
+        "drop": 0,
+        "remaining": 3
+      },
+      "etzelmueller2020routine": {
+        "lost_reasons": [],
+        "drop": 0,
+        "remaining": 3
+      },
+      "fluckiger2018alliance": {
+        "lost_reasons": [],
+        "drop": 0,
+        "remaining": 3
+      },
+      "goldberg2018mbi": {
+        "lost_reasons": [],
+        "drop": 0,
+        "remaining": 3
+      },
+      "gosling2025umbrella": {
+        "lost_reasons": [],
+        "drop": 0,
+        "remaining": 3
+      },
+      "hoskins2026anxiety": {
+        "lost_reasons": [],
+        "drop": 0,
+        "remaining": 3
+      },
+      "johns2019therapist": {
+        "lost_reasons": [],
+        "drop": 0,
+        "remaining": 3
+      },
+      "karyotaki2017selfguided": {
+        "lost_reasons": [],
+        "drop": 0,
+        "remaining": 3
+      },
+      "knouse2017meta": {
+        "lost_reasons": [],
+        "drop": 0,
+        "remaining": 3
+      },
+      "kyriacou2023predictors": {
+        "lost_reasons": [],
+        "drop": 0,
+        "remaining": 3
+      },
+      "leichsenring2022umbrella": {
+        "lost_reasons": [],
+        "drop": 0,
+        "remaining": 3
+      },
+      "li2023chinese": {
+        "lost_reasons": [],
+        "drop": 0,
+        "remaining": 3
+      },
+      "matsumoto2024components": {
+        "lost_reasons": [],
+        "drop": 0,
+        "remaining": 3
+      },
+      "ostinelli2025adultnma": {
+        "lost_reasons": [
+          "R1"
+        ],
+        "drop": 1,
+        "remaining": 2
+      },
+      "ougrin2011exposure": {
+        "lost_reasons": [],
+        "drop": 0,
+        "remaining": 3
+      },
+      "plessen2023multiverse": {
+        "lost_reasons": [],
+        "drop": 0,
+        "remaining": 3
+      },
+      "pompoli2018dismantling": {
+        "lost_reasons": [],
+        "drop": 0,
+        "remaining": 3
+      },
+      "robinson2020dose": {
+        "lost_reasons": [],
+        "drop": 0,
+        "remaining": 3
+      },
+      "sakiris2019up": {
+        "lost_reasons": [],
+        "drop": 0,
+        "remaining": 3
+      },
+      "springer2018remission": {
+        "lost_reasons": [],
+        "drop": 0,
+        "remaining": 3
+      },
+      "stockton2019mediation": {
+        "lost_reasons": [],
+        "drop": 0,
+        "remaining": 3
+      },
+      "tapp2023id": {
+        "lost_reasons": [],
+        "drop": 0,
+        "remaining": 3
+      },
+      "truijens2019manual": {
+        "lost_reasons": [],
+        "drop": 0,
+        "remaining": 3
+      },
+      "vanginneken2021primary": {
+        "lost_reasons": [
+          "R8"
+        ],
+        "drop": 1,
+        "remaining": 2
+      },
+      "wakefield2021iapt": {
+        "lost_reasons": [],
+        "drop": 0,
+        "remaining": 3
+      },
+      "weston2016autism": {
+        "lost_reasons": [],
+        "drop": 0,
+        "remaining": 3
+      },
+      "williams2020chronicpain": {
+        "lost_reasons": [],
+        "drop": 0,
+        "remaining": 3
+      },
+      "young2020cbt": {
+        "lost_reasons": [],
+        "drop": 0,
+        "remaining": 3
+      }
+    },
+    "all_unresolved_eligible": {
+      "Biesheuvel2015Recurrence": {
+        "lost_reasons": [],
+        "drop": 0,
+        "remaining": 7
+      },
+      "Cuijpers2013Enduring": {
+        "lost_reasons": [],
+        "drop": 0,
+        "remaining": 7
+      },
+      "Ebert2016Deterioration": {
+        "lost_reasons": [],
+        "drop": 0,
+        "remaining": 7
+      },
+      "Fernandez2015Dropout": {
+        "lost_reasons": [],
+        "drop": 0,
+        "remaining": 7
+      },
+      "Ijaz2018TRD": {
+        "lost_reasons": [],
+        "drop": 0,
+        "remaining": 7
+      },
+      "Jonsson2014Harms": {
+        "lost_reasons": [],
+        "drop": 0,
+        "remaining": 7
+      },
+      "Rozental2017Deterioration": {
+        "lost_reasons": [],
+        "drop": 0,
+        "remaining": 7
+      },
+      "Swift2012Premature": {
+        "lost_reasons": [],
+        "drop": 0,
+        "remaining": 7
+      },
+      "VanDis2020LongTerm": {
+        "lost_reasons": [],
+        "drop": 0,
+        "remaining": 7
+      },
+      "Vittengl2007Relapse": {
+        "lost_reasons": [
+          "R5"
+        ],
+        "drop": 1,
+        "remaining": 6
+      },
+      "anik2021culturaldepression": {
+        "lost_reasons": [],
+        "drop": 0,
+        "remaining": 7
+      },
+      "carlbring2018icbt": {
+        "lost_reasons": [],
+        "drop": 0,
+        "remaining": 7
+      },
+      "carlucci2021up": {
+        "lost_reasons": [
+          "R10"
+        ],
+        "drop": 1,
+        "remaining": 6
+      },
+      "carpenter2018cbt": {
+        "lost_reasons": [],
+        "drop": 0,
+        "remaining": 7
+      },
+      "ciharova2021restructuring": {
+        "lost_reasons": [],
+        "drop": 0,
+        "remaining": 7
+      },
+      "cuijpers2016update": {
+        "lost_reasons": [],
+        "drop": 0,
+        "remaining": 7
+      },
+      "cuijpers2017components": {
+        "lost_reasons": [
+          "R2"
+        ],
+        "drop": 1,
+        "remaining": 6
+      },
+      "cuijpers2019eysenck": {
+        "lost_reasons": [],
+        "drop": 0,
+        "remaining": 7
+      },
+      "cuijpers2023cbtdepression": {
+        "lost_reasons": [],
+        "drop": 0,
+        "remaining": 7
+      },
+      "cuijpers2025unified": {
+        "lost_reasons": [],
+        "drop": 0,
+        "remaining": 7
+      },
+      "driessen2015publicationbias": {
+        "lost_reasons": [],
+        "drop": 0,
+        "remaining": 7
+      },
+      "etzelmueller2020routine": {
+        "lost_reasons": [],
+        "drop": 0,
+        "remaining": 7
+      },
+      "fluckiger2018alliance": {
+        "lost_reasons": [],
+        "drop": 0,
+        "remaining": 7
+      },
+      "goldberg2018mbi": {
+        "lost_reasons": [],
+        "drop": 0,
+        "remaining": 7
+      },
+      "gosling2025umbrella": {
+        "lost_reasons": [],
+        "drop": 0,
+        "remaining": 7
+      },
+      "hoskins2026anxiety": {
+        "lost_reasons": [],
+        "drop": 0,
+        "remaining": 7
+      },
+      "johns2019therapist": {
+        "lost_reasons": [],
+        "drop": 0,
+        "remaining": 7
+      },
+      "karyotaki2017selfguided": {
+        "lost_reasons": [],
+        "drop": 0,
+        "remaining": 7
+      },
+      "knouse2017meta": {
+        "lost_reasons": [],
+        "drop": 0,
+        "remaining": 7
+      },
+      "kyriacou2023predictors": {
+        "lost_reasons": [],
+        "drop": 0,
+        "remaining": 7
+      },
+      "leichsenring2022umbrella": {
+        "lost_reasons": [],
+        "drop": 0,
+        "remaining": 7
+      },
+      "li2023chinese": {
+        "lost_reasons": [],
+        "drop": 0,
+        "remaining": 7
+      },
+      "matsumoto2024components": {
+        "lost_reasons": [],
+        "drop": 0,
+        "remaining": 7
+      },
+      "ostinelli2025adultnma": {
+        "lost_reasons": [],
+        "drop": 0,
+        "remaining": 7
+      },
+      "ougrin2011exposure": {
+        "lost_reasons": [],
+        "drop": 0,
+        "remaining": 7
+      },
+      "plessen2023multiverse": {
+        "lost_reasons": [],
+        "drop": 0,
+        "remaining": 7
+      },
+      "pompoli2018dismantling": {
+        "lost_reasons": [],
+        "drop": 0,
+        "remaining": 7
+      },
+      "robinson2020dose": {
+        "lost_reasons": [],
+        "drop": 0,
+        "remaining": 7
+      },
+      "sakiris2019up": {
+        "lost_reasons": [],
+        "drop": 0,
+        "remaining": 7
+      },
+      "springer2018remission": {
+        "lost_reasons": [],
+        "drop": 0,
+        "remaining": 7
+      },
+      "stockton2019mediation": {
+        "lost_reasons": [],
+        "drop": 0,
+        "remaining": 7
+      },
+      "tapp2023id": {
+        "lost_reasons": [],
+        "drop": 0,
+        "remaining": 7
+      },
+      "truijens2019manual": {
+        "lost_reasons": [],
+        "drop": 0,
+        "remaining": 7
+      },
+      "vanginneken2021primary": {
+        "lost_reasons": [
+          "R8"
+        ],
+        "drop": 1,
+        "remaining": 6
+      },
+      "wakefield2021iapt": {
+        "lost_reasons": [],
+        "drop": 0,
+        "remaining": 7
+      },
+      "weston2016autism": {
+        "lost_reasons": [],
+        "drop": 0,
+        "remaining": 7
+      },
+      "williams2020chronicpain": {
+        "lost_reasons": [],
+        "drop": 0,
+        "remaining": 7
+      },
+      "young2020cbt": {
+        "lost_reasons": [],
+        "drop": 0,
+        "remaining": 7
+      }
+    }
+  },
+  "reproduction": {
+    "table_count_mismatches": [],
+    "aggregate_coverage_mismatches": [],
+    "published_observed_count": 3,
+    "observed_matches": true,
+    "published_ceiling_count": 7,
+    "ceiling_matches": true
+  }
+}
